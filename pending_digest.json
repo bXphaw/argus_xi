@@ -44,6 +44,56 @@
       "category": "threat_actor",
       "title": "LAZARUS ARISEN",
       "url": "https://www.group-ib.com/blog/lazarus/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
+      "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "Abusing management tooling for cloud access (Incident)",
+      "url": "https://threats.wiz.io/all-incidents/abusing-management-tooling-for-cloud-access"
+    },
+    {
+      "category": "malware_android",
+      "title": "Cron has fallen",
+      "url": "https://www.group-ib.com/blog/cron/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "TransparentTribe Targets Indian Military with DeskRAT Malware",
+      "url": "https://www.sekoia.com/blog/transparenttribe-targets-indian-military-organisations-with-deskrat"
+    },
+    {
+      "category": "new_technique",
+      "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
+      "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html"
+    },
+    {
+      "category": "threat_actor",
+      "title": "RUBYCARP: Botnet Exploiting Vulnerabilities for Crypto (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/rubycarp-botnet-exploiting-vulnerabilities-for-crypto"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Muddled Libra campaigns (2024) (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/muddled-libra-campaigns-2024"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hugging Face cross-tenant access (Research)",
+      "url": "https://threats.wiz.io/all-incidents/hugging-face-cross-tenant-access"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "APT28 Operation Phantom Net Voxel: BeardShell & Covenant",
+      "url": "https://www.sekoia.com/blog/apt28-operation-phantom-net-voxel"
     }
   ],
   "last_sent_date": "2026-11-28"

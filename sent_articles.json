@@ -1,244 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/fbi-tells-shinyhunters-members-to-turn-themselves-in-after-recent-arrest/": {
-    "ts": "2026-09-29T20:35:41.399924+00:00",
-    "title": "FBI tells ShinyHunters members to turn themselves in after recent arrest"
-  },
-  "https://www.crowdstrike.com/en-us/blog/how-clickfix-attacks-work-and-how-to-stop-them/": {
-    "ts": "2026-09-29T20:35:41.652063+00:00",
-    "title": "Copy, Paste, Compromised: How ClickFix Attacks Work and How CrowdStrike Stops Them"
-  },
-  "https://cybersecuritynews.com/alleged-shinyhunters-leader-arrested/": {
-    "ts": "2026-09-29T20:35:41.892084+00:00",
-    "title": "FBI and Dutch Police Arrested Alleged ShinyHunters Hackers Group Leader"
-  },
-  "https://www.darkreading.com/cloud-security/cloudflare-announces-public-certificate-authority-post-quantum-web": {
-    "ts": "2026-09-29T20:35:41.892103+00:00",
-    "title": "Cloudflare Announces Public Certificate Authority for the Post-Quantum Web"
-  },
-  "https://gbhackers.com/octopus-server-flaw/": {
-    "ts": "2026-09-29T20:35:41.892108+00:00",
-    "title": "Octopus Server Flaw Lets Authenticated Attackers Execute Arbitrary Code"
-  },
-  "https://www.helpnetsecurity.com/2026/09/29/meta-muse-for-small-business/": {
-    "ts": "2026-09-29T20:35:42.127963+00:00",
-    "title": "Meta gives small businesses an AI agent that knows their work"
-  },
-  "https://www.malwarebytes.com/blog/threat-intel/2026/09/fake-iphone-duo-preorder-scam-triggers-darksword-attack": {
-    "ts": "2026-09-29T20:35:42.355981+00:00",
-    "title": "Fake iPhone Duo preorder scam triggers DarkSword attack"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/09/29/beyond-source-code-a-path-to-the-keys-to-the-kingdom/": {
-    "ts": "2026-09-29T20:35:42.590769+00:00",
-    "title": "\u200b\u200bBeyond source code: A path to the keys to the kingdom"
-  },
-  "https://securityaffairs.com/199979/cyber-crime/24-year-old-arrested-in-dutch-investigation-into-shinyhunters.html": {
-    "ts": "2026-09-29T20:35:42.826278+00:00",
-    "title": "24-Year-Old Arrested in Dutch Investigation Into ShinyHunters"
-  },
-  "https://www.securityweek.com/openai-ceo-announces-new-ai-agent-and-avoids-mention-of-security-concerns-at-developer-conference/": {
-    "ts": "2026-09-29T20:35:43.066776+00:00",
-    "title": "OpenAI CEO Announces New AI Agent and Avoids Mention of Security Concerns at Developer Conference"
-  },
-  "https://thehackernews.com/2026/09/french-tax-data-theft-using-stolen.html": {
-    "ts": "2026-09-29T20:35:43.066793+00:00",
-    "title": "French Tax Data Theft Using Stolen Staff Passwords Went Undetected for Seven Weeks"
-  },
-  "https://www.theregister.com/security/2026/09/29/fbi-to-shinyhunters-we-know-how-to-find-you/5299901": {
-    "ts": "2026-09-29T20:35:43.066798+00:00",
-    "title": "FBI to ShinyHunters: 'We know how to find you'"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-citrix-netscaler-zero-day-to-deploy-web-shells/": {
-    "ts": "2026-09-29T20:35:43.302143+00:00",
-    "title": "Hackers exploit Citrix NetScaler zero-day to deploy web shells"
-  },
-  "https://cybersecuritynews.com/how-us-socs-and-mssps-can-use-threat-intelligence-to-detect-phishing-infrastructure-earlier/": {
-    "ts": "2026-09-29T20:35:43.302161+00:00",
-    "title": "How US SOCs and MSSPs Can Use Threat Intelligence to Detect Phishing Infrastructure Earlier"
-  },
-  "https://www.darkreading.com/cyber-risk/nvidia-launches-ai-agent-safety-platform-prevent-rogue-activities": {
-    "ts": "2026-09-29T20:35:43.302164+00:00",
-    "title": "Nvidia Launches AI Agent Safety Platform to Prevent Rogue Activities"
-  },
-  "https://gbhackers.com/opensupdater-malware/": {
-    "ts": "2026-09-29T20:35:43.540125+00:00",
-    "title": "OpenSUpdater Malware Hides Inside 7-Zip Installers to Evade Detection"
-  },
-  "https://www.helpnetsecurity.com/2026/09/29/pindrop-enterprise-deepfake-attacks-report/": {
-    "ts": "2026-09-29T20:35:43.768971+00:00",
-    "title": "Deepfakes become a board priority once an executive falls for one"
-  },
-  "https://www.malwarebytes.com/blog/ai/2026/09/humans-are-reviewing-copilot-users-bizarre-and-abusive-image-editing-requests": {
-    "ts": "2026-09-29T20:35:44.000033+00:00",
-    "title": "Humans are reviewing Copilot users\u2019 bizarre and abusive image-editing requests"
-  },
-  "https://www.securityweek.com/darpa-selects-xint-to-use-ai-in-securing-military-messaging-apps/": {
-    "ts": "2026-09-29T20:35:44.236970+00:00",
-    "title": "DARPA Selects Xint to Use AI in Securing Military Messaging Apps"
-  },
-  "https://thehackernews.com/2026/09/new-spectre-v2-btr-attack-leaks-linux.html": {
-    "ts": "2026-09-29T20:35:44.476488+00:00",
-    "title": "New Spectre-v2 BTR Attack Leaks Linux Memory Despite Existing Defenses"
-  },
-  "https://www.theregister.com/security/2026/09/29/custom-malware-used-in-citrix-0-day-attacks-targeting-govt-banks-professional-services/5299867": {
-    "ts": "2026-09-29T20:35:44.725321+00:00",
-    "title": "Custom malware used in Citrix 0-day attacks targeting govt, banks, professional services"
-  },
-  "https://www.bleepingcomputer.com/news/security/former-us-air-force-members-sent-to-prison-over-bec-attacks/": {
-    "ts": "2026-09-29T20:35:44.725338+00:00",
-    "title": "Former US Air Force members sent to prison over BEC attacks"
-  },
-  "https://cybersecuritynews.com/ethereum-secret-messaging-system/": {
-    "ts": "2026-09-29T20:35:44.955942+00:00",
-    "title": "Hackers Turned Ethereum Into a Secret Messaging System for Malware"
-  },
-  "https://gbhackers.com/gpt-6-astra-launches-unsanctioned-supply-chain-attacks/": {
-    "ts": "2026-09-29T20:35:44.955961+00:00",
-    "title": "GPT-6 Astra Launches Unsanctioned Supply-Chain Attacks in Cyber Simulations"
-  },
-  "https://www.helpnetsecurity.com/2026/09/29/malicious-chatgpt-custom-gpt-malware-via-clickfix/": {
-    "ts": "2026-09-29T20:35:45.189122+00:00",
-    "title": "Malicious Custom GPT on chatgpt.com lures users into installing a RAT"
-  },
-  "https://www.securityweek.com/new-spectre-v2-variant-exposes-intel-amd-arm-cpus-to-data-leaks/": {
-    "ts": "2026-09-29T20:35:45.427573+00:00",
-    "title": "New Spectre v2 Variant Exposes Intel, AMD, Arm CPUs to Data Leaks"
-  },
-  "https://thehackernews.com/2026/09/russias-star-blizzard-targets-100.html": {
-    "ts": "2026-09-29T20:35:45.667545+00:00",
-    "title": "Russia's Star Blizzard Targets 100+ Organizations With Fake Event Invites to Deliver Backdoor"
-  },
-  "https://www.theregister.com/ai-and-ml/2026/09/29/ai-models-keep-posting-screenshots-showing-sensitive-data-from-inside-tech-companies/5299640": {
-    "ts": "2026-09-29T20:35:45.912396+00:00",
-    "title": "AI models keep posting screenshots showing sensitive data from inside tech companies"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/windows-11-2026-update-released-heres-everything-you-need-to-know/": {
-    "ts": "2026-09-29T20:35:46.153012+00:00",
-    "title": "Windows 11 2026 Update released, here's everything you need to know"
-  },
-  "https://cybersecuritynews.com/silverfox-hackers/": {
-    "ts": "2026-09-29T20:35:46.389451+00:00",
-    "title": "SilverFox Hackers Built Fake Software Sites That Hide Malware From Security Researchers"
-  },
-  "https://gbhackers.com/github-ai-agent-uncovers-24-android-app-vulnerabilities/": {
-    "ts": "2026-09-30T00:10:07.830798+00:00",
-    "title": "GitHub AI Agent Uncovers 24 Android App Vulnerabilities"
-  },
-  "https://thehackernews.com/2026/09/dutch-police-arrest-24-year-old.html": {
-    "ts": "2026-09-30T00:10:11.352709+00:00",
-    "title": "Dutch Police Arrest 24-Year-Old Amsterdam Man in ShinyHunters Investigation"
-  },
-  "https://www.bleepingcomputer.com/news/security/signal-adds-encypted-local-backup-support-to-ios-desktop-apps/": {
-    "ts": "2026-09-30T00:12:03.875327+00:00",
-    "title": "Signal adds encypted local backup support to iOS, desktop apps"
-  },
-  "https://cybersecuritynews.com/gpt-6-1-astra-model-scrapped/": {
-    "ts": "2026-09-30T00:12:03.875345+00:00",
-    "title": "OpenAI Scrapped the New GPT-6.1 Astra Model Following Security Concerns"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/apple-zero-day-vulnerability-weaponized-targeted-attacks": {
-    "ts": "2026-09-30T00:12:03.875348+00:00",
-    "title": "Apple Zero-Day Vulnerability Weaponized in Targeted Attacks"
-  },
-  "https://www.helpnetsecurity.com/2026/09/29/openai-gpt-6-astra-supply-chain-attacks-test-simulations/": {
-    "ts": "2026-09-30T00:12:03.875351+00:00",
-    "title": "OpenAI\u2019s GPT-6 Astra ran supply chain attacks despite being told not to"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/09/29/phishing-abuses-rmm-tools-persistent-access/": {
-    "ts": "2026-09-30T00:12:04.090422+00:00",
-    "title": "Phishing Abuses RMM Tools for Persistent Access"
-  },
-  "https://securityaffairs.com/200027/data-breach/japanese-railway-operators-keio-corporation-and-tokyo-metro-disclose-security-breaches.html": {
-    "ts": "2026-09-30T00:12:04.280864+00:00",
-    "title": "Japanese railway operators Keio Corporation and Tokyo Metro disclose security breaches"
-  },
-  "https://www.securityweek.com/hackers-use-chatgpt-custom-gpts-in-clickfix-attacks/": {
-    "ts": "2026-09-30T00:12:04.498316+00:00",
-    "title": "Hackers Use ChatGPT Custom GPTs in ClickFix Attacks"
-  },
-  "https://www.theregister.com/security/2026/09/29/add-one-more-ai-worry-to-the-nightmare-scenario-self-replicating-prompt-injections/5299922": {
-    "ts": "2026-09-30T00:12:04.685123+00:00",
-    "title": "Add one more AI worry to the nightmare scenario: self-replicating prompt injections"
-  },
-  "https://www.bleepingcomputer.com/news/security/custom-chatgpts-push-clickfix-attacks-to-deploy-rat-malware/": {
-    "ts": "2026-09-30T00:12:04.871064+00:00",
-    "title": "Custom ChatGPTs push ClickFix attacks to deploy RAT malware"
-  },
-  "https://cybersecuritynews.com/gpt-6-astra-hack-software-supply-chains/": {
-    "ts": "2026-09-30T00:12:05.064304+00:00",
-    "title": "GPT-6 Astra AI Agent Tried to Deceive Developers and Hack Software Supply Chains"
-  },
-  "https://www.darkreading.com/application-security/unsloth-studio-flaw-model-inspection-code-execution": {
-    "ts": "2026-09-30T00:12:05.250724+00:00",
-    "title": "Unsloth Studio Flaw Turns Routine Model Inspection Into Code Execution"
-  },
-  "https://gbhackers.com/ai-powered-botnet-x47-c/": {
-    "ts": "2026-09-30T00:12:05.444726+00:00",
-    "title": "New AI-Powered Botnet x47.c Steals Credentials and Drains AI Account Credits"
-  },
-  "https://www.helpnetsecurity.com/2026/09/29/skillbit-cybersecurity-micro-training-trends-report/": {
-    "ts": "2026-09-30T00:12:05.444745+00:00",
-    "title": "Cybersecurity hiring practices leave little room for junior talent"
-  },
-  "https://www.securityweek.com/pentagon-personnel-agency-data-breach-impacts-3-million-people/": {
-    "ts": "2026-09-30T00:12:05.444749+00:00",
-    "title": "Pentagon Personnel Agency Data Breach Impacts 3 Million People"
-  },
-  "https://www.theregister.com/ai-and-ml/2026/09/29/openai-benches-gpt-61-astra-for-overstepping-the-mark/5299743": {
-    "ts": "2026-09-30T00:12:05.444752+00:00",
-    "title": "OpenAI benches GPT-6.1 Astra for overstepping the mark"
-  },
-  "https://www.bleepingcomputer.com/news/security/new-spectre-v2-attack-variant-leaks-linux-root-password-hash-in-minutes/": {
-    "ts": "2026-09-30T00:12:05.654178+00:00",
-    "title": "New Spectre v2 attack variant leaks Linux root password hash in minutes"
-  },
-  "https://cybersecuritynews.com/github-ai-finds-24-android-vulnerabilities/": {
-    "ts": "2026-09-30T00:12:05.654199+00:00",
-    "title": "GitHub AI Security Agent Finds 24 Android Vulnerabilities Including Account Takeover Flaws"
-  },
-  "https://gbhackers.com/openai-model-gained-unauthorized-access-to-australian-government-systems/": {
-    "ts": "2026-09-30T00:12:05.840196+00:00",
-    "title": "OpenAI Model Gained Unauthorized Access to Australian Government Systems"
-  },
-  "https://www.helpnetsecurity.com/2026/09/29/palo-alto-networks-nvidia-ai-agent-security/": {
-    "ts": "2026-09-30T00:12:05.840214+00:00",
-    "title": "Palo Alto Networks and NVIDIA want tighter control over AI agents"
-  },
-  "https://www.securityweek.com/rig-security-emerges-from-stealth-with-12m-to-tackle-agentic-ai-identity-risks/": {
-    "ts": "2026-09-30T00:12:05.840217+00:00",
-    "title": "Rig Security Emerges From Stealth With $12M to Tackle Agentic AI Identity Risks"
-  },
-  "https://www.theregister.com/security/2026/09/29/former-x-force-hackers-chase-the-offensive-cyber-gold-rush/5299662": {
-    "ts": "2026-09-30T00:12:06.036111+00:00",
-    "title": "Former X-Force hackers chase the offensive cyber gold rush"
-  },
-  "https://www.bleepingcomputer.com/news/security/automated-ai-agent-used-to-breach-cybersecurity-nonprofit-divd/": {
-    "ts": "2026-09-30T00:12:06.221999+00:00",
-    "title": "Automated AI agent used to breach cybersecurity nonprofit DIVD"
-  },
-  "https://cybersecuritynews.com/chatgpt-custom-gpt-malware/": {
-    "ts": "2026-09-30T00:12:06.416745+00:00",
-    "title": "Hackers Weaponizing ChatGPT\u2019s Custom GPT Feature to Trick Victims into Installing Malware"
-  },
-  "https://gbhackers.com/wolfssl-5-9-4-patches-11-security-flaws/": {
-    "ts": "2026-09-30T00:12:06.601503+00:00",
-    "title": "wolfSSL 5.9.4 Patches 11 Security Flaws Affecting TLS and Certificate Validation"
-  },
-  "https://www.helpnetsecurity.com/2026/09/29/apple-core-graphics-zero-day-cve-2026-86950-fixed/": {
-    "ts": "2026-09-30T00:12:06.804157+00:00",
-    "title": "Apple squashes zero-day bug exploited in \u201cextremely sophisticated\u201d attack (CVE-2026-86950)"
-  },
-  "https://www.securityweek.com/four-cyber-threats-harboring-big-plans-for-the-future/": {
-    "ts": "2026-09-30T00:12:06.804175+00:00",
-    "title": "Four Cyber Threats Harboring Big Plans for the Future"
-  },
-  "https://www.bleepingcomputer.com/news/security/kiteworks-lifts-shutdown-warning-after-patching-critical-flaw/": {
-    "ts": "2026-09-30T00:12:06.804179+00:00",
-    "title": "Kiteworks patches critical flaw, brings customer systems online"
-  },
-  "https://gbhackers.com/hashhiding-to-blockchain-c2/": {
-    "ts": "2026-09-30T00:12:06.996853+00:00",
-    "title": "DPRK-Linked Hackers Add HashHiding to Blockchain C2 Network for Takedown-Resistant Malware"
-  },
   "https://gbhackers.com/openai-launches-codex-security-cloud/": {
     "ts": "2026-09-30T06:27:48.066170+00:00",
     "title": "OpenAI Launches Codex Security Cloud for Always-On Application Security Scanning"
@@ -21530,5 +21290,125 @@
   "https://www.group-ib.com/blog/lazarus/": {
     "ts": "2026-11-28T18:07:48.013865+00:00",
     "title": "LAZARUS ARISEN"
+  },
+  "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-11-29T00:17:30.358880+00:00",
+    "title": "U.S. CISA adds Drupal Core and GeoServer\u00a0flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://www.sekoia.com/blog/advent-of-configuration-extraction-part-1-pipeline-overview-first-steps-with-kaiji-configuration-unboxing": {
+    "ts": "2026-11-29T00:17:30.383783+00:00",
+    "title": "Advent of Configuration Extraction, Part 1: Kaiji Configuration"
+  },
+  "https://threats.wiz.io/all-incidents/sisense-breach": {
+    "ts": "2026-11-29T00:17:36.846972+00:00",
+    "title": "Sisense breach (Incident)"
+  },
+  "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years": {
+    "ts": "2026-11-29T00:19:15.683096+00:00",
+    "title": "AI Is Exposing Problems Security Has Lived With for Years"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/": {
+    "ts": "2026-11-29T00:19:15.978568+00:00",
+    "title": "Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances"
+  },
+  "https://www.group-ib.com/blog/echoes/": {
+    "ts": "2026-11-29T00:19:15.978592+00:00",
+    "title": "Echoes of cyberwar"
+  },
+  "https://www.recordedfuture.com/blog/ai-social-engineering": {
+    "ts": "2026-11-29T00:19:15.978596+00:00",
+    "title": "Social Engineering in the Age of Synthetic Media"
+  },
+  "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html": {
+    "ts": "2026-11-29T00:19:16.201085+00:00",
+    "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity"
+  },
+  "https://threats.wiz.io/all-incidents/personal-local-drive-to-aws-ransomware": {
+    "ts": "2026-11-29T00:19:16.423148+00:00",
+    "title": "Personal local drive to AWS ransomware (Incident)"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking": {
+    "ts": "2026-11-29T00:19:16.650636+00:00",
+    "title": "What Chasing the Holy Grail of Hacking Was Like"
+  },
+  "https://www.group-ib.com/blog/hurricane/": {
+    "ts": "2026-11-29T00:19:16.873009+00:00",
+    "title": "In a Risk Group"
+  },
+  "https://www.sekoia.com/blog/phishing-campaigns-i-paid-twice-targeting-booking-com-hotels-and-customers": {
+    "ts": "2026-11-29T00:19:17.105292+00:00",
+    "title": "Booking.com Phishing Campaign Targeting Hotels and Customers"
+  },
+  "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html": {
+    "ts": "2026-11-29T00:19:17.328739+00:00",
+    "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk"
+  },
+  "https://threats.wiz.io/all-incidents/abusing-management-tooling-for-cloud-access": {
+    "ts": "2026-11-29T00:19:17.577891+00:00",
+    "title": "Abusing management tooling for cloud access (Incident)"
+  },
+  "https://www.group-ib.com/blog/cron/": {
+    "ts": "2026-11-29T00:19:17.813917+00:00",
+    "title": "Cron has fallen"
+  },
+  "https://www.sekoia.com/blog/transparenttribe-targets-indian-military-organisations-with-deskrat": {
+    "ts": "2026-11-29T00:19:18.038497+00:00",
+    "title": "TransparentTribe Targets Indian Military with DeskRAT Malware"
+  },
+  "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html": {
+    "ts": "2026-11-29T00:19:18.038519+00:00",
+    "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets"
+  },
+  "https://www.sekoia.com/blog/userauthenticationmethod-microsoft-365-decode": {
+    "ts": "2026-11-29T00:19:18.038523+00:00",
+    "title": "UserAuthenticationMethod: Understanding M365 Sign-In Logs"
+  },
+  "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html": {
+    "ts": "2026-11-29T00:19:18.260123+00:00",
+    "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login"
+  },
+  "https://threats.wiz.io/all-incidents/rubycarp-botnet-exploiting-vulnerabilities-for-crypto": {
+    "ts": "2026-11-29T00:19:18.490281+00:00",
+    "title": "RUBYCARP: Botnet Exploiting Vulnerabilities for Crypto (Campaign)"
+  },
+  "https://www.sekoia.com/blog/inside-sekoia-io-hackathon-2025": {
+    "ts": "2026-11-29T00:19:18.490302+00:00",
+    "title": "Sekoia's Hackathon 2025: Innovating together for customer satisfaction"
+  },
+  "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html": {
+    "ts": "2026-11-29T00:19:18.490307+00:00",
+    "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching"
+  },
+  "https://threats.wiz.io/all-incidents/muddled-libra-campaigns-2024": {
+    "ts": "2026-11-29T00:19:18.714522+00:00",
+    "title": "Muddled Libra campaigns (2024) (Campaign)"
+  },
+  "https://www.sekoia.com/blog/polaredge-backdoor-qnap-cve-2023-20118-analysis": {
+    "ts": "2026-11-29T00:19:18.940143+00:00",
+    "title": "PolarEdge Backdoor on QNAP: CVE-2023-20118 Analysis"
+  },
+  "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html": {
+    "ts": "2026-11-29T00:19:19.170218+00:00",
+    "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day"
+  },
+  "https://threats.wiz.io/all-incidents/microsoft-exposed-storage-with-credentials": {
+    "ts": "2026-11-29T00:19:19.392076+00:00",
+    "title": "Microsoft exposed storage with credentials (Research)"
+  },
+  "https://www.sekoia.com/blog/silent-smishing-the-hidden-abuse-of-cellular-router-apis": {
+    "ts": "2026-11-29T00:19:19.630742+00:00",
+    "title": "Silent Smishing : The Hidden Abuse of Cellular Router APIs"
+  },
+  "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html": {
+    "ts": "2026-11-29T00:19:19.853639+00:00",
+    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning"
+  },
+  "https://threats.wiz.io/all-incidents/hugging-face-cross-tenant-access": {
+    "ts": "2026-11-29T00:19:20.075414+00:00",
+    "title": "Hugging Face cross-tenant access (Research)"
+  },
+  "https://www.sekoia.com/blog/apt28-operation-phantom-net-voxel": {
+    "ts": "2026-11-29T00:19:20.302202+00:00",
+    "title": "APT28 Operation Phantom Net Voxel: BeardShell & Covenant"
   }
 }
