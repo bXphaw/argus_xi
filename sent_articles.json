@@ -1,80 +1,4 @@
 {
-  "https://gbhackers.com/openai-launches-codex-security-cloud/": {
-    "ts": "2026-09-30T06:27:48.066170+00:00",
-    "title": "OpenAI Launches Codex Security Cloud for Always-On Application Security Scanning"
-  },
-  "https://gbhackers.com/openssl-high-severity-flaw/": {
-    "ts": "2026-09-30T06:27:48.877241+00:00",
-    "title": "OpenSSL High-Severity Flaw Lets Attackers Leak Heap Memory in Plaintext"
-  },
-  "https://gbhackers.com/fbi-dutch-police-take-down-alleged-shinyhunters-cybercrime-group-leader/": {
-    "ts": "2026-09-30T06:27:49.890346+00:00",
-    "title": "FBI, Dutch Police Take Down Alleged ShinyHunters Cybercrime Group Leader"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-is-rolling-out-linux-container-support-to-wsl/": {
-    "ts": "2026-09-30T06:28:31.155857+00:00",
-    "title": "Microsoft is rolling out Linux container support to WSL"
-  },
-  "https://cybersecuritynews.com/mcp-python-sdk-oauth-flaw/": {
-    "ts": "2026-09-30T06:28:31.225472+00:00",
-    "title": "MCP Python SDK OAuth Flaw Lets Malicious Servers Hijack AI Agent Accounts"
-  },
-  "https://gbhackers.com/unsloth-fixes-arbitrary-code-execution-flaw/": {
-    "ts": "2026-09-30T06:28:31.271483+00:00",
-    "title": "Unsloth Fixes Arbitrary Code Execution Flaw Triggered by Malicious Hugging Face Models"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/owasp-noir-open-source-static-analysis-tool/": {
-    "ts": "2026-09-30T06:28:31.271499+00:00",
-    "title": "OWASP Noir: Open-source static analysis tool"
-  },
-  "https://www.securityweek.com/trump-says-top-tech-firms-have-signed-accord-to-self-police-ai-development/": {
-    "ts": "2026-09-30T06:28:31.271504+00:00",
-    "title": "Trump Says Top Tech Firms Have Signed Accord to \u2018Self-Police\u2019 AI Development"
-  },
-  "https://cybersecuritynews.com/openai-rolled-out-codex-security-cloud/": {
-    "ts": "2026-09-30T06:28:31.314109+00:00",
-    "title": "OpenAI Rolled out Codex Security Cloud, an Always-on Application Security Service"
-  },
-  "https://gbhackers.com/gemini-powered-malware/": {
-    "ts": "2026-09-30T06:28:31.358845+00:00",
-    "title": "Android Malware Turns Gemini AI Into an Assistant for On-Device Attacks"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/rapidfort-cra-container-compliance/": {
-    "ts": "2026-09-30T06:28:31.405263+00:00",
-    "title": "EU Cyber Resilience Act requirements for containers and Kubernetes"
-  },
-  "https://cybersecuritynews.com/octopus-server-flaw-2/": {
-    "ts": "2026-09-30T06:28:31.449737+00:00",
-    "title": "Octopus Server Flaw Lets Authenticated Users Execute Code Through Insecure JSON Deserialization"
-  },
-  "https://gbhackers.com/sectoprat-malware/": {
-    "ts": "2026-09-30T06:28:31.497324+00:00",
-    "title": "SectopRAT Malware Hides in Legitimate Software to Steal Browser Credentials and Crypto Wallets"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/bh-haven-sme-cybersecurity-service/": {
-    "ts": "2026-09-30T06:28:31.497337+00:00",
-    "title": "In this new SME cybersecurity service, the AI assists and the consultants decide"
-  },
-  "https://cybersecuritynews.com/openssl-leak-server-memory/": {
-    "ts": "2026-09-30T06:28:31.497342+00:00",
-    "title": "OpenSSL Fixes High-Severity Flaw That Can Leak Server Memory in Plaintext"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/research-unpatched-vulnerabilities-backlog/": {
-    "ts": "2026-09-30T06:28:31.497346+00:00",
-    "title": "Most open critical and high flaws are over 90 days old"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/microsoft-wsl-containers-available/": {
-    "ts": "2026-09-30T06:28:31.497349+00:00",
-    "title": "WSL containers are generally available on Windows"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/relentless-defense-cisco-cybersecurity-survey/": {
-    "ts": "2026-09-30T06:28:31.497352+00:00",
-    "title": "Most organizations need six months or longer to roll out new security controls"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/cloudflare-certificate-authority-2027/": {
-    "ts": "2026-09-30T06:28:31.497356+00:00",
-    "title": "Post-quantum website certificates from Cloudflare are scheduled for early 2027"
-  },
   "https://securityaffairs.com/200069/security/u-s-cisa-adds-apple-multiple-products-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
     "ts": "2026-09-30T13:27:41.351286+00:00",
     "title": "U.S. CISA adds Apple Multiple Products\u00a0flaw to its Known Exploited Vulnerabilities catalog"
@@ -21410,5 +21334,125 @@
   "https://www.sekoia.com/blog/apt28-operation-phantom-net-voxel": {
     "ts": "2026-11-29T00:19:20.302202+00:00",
     "title": "APT28 Operation Phantom Net Voxel: BeardShell & Covenant"
+  },
+  "https://threats.wiz.io/all-incidents/magnet-goblin-campaign-2024": {
+    "ts": "2026-11-29T08:26:14.060432+00:00",
+    "title": "Magnet Goblin campaign (2024) (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/z0miner-targeting-weblogic-servers": {
+    "ts": "2026-11-29T08:26:15.870903+00:00",
+    "title": "z0Miner targeting WebLogic servers (Campaign)"
+  },
+  "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/": {
+    "ts": "2026-11-29T08:27:49.959550+00:00",
+    "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA"
+  },
+  "https://www.sekoia.com/blog/predators-for-hire-a-global-overview-of-commercial-surveillance-vendors": {
+    "ts": "2026-11-29T08:27:50.102573+00:00",
+    "title": "Predators for Hire: Commercial Surveillance Vendors Overview"
+  },
+  "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html": {
+    "ts": "2026-11-29T08:27:50.150199+00:00",
+    "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation"
+  },
+  "https://threats.wiz.io/all-incidents/affirmed-networks-breach": {
+    "ts": "2026-11-29T08:27:50.210005+00:00",
+    "title": "Affirmed Networks breach (Incident)"
+  },
+  "https://www.sekoia.com/blog/global-analysis-of-adversary-in-the-middle-phishing-threats": {
+    "ts": "2026-11-29T08:27:50.257701+00:00",
+    "title": "Global analysis of Adversary-in-the-Middle phishing threats"
+  },
+  "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html": {
+    "ts": "2026-11-29T08:27:50.310044+00:00",
+    "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE"
+  },
+  "https://threats.wiz.io/all-incidents/xz-utils-backdoor-incident": {
+    "ts": "2026-11-29T08:27:50.357527+00:00",
+    "title": "XZ Utils backdoor incident (Incident)"
+  },
+  "https://www.sekoia.com/blog/navigating-dora-compliance-with-sekoia": {
+    "ts": "2026-11-29T08:27:50.404498+00:00",
+    "title": "DORA: How Sekoia can support your compliance journey"
+  },
+  "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html": {
+    "ts": "2026-11-29T08:27:50.449062+00:00",
+    "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices"
+  },
+  "https://threats.wiz.io/all-incidents/agenda-ransomware-targets-esxi-and-vcenter-servers": {
+    "ts": "2026-11-29T08:27:50.449080+00:00",
+    "title": "Agenda Ransomware Targets ESXi and vCenter Servers (Campaign)"
+  },
+  "https://www.sekoia.com/blog/the-sharp-taste-of-mimolette-analyzing-mimos-latest-campaign-targeting-craft-cms": {
+    "ts": "2026-11-29T08:27:50.493707+00:00",
+    "title": "The Sharp Taste of Mimo'lette: Mimo Targets Craft CMS"
+  },
+  "https://threats.wiz.io/all-incidents/compromise-of-topgg-repo": {
+    "ts": "2026-11-29T08:27:50.537439+00:00",
+    "title": "Compromise of Top.gg repo (Incident)"
+  },
+  "https://www.sekoia.com/blog/vicioustrap-infiltrate-control-lure-turning-edge-devices-into-honeypots-en-masse": {
+    "ts": "2026-11-29T08:27:50.584049+00:00",
+    "title": "ViciousTrap: Turning Edge Devices into Honeypots at Scale"
+  },
+  "https://threats.wiz.io/all-incidents/unc5174-screenconnect-and-f5-big-ip-exploitation": {
+    "ts": "2026-11-29T08:27:50.628208+00:00",
+    "title": "UNC5174 ScreenConnect and F5 BIG-IP exploitation (Campaign)"
+  },
+  "https://www.sekoia.com/blog/detecting-multi-stage-infection-chains-madness": {
+    "ts": "2026-11-29T08:27:50.672362+00:00",
+    "title": "Detecting Multi-Stage Infection Chains Madness"
+  },
+  "https://threats.wiz.io/all-incidents/fujitsu-exposed-bucket": {
+    "ts": "2026-11-29T08:27:50.672377+00:00",
+    "title": "Fujitsu exposed bucket (Research)"
+  },
+  "https://www.sekoia.com/blog/interlock-ransomware-evolving-under-the-radar": {
+    "ts": "2026-11-29T08:27:50.717291+00:00",
+    "title": "Interlock Ransomware: Evolving Under the Radar with ClickFix"
+  },
+  "https://threats.wiz.io/all-incidents/teamcity-exploitation": {
+    "ts": "2026-11-29T08:27:50.761248+00:00",
+    "title": "teamcity-exploitation (Campaign)"
+  },
+  "https://www.sekoia.com/blog/agentic-ai-in-soc-operations": {
+    "ts": "2026-11-29T08:27:50.761261+00:00",
+    "title": "The evolution of the AI SOC: From Hype to Hyper"
+  },
+  "https://threats.wiz.io/all-incidents/vulnerability-in-aiohttp-targeted-by-shadowsyndicate": {
+    "ts": "2026-11-29T08:27:50.806501+00:00",
+    "title": "vulnerability-in-aiohttp-targeted-by-shadowsyndicate (Campaign)"
+  },
+  "https://www.sekoia.com/blog/clickfake-interview-campaign-by-lazarus": {
+    "ts": "2026-11-29T08:27:50.853304+00:00",
+    "title": "Lazarus ClickFake Interview Campaign: ClickFix Malware"
+  },
+  "https://threats.wiz.io/all-incidents/meson-network-cryptojacking-campaign": {
+    "ts": "2026-11-29T08:27:50.898686+00:00",
+    "title": "Meson Network cryptojacking campaign (Campaign)"
+  },
+  "https://www.sekoia.com/blog/clearfakes-new-widespread-variant-increased-web3-exploitation-for-malware-delivery": {
+    "ts": "2026-11-29T08:27:50.944059+00:00",
+    "title": "ClearFake's Variant: Web3 Exploitation for Malware Delivery"
+  },
+  "https://threats.wiz.io/all-incidents/from-writable-bucket-to-credential-theft": {
+    "ts": "2026-11-29T08:27:50.993286+00:00",
+    "title": "From writable bucket to credential theft (Research)"
+  },
+  "https://www.sekoia.com/blog/detection-engineering-at-scale-one-step-closer-part-three": {
+    "ts": "2026-11-29T08:27:51.036277+00:00",
+    "title": "Detection Engineering at Scale: One Step Closer (part three)"
+  },
+  "https://www.sekoia.com/blog/polaredge-unveiling-an-uncovered-iot-botnet": {
+    "ts": "2026-11-29T08:27:51.080707+00:00",
+    "title": "PolarEdge: Unveiling an uncovered ORB network"
+  },
+  "https://threats.wiz.io/all-incidents/malware-campaign-targeting-misconfigured-servers": {
+    "ts": "2026-11-29T08:27:51.125340+00:00",
+    "title": "malware-campaign-targeting-misconfigured-servers (Campaign)"
+  },
+  "https://www.sekoia.com/blog/cyber-threats-impacting-the-financial-sector-in-2024-focus-on-the-main-actors": {
+    "ts": "2026-11-29T08:27:51.125356+00:00",
+    "title": "Cyber Threat Actors Impacting the Financial Sector in 2024"
   }
 }
