@@ -1,244 +1,4 @@
 {
-  "https://asec.ahnlab.com/en/95642/": {
-    "ts": "2026-09-30T18:58:49.783700+00:00",
-    "title": "SilverFox: Tracking the Distribution of a Domestic Variant of a Malicious Installation File Posing as KakaoTalk"
-  },
-  "https://www.bleepingcomputer.com/news/security/over-543-000-valid-credentials-exposed-in-public-github-repositories/": {
-    "ts": "2026-09-30T18:58:49.783725+00:00",
-    "title": "Over 543,000 valid credentials exposed in public GitHub repositories"
-  },
-  "https://cybersecuritynews.com/cloudflare-post-quantum-ca/": {
-    "ts": "2026-09-30T18:58:49.783730+00:00",
-    "title": "Cloudflare Builds Post-Quantum CA With Merkle Tree Certificates for Faster Quantum-Safe TLS"
-  },
-  "https://www.darkreading.com/threat-intelligence/russia-star-blizzard-apt-ditches-clickfix-widen-phishing-net": {
-    "ts": "2026-09-30T18:58:50.024746+00:00",
-    "title": "Russia's Star Blizzard Ditches ClickFix to Widen Phishing Net"
-  },
-  "https://www.forescout.com/blog/building-the-trust-layer-with-nvidias-open-agent-safety-platform/": {
-    "ts": "2026-09-30T18:58:50.024770+00:00",
-    "title": "Building the Trust Layer with NVIDIA\u2019s Open Agent Safety Platform"
-  },
-  "https://gbhackers.com/redflick-backdoor/": {
-    "ts": "2026-09-30T18:58:50.252394+00:00",
-    "title": "RedFlick Uses Scheduled Tasks and Password-Protected Archives to Deploy CosmicPulse Backdoor"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/": {
-    "ts": "2026-09-30T18:58:50.485173+00:00",
-    "title": "Vulnerability Discovery and Exploitation Trends in the AI Era"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/signal-encrypted-backups-ios-8-30/": {
-    "ts": "2026-09-30T18:58:50.723481+00:00",
-    "title": "Signal brings encrypted local backups to iOS and desktop, adds cross-platform restore"
-  },
-  "https://www.malwarebytes.com/blog/data-breaches/2026/09/hackers-steal-protective-order-and-foster-care-records-from-arizona-courts": {
-    "ts": "2026-09-30T18:58:50.969124+00:00",
-    "title": "Hackers steal protective order and foster care records from Arizona courts"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/09/30/unauthenticated-command-injection-on-internet-facing-mail-servers-tracking-cve-2026-73570/": {
-    "ts": "2026-09-30T18:58:51.201851+00:00",
-    "title": "Unauthenticated command injection on internet-facing mail servers: tracking CVE-2026-73570"
-  },
-  "https://www.rapid7.com/blog/post/etr-critical-cisco-catalyst-sd-wan-manager-api-authentication-bypass-exploited-in-the-wild-cve-2026-76504": {
-    "ts": "2026-09-30T18:58:51.441471+00:00",
-    "title": "Critical Cisco Catalyst SD-WAN Manager API authentication bypass exploited in the wild (CVE-2026-76504)"
-  },
-  "https://www.recordedfuture.com/blog/autonomous-defense-platform": {
-    "ts": "2026-09-30T18:58:51.441495+00:00",
-    "title": "Recorded Future Debuts Autonomous Defense, Built for Machine-Speed Threats"
-  },
-  "https://securityaffairs.com/200090/intelligence/oxygen-forensics-a-russian-run-forensics-firm-spent-a-decade-inside-european-police-departments.html": {
-    "ts": "2026-09-30T18:58:51.441500+00:00",
-    "title": "Oxygen Forensics, A Russian-run forensics firm spent a decade inside European police departments"
-  },
-  "https://www.securityweek.com/google-ai-is-changing-the-pace-and-profile-of-vulnerability-discovery/": {
-    "ts": "2026-09-30T18:58:51.441504+00:00",
-    "title": "Google: AI Is Changing the Pace and Profile of Vulnerability Discovery"
-  },
-  "https://www.silentpush.com/blog/why-a-global-financial-company-replaced-three-data-sources-with-one/?utm_source=rss&utm_medium=rss&utm_campaign=why-a-global-financial-company-replaced-three-data-sources-with-one": {
-    "ts": "2026-09-30T18:58:51.441507+00:00",
-    "title": "Why a global financial company replaced three data sources with one"
-  },
-  "https://socradar.io/blog/2026-us-midterms-election-cyber/": {
-    "ts": "2026-09-30T18:58:51.690527+00:00",
-    "title": "The 2026 U.S. Midterms Election Season, Weakened Defenses: The Cyber Landscape Ahead"
-  },
-  "https://www.sophos.com/en-us/blog/terminalfix-and-lorem-ipsum-loader-enable-covert-tunneling": {
-    "ts": "2026-09-30T18:58:51.938966+00:00",
-    "title": "TerminalFix and Lorem Ipsum Loader enable covert tunneling"
-  },
-  "https://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html": {
-    "ts": "2026-09-30T18:58:52.177473+00:00",
-    "title": "Attackers Exploit Zimbra Flaw to Deploy Web Shells and Harvest Authentication Secrets"
-  },
-  "https://www.theregister.com/security/2026/09/30/16-year-old-researcher-found-a-microsoft-bug-got-admin-access-to-databases-with-173-trillion-rows/5300240": {
-    "ts": "2026-09-30T18:58:52.415036+00:00",
-    "title": "16-year-old researcher found a Microsoft bug, got admin access to databases with 17.3 trillion rows"
-  },
-  "https://threatmon.io/viva-aerobus-linked-attacker-infrastructure-and-post-exploitation-findings/": {
-    "ts": "2026-09-30T18:58:52.668532+00:00",
-    "title": "Viva Aerobus-Linked Attacker Infrastructure and Post-Exploitation Findings"
-  },
-  "https://www.zscaler.com/blogs/security-research/2cloader-new-malware-loader-delivering-vidar-and-remus": {
-    "ts": "2026-09-30T18:58:52.905463+00:00",
-    "title": "2CLoader: A New Malware Loader Delivering Vidar and Remus"
-  },
-  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-pre-auth-rce-flaw-in-mikrotik-routeros/": {
-    "ts": "2026-09-30T18:58:52.905486+00:00",
-    "title": "CISA warns of critical pre-auth RCE flaw in MikroTik RouterOS"
-  },
-  "https://cybersecuritynews.com/chrome-update-with-32-security-fixes/": {
-    "ts": "2026-09-30T18:58:52.905491+00:00",
-    "title": "Google Releases Chrome Update With 32 Security Fixes for Windows, Mac and Linux"
-  },
-  "https://www.forescout.com/blog/pqc-in-manufacturing-11-must-ask-questions-before-you-upgrade/": {
-    "ts": "2026-09-30T18:58:52.905494+00:00",
-    "title": "PQC in Manufacturing: 11 Must-Ask Questions Before You Upgrade"
-  },
-  "https://gbhackers.com/critical-mikrotik-routeros-vulnerability/": {
-    "ts": "2026-09-30T18:58:52.905498+00:00",
-    "title": "Critical MikroTik RouterOS Vulnerability Exposes Devices to Remote Code Execution"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/air-force-members-sentenced-bec-phishing/": {
-    "ts": "2026-09-30T18:58:53.134466+00:00",
-    "title": "Former US Air Force members behind million-dollar BEC scheme head to prison"
-  },
-  "https://www.rapid7.com/blog/post/it-higher-education-under-siege-fragmented-security": {
-    "ts": "2026-09-30T18:58:53.371704+00:00",
-    "title": "Higher education is under siege, and fragmented security is making it harder to respond"
-  },
-  "https://securityaffairs.com/200046/security/whipshot-and-slapshot-the-tools-behind-an-active-citrix-netscaler-campaign.html": {
-    "ts": "2026-09-30T18:58:53.608919+00:00",
-    "title": "WHIPSHOT and SLAPSHOT: the tools behind an active Citrix NetScaler campaign"
-  },
-  "https://www.securityweek.com/chrome-firefox-updates-patch-over-100-vulnerabilities/": {
-    "ts": "2026-09-30T18:58:53.838900+00:00",
-    "title": "Chrome, Firefox Updates Patch Over 100 Vulnerabilities"
-  },
-  "https://socradar.io/blog/socradar-asm-armorcode-aspm/": {
-    "ts": "2026-09-30T18:58:54.067267+00:00",
-    "title": "SOCRadar Attack Surface Management Now Integrates with ArmorCode ASPM"
-  },
-  "https://www.bleepingcomputer.com/news/security/russian-state-hackers-use-new-redflick-technique-to-push-malware/": {
-    "ts": "2026-09-30T22:56:17.165068+00:00",
-    "title": "Russian state hackers use new RedFlick technique to push malware"
-  },
-  "https://cybersecuritynews.com/citrix-0-day-vulnerabilities-webshells/": {
-    "ts": "2026-09-30T22:56:17.209879+00:00",
-    "title": "Google Warns of Hackers Actively Exploiting Citrix 0-Day Vulnerabilities to Deploy\u00a0Web Shells"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/malicious-custom-gpts-chatgpt-rat-delivery-lure": {
-    "ts": "2026-09-30T22:56:17.255922+00:00",
-    "title": "Malicious Custom GPTs Turn ChatGPT Into RAT Delivery Lure"
-  },
-  "https://gbhackers.com/supply-chain-intrusions/": {
-    "ts": "2026-09-30T22:56:17.255934+00:00",
-    "title": "Attackers Target Developer Credentials to Expand Supply Chain Intrusions Beyond Source Code"
-  },
-  "https://www.helpnetsecurity.com/2026/09/30/claude-compliance-api-integrations/": {
-    "ts": "2026-09-30T22:56:17.255939+00:00",
-    "title": "Security tools can now scan Claude Enterprise chats and uploads for sensitive data"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/09/30/secure-whats-next-your-guide-to-microsoft-security-at-microsoft-ignite-2026/": {
-    "ts": "2026-09-30T22:56:17.301802+00:00",
-    "title": "\u200b\u200bSecure what\u2019s next: Your guide to Microsoft Security at Microsoft Ignite 2026"
-  },
-  "https://securityaffairs.com/200108/security/watchguard-fixes-critical-fireware-os-flaw-allowing-remote-code-execution.html": {
-    "ts": "2026-09-30T22:56:17.349355+00:00",
-    "title": "WatchGuard fixes critical Fireware OS flaw allowing remote code execution"
-  },
-  "https://www.securityweek.com/anthropic-flags-ai-agent-liability-risks-as-openai-faces-hacking-lawsuit/": {
-    "ts": "2026-09-30T22:56:17.393809+00:00",
-    "title": "Anthropic Flags AI Agent Liability Risks as OpenAI Faces Hacking Lawsuit"
-  },
-  "https://thehackernews.com/2026/09/attackers-abuse-msp360-to-deploy.html": {
-    "ts": "2026-09-30T22:56:17.439757+00:00",
-    "title": "Attackers Abuse MSP360 to Deploy ScreenConnect in Dual-RMM Phishing Attacks"
-  },
-  "https://www.theregister.com/security/2026/09/30/irony-alert-openai-whines-that-chinese-model-stole-its-special-ip-that-it-stole-from-everybody-else/5300285": {
-    "ts": "2026-09-30T22:56:17.484686+00:00",
-    "title": "Irony alert: OpenAI whines that Chinese model stole its special IP that it stole from everybody else"
-  },
-  "https://threatmon.io/shinyhunters-claims-fbijobs-gov-breach-new-zero-day-cve-2026-35273-bypass-or-third-party-failure/": {
-    "ts": "2026-09-30T22:56:17.530977+00:00",
-    "title": "ShinyHunters Claims FBIJobs.gov Breach: New Zero-Day, CVE-2026-35273 Bypass, or Third-Party Failure?"
-  },
-  "https://www.bleepingcomputer.com/news/security/divd-says-zammad-zero-days-enabled-ai-driven-network-breach/": {
-    "ts": "2026-09-30T22:56:17.577017+00:00",
-    "title": "DIVD says Zammad zero-days enabled AI-driven network breach"
-  },
-  "https://cybersecuritynews.com/russian-hackers-2/": {
-    "ts": "2026-09-30T22:56:17.625899+00:00",
-    "title": "Russian Hackers Target 100+ Organizations With New RedFlick Phishing Attack"
-  },
-  "https://www.darkreading.com/cyber-risk/trump-tech-giants-strike-voluntary-ai-safety-accord": {
-    "ts": "2026-09-30T22:56:17.625911+00:00",
-    "title": "Trump, Tech Giants Strike Voluntary AI Safety Accord"
-  },
-  "https://gbhackers.com/best-iga-tools/": {
-    "ts": "2026-09-30T22:56:17.625916+00:00",
-    "title": "12 Best IGA Tools in 2026: The Ranked Buyer\u2019s Guide"
-  },
-  "https://www.securityweek.com/russian-apt-star-blizzard-uses-redflick-infection-chain-in-recent-attacks/": {
-    "ts": "2026-09-30T22:56:17.672547+00:00",
-    "title": "Russian APT Star Blizzard Uses \u2018RedFlick\u2019 Infection Chain in Recent Attacks"
-  },
-  "https://thehackernews.com/2026/09/cisco-warns-of-attackers-exploiting.html": {
-    "ts": "2026-09-30T22:56:17.717651+00:00",
-    "title": "Cisco Warns of Attackers Exploiting Critical Authentication Bypass in SD-WAN Manager"
-  },
-  "https://www.theregister.com/security/2026/09/30/spectre-bug-is-back-this-time-to-haunt-jit-engines/5299937": {
-    "ts": "2026-09-30T22:56:17.765330+00:00",
-    "title": "Spectre bug is back, this time to haunt JIT engines"
-  },
-  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-sd-wan-authentication-bypass-zero-day-exploited-in-attacks/": {
-    "ts": "2026-09-30T22:56:17.809456+00:00",
-    "title": "Cisco warns of new SD-WAN zero-day exploited in attacks"
-  },
-  "https://cybersecuritynews.com/phishing-response-3-steps-soc-teams-can-take-to-investigate-threats-faster/": {
-    "ts": "2026-09-30T22:56:17.857213+00:00",
-    "title": "Phishing Response: 3 Steps SOC Teams Can Take to Investigate Threats Faster"
-  },
-  "https://www.darkreading.com/cybersecurity-careers/ai-reshapes-soc-career-ladder": {
-    "ts": "2026-09-30T22:56:17.857225+00:00",
-    "title": "As AI Reshapes the SOC Career Ladder, Satisfaction Rises for 91%, but Entry Gets Harder for Nearly Half"
-  },
-  "https://gbhackers.com/google-chrome-154-update/": {
-    "ts": "2026-09-30T22:56:17.857229+00:00",
-    "title": "Google Chrome 154 Update Fixes 32 Security Flaws Including Critical ANGLE Bug"
-  },
-  "https://www.securityweek.com/shinyhunters-defiant-after-fbi-calls-on-members-to-come-forward/": {
-    "ts": "2026-09-30T22:56:17.902547+00:00",
-    "title": "ShinyHunters Defiant After FBI Calls on Members to Come Forward"
-  },
-  "https://thehackernews.com/2026/09/attackers-abuse-chatgpt-custom-gpts-to.html": {
-    "ts": "2026-09-30T22:56:17.951597+00:00",
-    "title": "Attackers Abuse ChatGPT Custom GPTs to Deliver RAT via ClickFix Lures"
-  },
-  "https://www.bleepingcomputer.com/news/security/ais-third-wave-coworkers-break-the-security-model-that-worked-for-agents/": {
-    "ts": "2026-09-30T22:56:17.951613+00:00",
-    "title": "AI's Third Wave: Coworkers Break the Security Model That Worked for Agents"
-  },
-  "https://cybersecuritynews.com/paperphone-headless/": {
-    "ts": "2026-09-30T22:56:18.005521+00:00",
-    "title": "PaperPhone Headless Browser Network Uses 75,000 IPs and Fabricated Mobile Identities Across 43 Countries"
-  },
-  "https://gbhackers.com/msp360-and-rmm-abuse/": {
-    "ts": "2026-09-30T22:56:18.049957+00:00",
-    "title": "Hackers Abuse MSP360 and ScreenConnect RMM Tools for Persistent Access and Credential Theft"
-  },
-  "https://www.securityweek.com/high-severity-vulnerabilities-patched-in-openssl-wolfssl/": {
-    "ts": "2026-09-30T22:56:18.094854+00:00",
-    "title": "High-Severity Vulnerabilities Patched in OpenSSL, WolfSSL"
-  },
-  "https://thehackernews.com/2026/09/us-focused-csuite-phishing-steals.html": {
-    "ts": "2026-09-30T22:56:18.139315+00:00",
-    "title": "US-Focused CSuite Phishing Steals Microsoft 365 Sessions and Deploys RMM Tools for Remote Access"
-  },
-  "https://www.bleepingcomputer.com/news/security/microsoft-to-block-entra-id-script-injection-attacks-starting-october/": {
-    "ts": "2026-09-30T22:56:18.204669+00:00",
-    "title": "Microsoft to block Entra ID script injection attacks starting October"
-  },
   "https://gbhackers.com/hackers-exploit-citrix-netscaler-zero-day/": {
     "ts": "2026-10-01T01:54:01.614398+00:00",
     "title": "Hackers Exploit Citrix NetScaler Zero-Day to Gain Root Access and Deploy Web Shells"
@@ -21454,5 +21214,121 @@
   "https://threats.wiz.io/all-incidents/winstar-exposed-app-database": {
     "ts": "2026-11-29T17:31:54.500158+00:00",
     "title": "WinStar exposed app database (Research)"
+  },
+  "https://threats.wiz.io/all-incidents/zenlayer-exposed-database": {
+    "ts": "2026-11-29T23:50:07.003752+00:00",
+    "title": "Zenlayer exposed database (Research)"
+  },
+  "https://threats.wiz.io/all-incidents/wrk-exposed-database": {
+    "ts": "2026-11-29T23:50:07.603664+00:00",
+    "title": "wrk-exposed-database (Research)"
+  },
+  "https://threats.wiz.io/all-incidents/almerys-incident": {
+    "ts": "2026-11-29T23:50:09.446237+00:00",
+    "title": "Almerys incident (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/viamedis-incident": {
+    "ts": "2026-11-29T23:50:10.083701+00:00",
+    "title": "Viamedis incident (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/c3pool-mining-via-confluence-vulnerability": {
+    "ts": "2026-11-29T23:50:10.730690+00:00",
+    "title": "C3Pool mining via Confluence vulnerability (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/windows-smartscreen-vulnerability-exploited-by-mispadu-trojan": {
+    "ts": "2026-11-29T23:50:12.006857+00:00",
+    "title": "Windows SmartScreen vulnerability exploited by Mispadu trojan (Campaign)"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/": {
+    "ts": "2026-11-29T23:51:47.446634+00:00",
+    "title": "Defending against ARTEX with Microsoft Perception"
+  },
+  "https://www.morphisec.com/blog/aligning-ai-speed-with-ai-trust-ai-agent-security-insights-for-cisos-and-security-leaders/": {
+    "ts": "2026-11-29T23:51:47.446651+00:00",
+    "title": "Aligning AI Speed with AI Trust: AI Agent Security Insights for CISOs and Security Leaders"
+  },
+  "https://www.sekoia.com/blog/blocklist-in-sekoia": {
+    "ts": "2026-11-29T23:51:47.446656+00:00",
+    "title": "Implementing blocklists in the Sekoia SOC platform"
+  },
+  "https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/": {
+    "ts": "2026-11-29T23:51:47.446660+00:00",
+    "title": "Timeshare exit scams: From fake buyers to recovery fraud"
+  },
+  "https://www.zscaler.com/blogs/security-research/ransomware-leverage-growing-terabyte-takeaways-threatlabz-2026-ransomware": {
+    "ts": "2026-11-29T23:51:47.447017+00:00",
+    "title": "Ransomware Leverage is Growing by the Terabyte: Takeaways from ThreatLabz 2026 Ransomware Report"
+  },
+  "https://www.sekoia.com/blog/ransomware-driven-data-exfiltration-techniques-and-implications": {
+    "ts": "2026-11-29T23:51:47.447025+00:00",
+    "title": "Ransomware-driven data exfiltration: techniques & implications"
+  },
+  "https://threats.wiz.io/all-incidents/bmw-exposed-cloud-storage": {
+    "ts": "2026-11-29T23:51:47.447030+00:00",
+    "title": "BMW exposed cloud storage (Research)"
+  },
+  "https://www.sekoia.com/blog/helldown-ransomware-an-overview-of-this-emerging-threat": {
+    "ts": "2026-11-29T23:51:47.483268+00:00",
+    "title": "Helldown Ransomware: An Overview of this Emerging Threat"
+  },
+  "https://threats.wiz.io/all-incidents/us-internet-exposed-email-server": {
+    "ts": "2026-11-29T23:51:47.483286+00:00",
+    "title": "U.S. Internet exposed email server (Research)"
+  },
+  "https://www.sekoia.com/blog/a-three-beats-waltz-the-ecosystem-behind-chinese-state-sponsored-cyber-threats": {
+    "ts": "2026-11-29T23:51:47.518168+00:00",
+    "title": "China's State-Sponsored Cyber Operations & Ecosystem"
+  },
+  "https://threats.wiz.io/all-incidents/microsoft-smartscreen-vulnerability-exploited-by-water-hydra": {
+    "ts": "2026-11-29T23:51:47.551942+00:00",
+    "title": "Microsoft Smartscreen Vulnerability Exploited by Water Hydra (Campaign)"
+  },
+  "https://www.sekoia.com/blog/clickfix-tactic-revenge-of-detection": {
+    "ts": "2026-11-29T23:51:47.588125+00:00",
+    "title": "ClickFix tactic: Revenge of detection \u2013 Detect Fake CAPTCHA"
+  },
+  "https://threats.wiz.io/all-incidents/cgi-federal-incident": {
+    "ts": "2026-11-29T23:51:47.623980+00:00",
+    "title": "CGI Federal incident (Incident)"
+  },
+  "https://www.sekoia.com/blog/clickfix-tactic-the-phantom-meet": {
+    "ts": "2026-11-29T23:51:47.661126+00:00",
+    "title": "ClickFix tactic: The Phantom Meet Infostealer Campaign"
+  },
+  "https://www.sekoia.com/blog/mastering-soc-complexity-optimizing-access-management-with-sekoia-defend": {
+    "ts": "2026-11-29T23:51:47.661143+00:00",
+    "title": "Optimizing SOC access management with Sekoia Defend"
+  },
+  "https://www.sekoia.com/blog/mamba-2fa-a-new-contender-in-the-aitm-phishing-ecosystem": {
+    "ts": "2026-11-29T23:51:47.696430+00:00",
+    "title": "Mamba 2FA: A new contender in the AiTM phishing ecosystem"
+  },
+  "https://threats.wiz.io/all-incidents/juniper-support-portal-exposure": {
+    "ts": "2026-11-29T23:51:47.696473+00:00",
+    "title": "Juniper support portal exposure (Research)"
+  },
+  "https://www.sekoia.com/blog/getting-started-with-detection-as-code-and-sekoia-platform": {
+    "ts": "2026-11-29T23:51:47.696480+00:00",
+    "title": "Getting started with Detection-as-Code and Sekoia Platform"
+  },
+  "https://www.sekoia.com/blog/hunting-for-iocs-from-singles-searches-to-an-automated-and-repeatable-process": {
+    "ts": "2026-11-29T23:51:47.696486+00:00",
+    "title": "IoC: Boosting Cyber Threat Intelligence for Better Security Ops"
+  },
+  "https://www.sekoia.com/blog/bulbature-beneath-the-waves-of-gobrat": {
+    "ts": "2026-11-29T23:51:47.737345+00:00",
+    "title": "Bulbature, beneath the waves of GobRAT"
+  },
+  "https://www.sekoia.com/blog/hadooken-and-k4spreader-the-8220-gangs-latest-arsenal": {
+    "ts": "2026-11-29T23:51:47.771326+00:00",
+    "title": "Hadooken and K4Spreader: The 8220 Gang's Latest Arsenal"
+  },
+  "https://threats.wiz.io/all-incidents/cryptojacking-via-azure-batch": {
+    "ts": "2026-11-29T23:51:47.803749+00:00",
+    "title": "Cryptojacking via Azure Batch (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/football-australia-exposed-cloud-key": {
+    "ts": "2026-11-29T23:51:47.837795+00:00",
+    "title": "Football Australia exposed cloud key (Research)"
   }
 }

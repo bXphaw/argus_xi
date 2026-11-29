@@ -44,6 +44,21 @@
       "category": "apt_campaign",
       "title": "SSH-Snake Confluence targeting campaign (Campaign)",
       "url": "https://threats.wiz.io/all-incidents/ssh-snake-confluence-targeting-campaign"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+    },
+    {
+      "category": "malware_linux",
+      "title": "Helldown Ransomware: An Overview of this Emerging Threat",
+      "url": "https://www.sekoia.com/blog/helldown-ransomware-an-overview-of-this-emerging-threat"
+    },
+    {
+      "category": "new_technique",
+      "title": "Mamba 2FA: A new contender in the AiTM phishing ecosystem",
+      "url": "https://www.sekoia.com/blog/mamba-2fa-a-new-contender-in-the-aitm-phishing-ecosystem"
     }
   ],
   "last_sent_date": "2026-11-29"
