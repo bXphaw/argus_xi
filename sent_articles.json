@@ -1,40 +1,4 @@
 {
-  "https://gbhackers.com/hackers-exploit-citrix-netscaler-zero-day/": {
-    "ts": "2026-10-01T01:54:01.614398+00:00",
-    "title": "Hackers Exploit Citrix NetScaler Zero-Day to Gain Root Access and Deploy Web Shells"
-  },
-  "https://thehackernews.com/2026/09/openssl-fixes-high-severity-dtls-flaw.html": {
-    "ts": "2026-10-01T01:54:03.789407+00:00",
-    "title": "OpenSSL Fixes High-Severity DTLS Flaw That Can Leak Heap Memory Unencrypted"
-  },
-  "https://cybersecuritynews.com/supply-chain-attacks/": {
-    "ts": "2026-10-01T01:54:25.553921+00:00",
-    "title": "Supply Chain Attacks Turn Developer Machines Into Gateways for Cloud Breaches"
-  },
-  "https://www.securityweek.com/ftc-is-investigating-openai-and-anthropic-over-possible-risks-to-consumers/": {
-    "ts": "2026-10-01T01:54:25.553948+00:00",
-    "title": "FTC is Investigating OpenAI and Anthropic Over Possible risks to Consumers"
-  },
-  "https://thehackernews.com/2026/09/attackers-exploit-netscaler-flaw-for.html": {
-    "ts": "2026-10-01T01:54:25.598589+00:00",
-    "title": "Attackers Exploit NetScaler Flaw for Root Access, Deploy WHIPSHOT and SLAPSHOT"
-  },
-  "https://cybersecuritynews.com/remote-access-tools/": {
-    "ts": "2026-10-01T01:54:25.647594+00:00",
-    "title": "Hackers Disguise Remote Access Tools as Zoom and PDF Installers to Take Over PCs"
-  },
-  "https://cybersecuritynews.com/ai-coding-agents-leak-internal-screenshots/": {
-    "ts": "2026-10-01T01:54:25.647612+00:00",
-    "title": "AI Coding Agents Leak 13,000+ Internal Screenshots From 300+ Companies on GitHub"
-  },
-  "https://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html": {
-    "ts": "2026-10-01T01:54:25.719433+00:00",
-    "title": "Citrix NetScaler CVE-2026-88772 Exploit Details Show Pre-Auth Path to Shellcode Execution"
-  },
-  "https://cybersecuritynews.com/hackers-turned-a-papercut-print-server/": {
-    "ts": "2026-10-01T01:54:25.767615+00:00",
-    "title": "Hackers Turned a PaperCut Print Server Into a Path to the Domain Controller"
-  },
   "https://gbhackers.com/hpe-instant-on-ap-flaws/": {
     "ts": "2026-10-01T08:34:36.583783+00:00",
     "title": "HPE Instant On AP Flaws Let Unauthenticated Attackers Execute Arbitrary Commands"
@@ -21330,5 +21294,125 @@
   "https://threats.wiz.io/all-incidents/football-australia-exposed-cloud-key": {
     "ts": "2026-11-29T23:51:47.837795+00:00",
     "title": "Football Australia exposed cloud key (Research)"
+  },
+  "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html": {
+    "ts": "2026-11-30T07:07:44.518757+00:00",
+    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic"
+  },
+  "https://threats.wiz.io/all-incidents/sliver-deployment-via-confluence--vulnerability": {
+    "ts": "2026-11-30T07:07:44.542557+00:00",
+    "title": "Sliver deployment via Confluence\n  vulnerability (Campaign)"
+  },
+  "https://gbhackers.com/new-balance-japan-data-breach/": {
+    "ts": "2026-11-30T07:07:45.930677+00:00",
+    "title": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records"
+  },
+  "https://threats.wiz.io/all-incidents/mimo-cryptomining-campaign": {
+    "ts": "2026-11-30T07:07:59.038793+00:00",
+    "title": "Mimo cryptomining campaign (Campaign)"
+  },
+  "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/": {
+    "ts": "2026-11-30T07:09:08.135785+00:00",
+    "title": "Ubuntu NoisyTCP and KVM Vulnerabilities Remain Unpatched, Researcher Warns"
+  },
+  "https://gbhackers.com/azalea-agent-malware/": {
+    "ts": "2026-11-30T07:09:08.192549+00:00",
+    "title": "Azalea Agent Malware Targets Ukrainian Government Through Fake Military Funding Emails"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/": {
+    "ts": "2026-11-30T07:09:08.192564+00:00",
+    "title": "Vulnerability Discovery and Exploitation Trends in the AI Era"
+  },
+  "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/": {
+    "ts": "2026-11-30T07:09:08.192568+00:00",
+    "title": "Why the current security turmoil is CISOs\u2019 best opportunity in years"
+  },
+  "https://www.recordedfuture.com/blog/autonomous-defense-platform": {
+    "ts": "2026-11-30T07:09:08.192571+00:00",
+    "title": "Recorded Future Debuts Autonomous Defense, Built for Machine-Speed Threats"
+  },
+  "https://www.zscaler.com/blogs/security-research/2cloader-new-malware-loader-delivering-vidar-and-remus": {
+    "ts": "2026-11-30T07:09:08.238101+00:00",
+    "title": "2CLoader: A New Malware Loader Delivering Vidar and Remus"
+  },
+  "https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/": {
+    "ts": "2026-11-30T07:09:08.280431+00:00",
+    "title": "CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records"
+  },
+  "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/": {
+    "ts": "2026-11-30T07:09:08.327822+00:00",
+    "title": "Building a SOC team that stays means giving analysts a career path"
+  },
+  "https://threats.wiz.io/all-incidents/cloudflare-incident-following-okta-breach": {
+    "ts": "2026-11-30T07:09:08.371625+00:00",
+    "title": "Cloudflare incident following Okta breach (Incident)"
+  },
+  "https://cybersecuritynews.com/decathlon-data-breach/": {
+    "ts": "2026-11-30T07:09:08.415440+00:00",
+    "title": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses"
+  },
+  "https://gbhackers.com/ai-assistant-cyberattacks/": {
+    "ts": "2026-11-30T07:09:08.466078+00:00",
+    "title": "Rhysida Hackers Use AI Assistant in Cyberattacks, Target Backups and Encrypt Servers"
+  },
+  "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/": {
+    "ts": "2026-11-30T07:09:08.466094+00:00",
+    "title": "Hottest cybersecurity open-source tools of the month: November 2026"
+  },
+  "https://threats.wiz.io/all-incidents/commando-cat-campaign": {
+    "ts": "2026-11-30T07:09:08.508909+00:00",
+    "title": "Commando Cat campaign (Campaign)"
+  },
+  "https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/": {
+    "ts": "2026-11-30T07:09:08.508923+00:00",
+    "title": "Weekly Cybersecurity Newsletter: U.S. Air Force Cloud Breach, SAP Security Incident, 1Password Breach, and More"
+  },
+  "https://gbhackers.com/college-board-hit-by-ai-powered-cyberattack/": {
+    "ts": "2026-11-30T07:09:08.508926+00:00",
+    "title": "College Board Hit by AI-Powered Cyberattack Exposing Student Account Information"
+  },
+  "https://threats.wiz.io/all-incidents/new-relic-incident-november-2023": {
+    "ts": "2026-11-30T07:09:08.508929+00:00",
+    "title": "New Relic incident (November 2023) (Incident)"
+  },
+  "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/": {
+    "ts": "2026-11-30T07:09:08.508932+00:00",
+    "title": "Qualified E-Signature Certified a Plaintext Leak: 830-Page GDPR Export Exposes 905,672 Characters Under 1,044 Black Bars"
+  },
+  "https://threats.wiz.io/all-incidents/dangerdev-ses-abuse-incident": {
+    "ts": "2026-11-30T07:09:08.508935+00:00",
+    "title": "DangerDev SES abuse incident (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/trigona-ransomware-infecting-misconfigured-mssql-servers": {
+    "ts": "2026-11-30T07:09:08.508938+00:00",
+    "title": "trigona-ransomware-infecting-misconfigured-mssql-servers (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/mercedes-benz-source-code-exposure": {
+    "ts": "2026-11-30T07:09:08.508940+00:00",
+    "title": "Mercedes-Benz source code exposure (Research)"
+  },
+  "https://threats.wiz.io/all-incidents/ecs-fargate-cryptojacking": {
+    "ts": "2026-11-30T07:09:08.555773+00:00",
+    "title": "ECS Fargate cryptojacking (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/s3-data-exfiltration": {
+    "ts": "2026-11-30T07:09:08.598585+00:00",
+    "title": "S3 data exfiltration (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/microsoft-email-exfiltration-by-nobelium": {
+    "ts": "2026-11-30T07:09:08.641427+00:00",
+    "title": "Microsoft email exfiltration by Nobelium (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/from-activemq-to-godzilla-webshell": {
+    "ts": "2026-11-30T07:09:08.686606+00:00",
+    "title": "From ActiveMQ to Godzilla webshell (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/9hits-docker-campaign": {
+    "ts": "2026-11-30T07:09:08.729518+00:00",
+    "title": "9hits Docker campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/androxgh0st-usage-2024": {
+    "ts": "2026-11-30T07:09:08.776317+00:00",
+    "title": "AndroxGh0st usage (2024) (Campaign)"
   }
 }
