@@ -1,244 +1,4 @@
 {
-  "https://gbhackers.com/hpe-instant-on-ap-flaws/": {
-    "ts": "2026-10-01T08:34:36.583783+00:00",
-    "title": "HPE Instant On AP Flaws Let Unauthenticated Attackers Execute Arbitrary Commands"
-  },
-  "https://asec.ahnlab.com/en/95669/": {
-    "ts": "2026-10-01T08:36:33.032058+00:00",
-    "title": "Ransom & Dark Web Issues Week 1, October 2026"
-  },
-  "https://www.bleepingcomputer.com/news/security/metamask-discloses-security-incident-affecting-its-infrastructure/": {
-    "ts": "2026-10-01T08:36:33.032071+00:00",
-    "title": "Metamask discloses security incident affecting its infrastructure"
-  },
-  "https://cybersecuritynews.com/teamviewer-vulnerabilities/": {
-    "ts": "2026-10-01T08:36:33.032076+00:00",
-    "title": "Critical TeamViewer Vulnerabilities Enable Code Execution Attacks Via Remote Session"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/ai-soc-entry-jobs/": {
-    "ts": "2026-10-01T08:36:33.032079+00:00",
-    "title": "Many expect AI in the SOC to make entry jobs harder to get"
-  },
-  "https://securityaffairs.com/200126/hacking/ai-agent-chains-zammad-zero-days-to-take-over-divd-systems-in-seconds.html": {
-    "ts": "2026-10-01T08:36:33.120153+00:00",
-    "title": "AI Agent Chains Zammad Zero-Days To Take Over DIVD Systems in Seconds"
-  },
-  "https://www.securityweek.com/cisco-patches-exploited-catalyst-sd-wan-zero-day-vulnerability/": {
-    "ts": "2026-10-01T08:36:33.209908+00:00",
-    "title": "Cisco Patches Exploited Catalyst SD-WAN Zero-Day Vulnerability"
-  },
-  "https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters": {
-    "ts": "2026-10-01T08:36:33.305160+00:00",
-    "title": "Gotta Breach 'Em All! The Journey Of ShinyHunters"
-  },
-  "https://socradar.io/blog/cve-2026-86950-apple-coregraphics-zero-day/": {
-    "ts": "2026-10-01T08:36:33.394615+00:00",
-    "title": "CVE-2026-86950: Apple CoreGraphics Zero-Day"
-  },
-  "https://thehackernews.com/2026/10/apple-coregraphics-poc-emerges-as.html": {
-    "ts": "2026-10-01T08:36:33.483181+00:00",
-    "title": "Apple CoreGraphics PoC Emerges as WhatsApp PDF Checks Hint at Possible Delivery Path"
-  },
-  "https://cybersecuritynews.com/new-2cloader-malware/": {
-    "ts": "2026-10-01T08:36:33.568458+00:00",
-    "title": "New 2CLoader Malware Evades Security Tools to Deploy Vidar and Remus Stealers"
-  },
-  "https://gbhackers.com/multiple-modsecurity-vulnerabilities/": {
-    "ts": "2026-10-01T08:36:33.568469+00:00",
-    "title": "Multiple ModSecurity Vulnerabilities Let Attackers Bypass WAF Rules and Execute Malicious Requests"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/google-ai-discovered-vulnerabilities-remote-code-execution/": {
-    "ts": "2026-10-01T08:36:33.568474+00:00",
-    "title": "The vulnerabilities AI finds are the ones attackers want"
-  },
-  "https://www.securityweek.com/google-launches-gemini-4-argon-with-guardrail-free-access-for-vetted-defenders/": {
-    "ts": "2026-10-01T08:36:33.568478+00:00",
-    "title": "Google Launches Gemini 4 Argon With Guardrail-Free Access for Vetted Defenders"
-  },
-  "https://socradar.io/blog/operation-talked-russia-ukraine-defense-industry/": {
-    "ts": "2026-10-01T08:36:33.661835+00:00",
-    "title": "Operation Talked: A Russia-Linked Cyber Espionage Campaign Targeting Ukraine\u2019s Defense Industry"
-  },
-  "https://thehackernews.com/2026/10/bitget-confirms-third-party-zero-day.html": {
-    "ts": "2026-10-01T08:36:33.751470+00:00",
-    "title": "Bitget Confirms Third-Party Zero-Day Behind $387.5 Million Cryptocurrency Theft"
-  },
-  "https://cybersecuritynews.com/cisco-sd-wan-manager-0-day-flaw/": {
-    "ts": "2026-10-01T08:36:33.842292+00:00",
-    "title": "Cisco SD-WAN Manager Authentication 0-day Vulnerability Actively Exploited in the Wild"
-  },
-  "https://gbhackers.com/critical-cisco-sd-wan-vulnerability/": {
-    "ts": "2026-10-01T08:36:33.930999+00:00",
-    "title": "Critical Cisco SD-WAN Vulnerability Lets Remote Attackers Bypass Authentication as Admin"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/employment-scam-victims-research/": {
-    "ts": "2026-10-01T08:36:33.931009+00:00",
-    "title": "Employment scam victims tripled at financial firms in 21 countries"
-  },
-  "https://thehackernews.com/2026/10/metamask-security-incident-prompts-exit.html": {
-    "ts": "2026-10-01T08:36:33.931050+00:00",
-    "title": "MetaMask Security Incident Prompts Exit of Affected Ethereum Validators"
-  },
-  "https://cybersecuritynews.com/internet-society-launches-global-online-trust-and-safety-hub-as-part-of-its-safer-internet-initiative/": {
-    "ts": "2026-10-01T08:36:33.931059+00:00",
-    "title": "Internet Society Launches Global Online Trust and Safety Hub as Part of Its Safer Internet Initiative"
-  },
-  "https://gbhackers.com/microsoft-defender-exclusions/": {
-    "ts": "2026-10-01T08:36:34.018843+00:00",
-    "title": "Hackers Hide Microsoft Defender Exclusions From Admins to Evade Antivirus Scans"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/google-gemini-4-argon/": {
-    "ts": "2026-10-01T08:36:34.106928+00:00",
-    "title": "Google says Gemini 4 Argon can find and patch critical software flaws"
-  },
-  "https://thehackernews.com/2026/10/citrix-netscaler-post-exploitation.html": {
-    "ts": "2026-10-01T08:36:34.191881+00:00",
-    "title": "Citrix NetScaler Post-Exploitation Payload Creates Superuser, Maps Web Shell to CSS-Like URLs"
-  },
-  "https://cybersecuritynews.com/copyescape-docker-flaw/": {
-    "ts": "2026-10-01T08:36:34.280760+00:00",
-    "title": "CopyEscape Docker Flaw Lets Malicious Containers Overwrite Host Files and Gain Root Access"
-  },
-  "https://gbhackers.com/zimbra-vulnerability-exploited/": {
-    "ts": "2026-10-01T08:36:34.391890+00:00",
-    "title": "Zimbra Vulnerability Exploited to Gain Root Access and Steal Mailbox Authentication Secrets"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/product-showcase-proton-drive/": {
-    "ts": "2026-10-01T08:36:34.391902+00:00",
-    "title": "Product showcase: Proton Drive end-to-end encrypted cloud storage"
-  },
-  "https://gbhackers.com/ai-agents-expose-13000-developer-screenshots/": {
-    "ts": "2026-10-01T08:36:34.391907+00:00",
-    "title": "AI Agents Expose 13,000+ Developer Screenshots Across 900+ GitHub Repositories"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/synthid-bio-watermark/": {
-    "ts": "2026-10-01T08:36:34.391911+00:00",
-    "title": "Google\u2019s SynthID Bio can watermark AI-designed protein binders without breaking them"
-  },
-  "https://gbhackers.com/2cloader-malware/": {
-    "ts": "2026-10-01T08:36:34.481946+00:00",
-    "title": "New 2CLoader Malware Uses Anti-VM and API Hooking to Deliver Vidar and Remus Stealers"
-  },
-  "https://www.bleepingcomputer.com/news/security/police-dismantle-killsec-ransomware-gang-allegedly-led-by-16-year-old/": {
-    "ts": "2026-10-01T16:12:16.685351+00:00",
-    "title": "Police dismantle KillSec ransomware gang allegedly led by 16-year-old"
-  },
-  "https://blog.talosintelligence.com/the-fine-art-of-frustrating-the-adversary/": {
-    "ts": "2026-10-01T16:12:16.685372+00:00",
-    "title": "The Fine Art of Frustrating the Adversary"
-  },
-  "https://cybersecuritynews.com/hackers-built-a-windows-backdoor/": {
-    "ts": "2026-10-01T16:12:16.879691+00:00",
-    "title": "Hackers Built a Windows Backdoor Whose Entire C2 Lives Inside Microsoft 365"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/warlock-ransomware-spanish-portuguese": {
-    "ts": "2026-10-01T16:12:17.068283+00:00",
-    "title": "Warlock Ransomware Hits Large Spanish, Portuguese Orgs"
-  },
-  "https://www.forescout.com/blog/federal-pqc-orders-are-here-how-to-prioritize-migration-before-q-day/": {
-    "ts": "2026-10-01T16:12:17.068304+00:00",
-    "title": "Federal PQC Orders Are Here: How to Prioritize Migration Before Q-Day"
-  },
-  "https://gbhackers.com/terminalfix-attacks/": {
-    "ts": "2026-10-01T16:12:17.257865+00:00",
-    "title": "TerminalFix Attacks Deploy Lorem Ipsum Loader to Create Covert Tunnels Into Corporate Networks"
-  },
-  "https://www.group-ib.com/blog/milk-dragon-nailong-phishing-kit/": {
-    "ts": "2026-10-01T16:12:17.447325+00:00",
-    "title": "Milk Dragon: Huge Discounts on Social Media? Think Twice Before You Buy"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/killsec-ransomware-16-year-old-main-operator-arrested/": {
-    "ts": "2026-10-01T16:12:17.638195+00:00",
-    "title": "16-year-old suspected leader of KillSec ransomware group arrested"
-  },
-  "https://lab52.io/blog/backdoors-in-the-dungeon-turn-mqtt-abused-by-dragonforce/": {
-    "ts": "2026-10-01T16:12:17.834022+00:00",
-    "title": "Backdoors in the Dungeon \u2013 TURN & MQTT Abused by DragonForce"
-  },
-  "https://www.malwarebytes.com/blog/ai/2026/10/shadow-ai-explained-the-work-shortcut-that-could-leak-your-companys-secrets": {
-    "ts": "2026-10-01T16:12:18.025794+00:00",
-    "title": "Shadow AI explained: The work shortcut that could leak your company\u2019s secrets"
-  },
-  "https://blogs.microsoft.com/on-the-issues/2026/10/01/preparing-governments-for-an-era-of-interconnected-cyber-risk/": {
-    "ts": "2026-10-01T16:12:18.025812+00:00",
-    "title": "Preparing governments for an era of interconnected cyber risk"
-  },
-  "https://www.rapid7.com/blog/post/ai-changing-security-operations-center-roles-soc": {
-    "ts": "2026-10-01T16:12:18.025816+00:00",
-    "title": "How AI Is Changing the Roles Required in the Security Operations Center"
-  },
-  "https://securityaffairs.com/200187/uncategorized/inside-gemini-4-argon-the-model-google-is-testing-on-its-own-infrastructure-first.html": {
-    "ts": "2026-10-01T16:12:18.025819+00:00",
-    "title": "Inside Gemini 4 Argon, the model Google is testing on its own infrastructure first"
-  },
-  "https://www.securityweek.com/hacker-conversations-rob-juncker-a-knock-at-the-door-and-a-moral-compass/": {
-    "ts": "2026-10-01T16:12:18.025823+00:00",
-    "title": "Hacker Conversations: Rob Juncker, a Knock at the Door and a Moral Compass"
-  },
-  "https://socradar.io/blog/teamviewer-fixes-five-remote-access-flaws/": {
-    "ts": "2026-10-01T16:12:18.025825+00:00",
-    "title": "TeamViewer Fixes Five Remote Access Flaws"
-  },
-  "https://www.security.com/threat-intelligence/warlock-ransomware-critical-infrastructure": {
-    "ts": "2026-10-01T16:12:18.222329+00:00",
-    "title": "Warlock Ransomware Attackers Hit Water and Telecom Operators"
-  },
-  "https://thehackernews.com/2026/10/wordpress-backdoor-rebuilds-itself.html": {
-    "ts": "2026-10-01T16:12:18.416957+00:00",
-    "title": "WordPress Backdoor Rebuilds Itself After Cleanup Using Files, Database, and Shared Memory"
-  },
-  "https://www.theregister.com/security/2026/10/01/microsoft-catches-hackers-exploiting-zimbra-bug-before-disclosure/5300543": {
-    "ts": "2026-10-01T16:12:18.607298+00:00",
-    "title": "Microsoft catches hackers exploiting Zimbra bug before disclosure"
-  },
-  "https://threatmon.io/an-open-server-an-exposed-toolkit-inside-a-viva-aerobus-linked-intrusion/": {
-    "ts": "2026-10-01T16:12:18.796490+00:00",
-    "title": "An Open Server, an Exposed Toolkit Inside a Viva Aerobus-Linked Intrusion"
-  },
-  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-september-2026/": {
-    "ts": "2026-10-01T16:12:18.987274+00:00",
-    "title": "This month in security with Tony Anscombe \u2013 September 2026 edition"
-  },
-  "https://www.zscaler.com/blogs/security-research/access-exfiltration-what-defenders-need-know": {
-    "ts": "2026-10-01T16:12:18.987292+00:00",
-    "title": "From Access to Exfiltration: What Defenders Need to Know"
-  },
-  "https://www.bleepingcomputer.com/news/security/the-day-one-hole-in-zero-trust-architecture/": {
-    "ts": "2026-10-01T16:12:18.987296+00:00",
-    "title": "The Day-One Hole in Zero Trust Architecture"
-  },
-  "https://cybersecuritynews.com/16-year-old-leader-killsec-ransomware/": {
-    "ts": "2026-10-01T16:12:19.175814+00:00",
-    "title": "16-year-old Alleged KillSec Ransomware Group Leader Arrested, Servers Dismantled"
-  },
-  "https://gbhackers.com/next-js-imageresponse-vulnerability/": {
-    "ts": "2026-10-01T16:12:19.376991+00:00",
-    "title": "Next.js ImageResponse Vulnerability Lets Remote Attackers Execute Code Through SVG Content"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/divd-agentic-ai-attack-breach/": {
-    "ts": "2026-10-01T16:12:19.571072+00:00",
-    "title": "AI agent used Zammad zero-days to breach Dutch vulnerability disclosure non-profit"
-  },
-  "https://www.malwarebytes.com/blog/product/2026/10/malwarebytes-earns-another-top-product-award-in-independent-testing": {
-    "ts": "2026-10-01T16:12:19.760123+00:00",
-    "title": "Malwarebytes earns another Top Product award in independent testing"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/01/insights-from-the-2026-microsoft-digital-defense-report/": {
-    "ts": "2026-10-01T16:12:19.955415+00:00",
-    "title": "Insights from the 2026 Microsoft Digital Defense Report"
-  },
-  "https://securityaffairs.com/200175/hacking/public-poc-released-for-apple-coregraphics-zero-day-cve-2026-86950.html": {
-    "ts": "2026-10-01T16:12:20.145806+00:00",
-    "title": "Public PoC Released for Apple CoreGraphics Zero-Day CVE-2026-86950"
-  },
-  "https://www.securityweek.com/enterprises-struggle-to-prepare-for-ai-and-quantum-threats-pwc-says/": {
-    "ts": "2026-10-01T16:12:20.335031+00:00",
-    "title": "Enterprises Struggle to Prepare for AI and Quantum Threats, PwC Says"
-  },
-  "https://socradar.io/blog/cve-2026-76504-cisco-sd-wan-flaw/": {
-    "ts": "2026-10-01T16:12:20.524693+00:00",
-    "title": "CVE-2026-76504: Cisco SD-WAN Flaw Exploited"
-  },
   "https://www.helpnetsecurity.com/2026/10/01/pentagon-dmdc-data-breach-3-million-people/": {
     "ts": "2026-10-01T21:40:50.816289+00:00",
     "title": "Pentagon breach exposes personal data of more than 3 million people"
@@ -21414,5 +21174,125 @@
   "https://threats.wiz.io/all-incidents/androxgh0st-usage-2024": {
     "ts": "2026-11-30T07:09:08.776317+00:00",
     "title": "AndroxGh0st usage (2024) (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/pytorch-github-misconfiguration": {
+    "ts": "2026-11-30T20:59:17.477382+00:00",
+    "title": "PyTorch GitHub misconfiguration (Research)"
+  },
+  "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
+    "ts": "2026-11-30T21:00:40.400481+00:00",
+    "title": "German drugstore dm discloses Bazaarvoice customer data breach"
+  },
+  "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/": {
+    "ts": "2026-11-30T21:00:40.608597+00:00",
+    "title": "30th November \u2013 Threat Intelligence Report"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/": {
+    "ts": "2026-11-30T21:00:40.608617+00:00",
+    "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On"
+  },
+  "https://cybersecuritynews.com/google-confirms-account-suspension-error/": {
+    "ts": "2026-11-30T21:00:40.608621+00:00",
+    "title": "Google Confirms Account Suspension Error, Expands SMS Verification"
+  },
+  "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell": {
+    "ts": "2026-11-30T21:00:40.786985+00:00",
+    "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell"
+  },
+  "https://gbhackers.com/wordpress-zero-days/": {
+    "ts": "2026-11-30T21:00:40.973325+00:00",
+    "title": "Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets"
+  },
+  "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/": {
+    "ts": "2026-11-30T21:00:41.152800+00:00",
+    "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs"
+  },
+  "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach": {
+    "ts": "2026-11-30T21:00:41.338300+00:00",
+    "title": "Hackers trigger password resets in College Board breach"
+  },
+  "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages": {
+    "ts": "2026-11-30T21:00:41.518442+00:00",
+    "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages"
+  },
+  "https://www.recordedfuture.com/blog/digital-organizational-risk": {
+    "ts": "2026-11-30T21:00:41.705369+00:00",
+    "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence"
+  },
+  "https://securityaffairs.com/204320/malware/godfather-tech-one-android-toolkit-182-banks-on-the-menu.html": {
+    "ts": "2026-11-30T21:00:41.885497+00:00",
+    "title": "Godfather Tech: One Android Toolkit, 182 Banks on the Menu"
+  },
+  "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/": {
+    "ts": "2026-11-30T21:00:41.885517+00:00",
+    "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering"
+  },
+  "https://socradar.io/blog/rsa-2048-break-rumor-ai-cryptanalysis/": {
+    "ts": "2026-11-30T21:00:41.885521+00:00",
+    "title": "RSA-2048 Is Not Broken: What\u2019s Behind the AI Lab Rumor"
+  },
+  "https://www.security.com/product-insights/historic-first-endpoint-security": {
+    "ts": "2026-11-30T21:00:41.885524+00:00",
+    "title": "A Historic First for Endpoint Security"
+  },
+  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": {
+    "ts": "2026-11-30T21:00:42.071055+00:00",
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
+  },
+  "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478": {
+    "ts": "2026-11-30T21:00:42.260118+00:00",
+    "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering"
+  },
+  "https://threats.wiz.io/all-incidents/tensorflow-github-misconfiguration": {
+    "ts": "2026-11-30T21:00:42.445709+00:00",
+    "title": "TensorFlow GitHub misconfiguration (Research)"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": {
+    "ts": "2026-11-30T21:00:42.625415+00:00",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+  },
+  "https://cybersecuritynews.com/artex-ai-sold-as-service/": {
+    "ts": "2026-11-30T21:00:42.625435+00:00",
+    "title": "Hackers Started to Sell Fully Configured ARTEX AI Penetration Testing Platform as a Service"
+  },
+  "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026": {
+    "ts": "2026-11-30T21:00:42.625439+00:00",
+    "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights"
+  },
+  "https://gbhackers.com/grapheneos-delays-google-pixel-11-support/": {
+    "ts": "2026-11-30T21:00:42.810669+00:00",
+    "title": "GrapheneOS Delays Google Pixel 11 Support Over Missing Hardware Security Protection"
+  },
+  "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/": {
+    "ts": "2026-11-30T21:00:42.989671+00:00",
+    "title": "SAP stays tight-lipped on breach of its GitHub environment"
+  },
+  "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2": {
+    "ts": "2026-11-30T21:00:43.169075+00:00",
+    "title": "A week in security (November 23 \u2013 November 29)"
+  },
+  "https://securityaffairs.com/204278/cyber-crime/open-directories-expose-a-crew-targeting-us-hospitals-and-law-firms.html": {
+    "ts": "2026-11-30T21:00:43.356953+00:00",
+    "title": "Open Directories Expose a Crew Targeting US Hospitals and Law Firms"
+  },
+  "https://socradar.io/blog/socradar-xti-mcp-microsoft-connector-copilot-studio/": {
+    "ts": "2026-11-30T21:00:43.548442+00:00",
+    "title": "SOCRadar Threat Intelligence Is Now Available as a Connector for Microsoft Copilot Studio Agents"
+  },
+  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": {
+    "ts": "2026-11-30T21:00:43.726419+00:00",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
+  },
+  "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391": {
+    "ts": "2026-11-30T21:00:43.726439+00:00",
+    "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/": {
+    "ts": "2026-11-30T21:00:43.726444+00:00",
+    "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice"
+  },
+  "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/": {
+    "ts": "2026-11-30T21:00:43.905077+00:00",
+    "title": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages"
   }
 }
