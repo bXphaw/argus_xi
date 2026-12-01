@@ -1,236 +1,4 @@
 {
-  "https://www.helpnetsecurity.com/2026/10/01/pentagon-dmdc-data-breach-3-million-people/": {
-    "ts": "2026-10-01T21:40:50.816289+00:00",
-    "title": "Pentagon breach exposes personal data of more than 3 million people"
-  },
-  "https://securityaffairs.com/200152/security/u-s-cisa-adds-cisco-catalyst-sd-wan-manager-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-01T21:41:00.222124+00:00",
-    "title": "U.S. CISA adds Cisco Catalyst SD-WAN Manager\u00a0flaw to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://www.bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites/": {
-    "ts": "2026-10-01T21:42:43.102713+00:00",
-    "title": "Autonomous AI agents tried to hack US, Canadian government websites"
-  },
-  "https://blog.talosintelligence.com/give-yourself-room-to-be-human/": {
-    "ts": "2026-10-01T21:42:43.102728+00:00",
-    "title": "Give yourself room to be human"
-  },
-  "https://cybersecuritynews.com/ftc-investigating-ai-models/": {
-    "ts": "2026-10-01T21:42:43.102731+00:00",
-    "title": "FTC Investigating OpenAI, Anthropic and Other AI Models Over Potential Risks to Customers"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/killsec-ransomware-mastermind-16-year-old": {
-    "ts": "2026-10-01T21:42:43.225850+00:00",
-    "title": "Alleged KillSec Ransomware Mastermind a 16-Year-Old"
-  },
-  "https://gbhackers.com/axios-flaws-let-attackers-bypass-proxy-controls-and-trigger-ssrf-attacks/": {
-    "ts": "2026-10-01T21:42:43.225859+00:00",
-    "title": "Axios Flaws Let Attackers Bypass Proxy Controls and Trigger SSRF Attacks"
-  },
-  "https://www.malwarebytes.com/blog/threat-intel/2026/10/fake-xstocks-pendle-and-other-sites-bait-crypto-users-with-rewards-votes": {
-    "ts": "2026-10-01T21:42:43.338742+00:00",
-    "title": "Fake xStocks, Pendle, and other sites bait crypto users with rewards votes"
-  },
-  "https://securityaffairs.com/200200/cyber-crime/operation-killswitch-police-dismantle-killsec-ransomware-group.html": {
-    "ts": "2026-10-01T21:42:43.458356+00:00",
-    "title": "Operation KillSwitch: Police Dismantle KillSec Ransomware Group"
-  },
-  "https://www.securityweek.com/zero-trust-creator-says-model-holds-firm-against-ai-assisted-attacks/": {
-    "ts": "2026-10-01T21:42:43.572915+00:00",
-    "title": "Zero Trust Creator Says Model Holds Firm Against AI-Assisted Attacks"
-  },
-  "https://www.security.com/feature-stories/symantec-cbx-here": {
-    "ts": "2026-10-01T21:42:43.677489+00:00",
-    "title": "Symantec CBX is Here"
-  },
-  "https://thehackernews.com/2026/10/police-arrest-16-year-old-suspected-of.html": {
-    "ts": "2026-10-01T21:42:43.794176+00:00",
-    "title": "Police Arrest 16-Year-Old Suspected of Running KillSec, Seize Ransomware Leak Site and Servers"
-  },
-  "https://www.theregister.com/security/2026/10/01/ai-agents-hacked-the-hackers-stealing-email-addresses-from-security-research-org/5300652": {
-    "ts": "2026-10-01T21:42:43.910563+00:00",
-    "title": "AI agents hacked the hackers, stealing email addresses from security research org"
-  },
-  "https://www.bleepingcomputer.com/news/security/microsoft-says-threat-actors-are-ahead-in-the-early-ai-race/": {
-    "ts": "2026-10-01T21:42:43.910573+00:00",
-    "title": "Microsoft says threat actors are ahead in the early AI race"
-  },
-  "https://cybersecuritynews.com/fake-zoom-installer-tricks/": {
-    "ts": "2026-10-01T21:42:44.029607+00:00",
-    "title": "Fake Zoom Installer Tricks Mac Users Into Installing New CloudSyncD Backdoor"
-  },
-  "https://gbhackers.com/antino-backdoor/": {
-    "ts": "2026-10-01T21:42:44.140692+00:00",
-    "title": "China-Nexus Hackers Compromise 350 Systems Across Asia With New Antino Backdoor"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/new-cisco-sd-wan-zero-day-exploited-in-the-wild-cve-2026-76504/": {
-    "ts": "2026-10-01T21:42:44.251828+00:00",
-    "title": "New Cisco SD-WAN zero-day exploited in-the-wild (CVE-2026-76504)"
-  },
-  "https://www.malwarebytes.com/blog/privacy/2026/10/pentagon-breach-exposes-social-security-numbers-and-military-records-of-millions": {
-    "ts": "2026-10-01T21:42:44.366377+00:00",
-    "title": "Pentagon breach exposes Social Security numbers and military records of millions"
-  },
-  "https://www.securityweek.com/osavul-lands-10-million-to-spot-hostile-intent-across-cyber-physical-domains/": {
-    "ts": "2026-10-01T21:42:44.472129+00:00",
-    "title": "Osavul Lands $10 Million to Spot Hostile Intent Across Cyber, Physical Domains"
-  },
-  "https://thehackernews.com/2026/10/threatsday-ai-powered-zero-day-chain.html": {
-    "ts": "2026-10-01T21:42:44.585394+00:00",
-    "title": "ThreatsDay: AI-Powered Zero-Day Chain, 543K Live Secrets, Model Inspection RCE and 13 More Stories"
-  },
-  "https://www.theregister.com/security/2026/10/01/eus-hodgepodge-tech-policy-exposes-members-to-chinese-vendor-risks-says-think-tank/5300599": {
-    "ts": "2026-10-01T21:42:44.710416+00:00",
-    "title": "EU\u2019s hodgepodge tech policy exposes members to Chinese vendor risks, says think tank"
-  },
-  "https://www.bleepingcomputer.com/news/security/kiteworks-patches-max-severity-email-protection-gateway-code-injection-vulnerability/": {
-    "ts": "2026-10-01T21:42:44.821420+00:00",
-    "title": "Kiteworks patches max severity code injection vulnerability"
-  },
-  "https://cybersecuritynews.com/chinese-hackers-posing-as-anthropic-employee/": {
-    "ts": "2026-10-01T21:42:44.941680+00:00",
-    "title": "Chinese Hackers Posing as Senior Anthropic Employee Targeting US AI Policy Experts"
-  },
-  "https://gbhackers.com/multiple-teamviewer-vulnerabilities/": {
-    "ts": "2026-10-01T21:42:44.941700+00:00",
-    "title": "Multiple TeamViewer Vulnerabilities Enable RCE, Access Control Bypass and Privilege Escalation"
-  },
-  "https://www.helpnetsecurity.com/2026/10/01/connected-car-apps-privacy-research/": {
-    "ts": "2026-10-01T21:42:44.941703+00:00",
-    "title": "Some car apps are slipping owners\u2019 data to big tech companies"
-  },
-  "https://www.malwarebytes.com/blog/ai/2026/10/losing-gamblers-pushed-to-bet-more-by-draftkings-ai-report-says": {
-    "ts": "2026-10-01T21:42:44.941705+00:00",
-    "title": "Losing gamblers pushed to bet more by DraftKings\u2019 AI, report says"
-  },
-  "https://www.securityweek.com/police-shut-down-killsec-ransomware-identify-alleged-teen-leader/": {
-    "ts": "2026-10-01T21:42:45.062442+00:00",
-    "title": "Police Shut Down KillSec Ransomware, Identify Alleged Teen Leader"
-  },
-  "https://thehackernews.com/2026/10/how-financial-services-companies-can.html": {
-    "ts": "2026-10-01T21:42:45.062463+00:00",
-    "title": "How Financial Services Companies Can Modernize Their Software Supply Chain"
-  },
-  "https://www.theregister.com/security/2026/10/01/suspected-chinese-spies-spoofed-an-anthropic-exec-ex-white-house-official-in-ai-phishing/5300595": {
-    "ts": "2026-10-01T21:42:45.177521+00:00",
-    "title": "Suspected Chinese spies spoofed an Anthropic exec, ex-White House official in AI phishing"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-enables-windows-settings-backup-by-default-for-orgs/": {
-    "ts": "2026-10-01T21:42:45.177541+00:00",
-    "title": "Microsoft enables Windows settings backup by default for orgs"
-  },
-  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimail-flaw-exploited-in-zero-day-attacks/": {
-    "ts": "2026-10-02T01:26:55.623007+00:00",
-    "title": "Fortinet warns of critical FortiMail flaw exploited in zero-day attacks"
-  },
-  "https://www.securityweek.com/ai-has-changed-attack-speed-not-security-fundamentals/": {
-    "ts": "2026-10-02T01:26:55.623032+00:00",
-    "title": "AI Has Changed Attack Speed, Not Security Fundamentals"
-  },
-  "https://thehackernews.com/2026/10/openai-disrupts-reasoning-extraction.html": {
-    "ts": "2026-10-02T01:26:55.824828+00:00",
-    "title": "OpenAI Disrupts Reasoning Extraction Campaign Linked to Moonshot AI Associates"
-  },
-  "https://www.theregister.com/security/2026/10/01/mi5-warns-uk-academics-their-research-may-have-helped-chinese-spies/5300502": {
-    "ts": "2026-10-02T01:26:55.824854+00:00",
-    "title": "MI5 warns UK academics their research may have helped Chinese spies"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-breach-pentagon-human-resources-management-system-steal-data-of-nearly-3-million-people/": {
-    "ts": "2026-10-02T01:26:55.824858+00:00",
-    "title": "Hackers stole Pentagon personnel records of over 3 million people"
-  },
-  "https://www.securityweek.com/zimbra-vulnerability-exploited-in-the-wild-prior-to-public-disclosure/": {
-    "ts": "2026-10-02T01:26:56.020480+00:00",
-    "title": "Zimbra Vulnerability Exploited in the Wild Prior to Public Disclosure"
-  },
-  "https://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html": {
-    "ts": "2026-10-02T01:26:56.216266+00:00",
-    "title": "CISA Adds Exploited Cisco Catalyst SD-WAN Manager Auth Bypass to KEV"
-  },
-  "https://www.theregister.com/security/2026/10/01/ciso-thought-he-had-a-r3lg00dpw0rd-but-forgot-to-patch/5300314": {
-    "ts": "2026-10-02T01:26:56.412861+00:00",
-    "title": "CISO thought he had a 'r3@lg00dp@$$w0rd' but forgot to patch"
-  },
-  "https://www.securityweek.com/kevin-mandias-armadin-raises-255-million-at-2-5-billion-valuation/": {
-    "ts": "2026-10-02T01:26:56.612367+00:00",
-    "title": "Kevin Mandia\u2019s Armadin Raises $255 Million at $2.5 Billion Valuation"
-  },
-  "https://thehackernews.com/2026/10/google-rolls-out-gemini-4-argon-to.html": {
-    "ts": "2026-10-02T01:26:56.805872+00:00",
-    "title": "Google Rolls Out Gemini 4 Argon to Trusted Cyber Defenders, Plans Guardrail-Free Version"
-  },
-  "https://www.theregister.com/security/2026/10/01/englands-schools-are-getting-better-at-mopping-up-cyber-incidents/5300465": {
-    "ts": "2026-10-02T01:26:56.805893+00:00",
-    "title": "England's schools are getting better at mopping up cyber incidents"
-  },
-  "https://www.securityweek.com/treasury-blacklists-most-wanted-atm-malware-developer-and-his-network/": {
-    "ts": "2026-10-02T01:26:56.805899+00:00",
-    "title": "Treasury Blacklists Most-Wanted ATM Malware Developer and His Network"
-  },
-  "https://www.theregister.com/security/2026/10/01/uk-privacy-watchdog-starts-over-with-new-board-and-manchester-hq/5300439": {
-    "ts": "2026-10-02T01:26:56.805902+00:00",
-    "title": "UK privacy watchdog starts over with new board and Manchester HQ"
-  },
-  "https://www.securityweek.com/zammad-zero-days-exploited-in-ai-powered-divd-hack/": {
-    "ts": "2026-10-02T01:26:57.003248+00:00",
-    "title": "Zammad Zero-Days Exploited in AI-Powered DIVD Hack"
-  },
-  "https://www.theregister.com/security/2026/10/01/fewer-women-than-ever-in-uks-old-boys-club-cyber-industry/5300064": {
-    "ts": "2026-10-02T01:26:57.003270+00:00",
-    "title": "Fewer women than ever in UK's 'old boys' club' cyber industry"
-  },
-  "https://securityaffairs.com/200224/security/u-s-cisa-adds-fortinet-fortimail-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-02T08:10:09.193438+00:00",
-    "title": "U.S. CISA adds Fortinet FortiMail\u00a0flaw to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://securityaffairs.com/200187/ai/inside-gemini-4-argon-the-model-google-is-testing-on-its-own-infrastructure-first.html": {
-    "ts": "2026-10-02T08:10:10.798082+00:00",
-    "title": "Inside Gemini 4 Argon, the model Google is testing on its own infrastructure first"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-expands-federal-soc-modernization-via-cisa-siemaas/": {
-    "ts": "2026-10-02T08:10:46.008839+00:00",
-    "title": "CrowdStrike Expands Federal SOC Modernization Through CISA-Funded SIEMaaS"
-  },
-  "https://www.group-ib.com/blog/brazetsu-ai-enhanced-iab-marketplace-es/": {
-    "ts": "2026-10-02T08:10:46.241170+00:00",
-    "title": "Anatom\u00eda de BraZetsu: C\u00f3mo los cibercriminales abastecen el ecosistema clandestino"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/intel-471-insider-threat-recruitment-report/": {
-    "ts": "2026-10-02T08:10:46.241190+00:00",
-    "title": "Criminal recruiters want people on your payroll"
-  },
-  "https://securityaffairs.com/200215/ai/investigators-trace-an-ai-agent-s-path-from-research-task-to-reconnaissance.html": {
-    "ts": "2026-10-02T08:10:46.434959+00:00",
-    "title": "Investigators trace an AI agent \u2018s path from research task to reconnaissance"
-  },
-  "https://www.securityweek.com/exploited-fortinet-fortimail-zero-day-calls-for-urgent-action/": {
-    "ts": "2026-10-02T08:10:46.639151+00:00",
-    "title": "Exploited Fortinet FortiMail Zero-Day Calls for Urgent Action"
-  },
-  "https://thehackernews.com/2026/10/android-17-advanced-protection-locks.html": {
-    "ts": "2026-10-02T08:10:46.639170+00:00",
-    "title": "Android 17 Advanced Protection Locks Accessibility Services to Verified Accessibility Tools"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/android-17-advanced-protection-features/": {
-    "ts": "2026-10-02T08:10:46.639174+00:00",
-    "title": "Android 17 makes it harder for spyware to cover its tracks"
-  },
-  "https://thehackernews.com/2026/10/critical-fortimail-zero-day-flaw.html": {
-    "ts": "2026-10-02T08:10:46.833953+00:00",
-    "title": "Critical FortiMail Zero-Day Flaw Exploited in Attacks Allows Unauthenticated Arbitrary File Writes"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/pwc-attacks-on-ai-systems/": {
-    "ts": "2026-10-02T08:10:46.833974+00:00",
-    "title": "Botnets, adversarial attacks and data poisoning top leaders\u2019 AI threat list"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/delinea-ai-policy-adoption-enforcement-report/": {
-    "ts": "2026-10-02T08:10:46.833978+00:00",
-    "title": "AI agents keep access to company data after their work is done"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/new-infosec-products-of-the-week-october-2-2026/": {
-    "ts": "2026-10-02T08:10:46.833982+00:00",
-    "title": "New infosec products of the week: October 2, 2026"
-  },
   "https://www.bleepingcomputer.com/news/security/us-sanctions-tren-de-aragua-members-in-atm-jackpotting-crackdown/": {
     "ts": "2026-10-02T15:36:18.676708+00:00",
     "title": "US sanctions Tren de Aragua gang members in ATM hacks crackdown"
@@ -21294,5 +21062,125 @@
   "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/": {
     "ts": "2026-11-30T21:00:43.905077+00:00",
     "title": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages"
+  },
+  "https://threats.wiz.io/all-incidents/dreambus-campaign-2023": {
+    "ts": "2026-12-01T09:51:25.835727+00:00",
+    "title": "Dreambus campaign (2023) (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
+    "ts": "2026-12-01T09:53:00.282217+00:00",
+    "title": "Xerox replacing UK printer QR labels after old domain serves porn"
+  },
+  "https://cybersecuritynews.com/easydns-data-breach/": {
+    "ts": "2026-12-01T09:53:00.282236+00:00",
+    "title": "easyDNS Data Breach Exposes Customer AWS Keys and Password Hashes for 28,941 Mailboxes"
+  },
+  "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": {
+    "ts": "2026-12-01T09:53:00.282239+00:00",
+    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents"
+  },
+  "https://gbhackers.com/fake-2fa-apps/": {
+    "ts": "2026-12-01T09:53:00.568504+00:00",
+    "title": "Fake 2FA Apps on Microsoft Store Secretly Install Malware and Weaken Windows Security."
+  },
+  "https://www.group-ib.com/blog/cybersecurity-predictions-2027/": {
+    "ts": "2026-12-01T09:53:00.568527+00:00",
+    "title": "2027 Cybersecurity Predictions By Dmitry Volkov, CEO of Group-IB"
+  },
+  "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/": {
+    "ts": "2026-12-01T09:53:00.833620+00:00",
+    "title": "Issuerd: An open-source, OpenID-certified alternative to Keycloak"
+  },
+  "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/": {
+    "ts": "2026-12-01T09:53:01.091890+00:00",
+    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting"
+  },
+  "https://rewterz.com/threat-advisory/ai-powered-hacking-frameworks-expose-over-4000-internet-facing-instances": {
+    "ts": "2026-12-01T09:53:01.368577+00:00",
+    "title": "AI-Powered Hacking Frameworks Expose Over 4,000 Internet-Facing Instances"
+  },
+  "https://securityaffairs.com/204347/uncategorized/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html": {
+    "ts": "2026-12-01T09:53:01.631069+00:00",
+    "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks"
+  },
+  "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/": {
+    "ts": "2026-12-01T09:53:01.919512+00:00",
+    "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA"
+  },
+  "https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters": {
+    "ts": "2026-12-01T09:53:02.182830+00:00",
+    "title": "Gotta Breach 'Em All! The Journey Of ShinyHunters"
+  },
+  "https://socradar.io/blog/wp-rocket-vulnerability-cve-2026-125812/": {
+    "ts": "2026-12-01T09:53:02.442341+00:00",
+    "title": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files"
+  },
+  "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
+    "ts": "2026-12-01T09:53:02.702467+00:00",
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login"
+  },
+  "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561": {
+    "ts": "2026-12-01T09:53:02.968006+00:00",
+    "title": "Phew! AI hasn\u2019t broken encryption and thrown the world into chaos"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-september-2026/": {
+    "ts": "2026-12-01T09:53:03.793270+00:00",
+    "title": "This month in security with Tony Anscombe \u2013 September 2026 edition"
+  },
+  "https://threats.wiz.io/all-incidents/s3-ransomop-following-long-term-key-exposure": {
+    "ts": "2026-12-01T09:53:03.793289+00:00",
+    "title": "S3 RansomOp following long-term key exposure (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": {
+    "ts": "2026-12-01T09:53:03.793292+00:00",
+    "title": "New Google Authenticator update locks iOS 27 users out of accounts"
+  },
+  "https://cybersecuritynews.com/new-usb2shell-attack/": {
+    "ts": "2026-12-01T09:53:04.058791+00:00",
+    "title": "New USB2shell Attack Lets Hackers Gain Root Access with a Malicious USB"
+  },
+  "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": {
+    "ts": "2026-12-01T09:53:04.344161+00:00",
+    "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs"
+  },
+  "https://gbhackers.com/fake-gta-vi-streaming/": {
+    "ts": "2026-12-01T09:53:04.628242+00:00",
+    "title": "Fake GTA VI Streaming Client Delivers Rust Infostealer Targeting Passwords and Crypto Wallets"
+  },
+  "https://www.group-ib.com/blog/milk-dragon-nailong-phishing-kit/": {
+    "ts": "2026-12-01T09:53:04.913998+00:00",
+    "title": "Milk Dragon: Huge Discounts on Social Media? Think Twice Before You Buy"
+  },
+  "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/": {
+    "ts": "2026-12-01T09:53:05.207312+00:00",
+    "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them"
+  },
+  "https://rewterz.com/threat-advisory/autonomous-ai-agents-facilitate-large-scale-cyber-campaigns": {
+    "ts": "2026-12-01T09:53:05.492097+00:00",
+    "title": "Autonomous AI Agents Facilitate Large-Scale Cyber Campaigns"
+  },
+  "https://securityaffairs.com/204348/hacking/bsi-reviews-unproven-rsa-2048-cracking-claim.html": {
+    "ts": "2026-12-01T09:53:05.754256+00:00",
+    "title": "Germany\u2019s BSI Reviews Unproven RSA-2048 Cracking Claim"
+  },
+  "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/": {
+    "ts": "2026-12-01T09:53:06.021585+00:00",
+    "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns"
+  },
+  "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/": {
+    "ts": "2026-12-01T09:53:06.284755+00:00",
+    "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": {
+    "ts": "2026-12-01T09:53:06.284778+00:00",
+    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack"
+  },
+  "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498": {
+    "ts": "2026-12-01T09:53:06.284781+00:00",
+    "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself"
+  },
+  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
+    "ts": "2026-12-01T09:53:06.284784+00:00",
+    "title": "Turnitin confirms student data exposed in education platform breach"
   }
 }
