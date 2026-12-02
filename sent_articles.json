@@ -1,276 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/us-sanctions-tren-de-aragua-members-in-atm-jackpotting-crackdown/": {
-    "ts": "2026-10-02T15:36:18.676708+00:00",
-    "title": "US sanctions Tren de Aragua gang members in ATM hacks crackdown"
-  },
-  "https://cybersecuritynews.com/hackers-turned-a-microsoft-sql-server/": {
-    "ts": "2026-10-02T15:36:18.865896+00:00",
-    "title": "Hackers Turned a Microsoft SQL Server Into a Command and Data Exfiltration Channel"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/vulnerability-backlogs-ownership-problem": {
-    "ts": "2026-10-02T15:36:18.865915+00:00",
-    "title": "Vulnerability Backlogs Are an Ownership Problem"
-  },
-  "https://gbhackers.com/sony-ps5-relapse-jailbreak-exploit-uses/": {
-    "ts": "2026-10-02T15:36:19.060522+00:00",
-    "title": "Sony PS5 Relapse Jailbreak Exploit Uses JSC Memory Corruption and Kernel UAF"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/ai-cybersecurity-threats-microsoft-report/": {
-    "ts": "2026-10-02T15:36:19.060541+00:00",
-    "title": "AI is giving attackers a head start, Microsoft warns"
-  },
-  "https://www.malwarebytes.com/blog/threat-intel/2026/10/revolut-phishing-texts-appear-days-after-data-breach-clone": {
-    "ts": "2026-10-02T15:36:19.250777+00:00",
-    "title": "Convincing Free Mobile phishing emails appear after data breach"
-  },
-  "https://www.rapid7.com/blog/post/tr-smtp-is-the-key-bpfdoor-averat-hitting-the-network-edge": {
-    "ts": "2026-10-02T15:36:19.442260+00:00",
-    "title": "SMTP is the key: BPFDoor and AVERAT hitting the network edge"
-  },
-  "https://securityaffairs.com/200234/ai/ai-agents-attempt-sql-injection-while-searching-government-data.html": {
-    "ts": "2026-10-02T15:36:19.630112+00:00",
-    "title": "AI Agents Attempt SQL Injection While Searching Government Data"
-  },
-  "https://www.securityweek.com/in-other-news-15k-icloud-spoofing-bugs-ai-policy-experts-phished-adblocker-spies-on-ai-chats/": {
-    "ts": "2026-10-02T15:36:19.819051+00:00",
-    "title": "In Other News: $15K iCloud Spoofing Bugs, AI Policy Experts Phished, Adblocker Spies on AI Chats"
-  },
-  "https://www.youtube.com/watch?v=yfBWUgtUh8g#new_tab&utm_source=rss&utm_medium=rss&utm_campaign=cybercrime-disruption-making-a-real-impact-ken-bagnall": {
-    "ts": "2026-10-02T15:36:20.014513+00:00",
-    "title": "Cybercrime Disruption: Making a \u201cReal Impact\u201d | Ken Bagnall"
-  },
-  "https://thehackernews.com/2026/10/openai-parts-ways-with-three-safety.html": {
-    "ts": "2026-10-02T15:36:20.014529+00:00",
-    "title": "OpenAI Parts Ways With Three Safety Researchers Over Sensitive Information Mishandling"
-  },
-  "https://www.theregister.com/security/2026/10/02/californian-accused-of-shipping-300m-worth-of-nvidia-chips-to-china-without-uncle-sams-approval/5300856": {
-    "ts": "2026-10-02T15:36:20.014533+00:00",
-    "title": "Californian accused of shipping $300M worth of Nvidia chips to China without Uncle Sam\u2019s approval"
-  },
-  "https://threatmon.io/the-netscaler-zero-day-siege-and-pre-auth-rce-chains-technical-analysis-and-exposure-assessment/": {
-    "ts": "2026-10-02T15:36:20.210832+00:00",
-    "title": "The NetScaler Zero-Day Siege and Pre-Auth RCE Chains : Technical Analysis and Exposure Assessment"
-  },
-  "https://www.bleepingcomputer.com/news/security/the-edr-blind-spot-3-ways-browser-attacks-evade-endpoint-telemetry/": {
-    "ts": "2026-10-02T15:36:20.406566+00:00",
-    "title": "The EDR blind spot: 3 ways browser attacks evade endpoint telemetry"
-  },
-  "https://cybersecuritynews.com/hackers-poison-trusted-software-updates/": {
-    "ts": "2026-10-02T15:36:20.602824+00:00",
-    "title": "Hackers Poison Trusted Software Updates to Steal Developer and Cloud Credentials"
-  },
-  "https://www.darkreading.com/threat-intelligence/malicious-linux-implants-mimic-asian-mail-security": {
-    "ts": "2026-10-02T15:36:20.792995+00:00",
-    "title": "Malicious Linux Implants Mimic Asian Mail Security Products"
-  },
-  "https://gbhackers.com/zammad-vulnerabilities/": {
-    "ts": "2026-10-02T15:36:20.983229+00:00",
-    "title": "Zammad Vulnerabilities Let Attackers Execute Code and Escalate Privileges to Root"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/china-aligned-ta419-phishing-ai-policy-experts/": {
-    "ts": "2026-10-02T15:36:21.171335+00:00",
-    "title": "Chinese spies impersonate White House, Anthropic figures to phish AI policy experts"
-  },
-  "https://www.securityweek.com/macos-users-targeted-by-fake-zoom-installer-carrying-cloudsyncd-backdoor/": {
-    "ts": "2026-10-02T15:36:21.366038+00:00",
-    "title": "macOS Users Targeted by Fake Zoom Installer Carrying CloudSyncD Backdoor"
-  },
-  "https://cyberinsurancenews.org/residential-proxy-risk-peer2profit-astroproxy/#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=residential-proxy-risk-the-employee-earns-pennies-the-buyer-gets-the-router": {
-    "ts": "2026-10-02T15:36:21.556891+00:00",
-    "title": "Residential Proxy Risk: The Employee Earns Pennies, The Buyer Gets The Router"
-  },
-  "https://thehackernews.com/2026/10/why-cisos-struggle-to-answer-boards.html": {
-    "ts": "2026-10-02T15:36:21.556909+00:00",
-    "title": "Why CISOs Struggle to Answer the Board's Three Hardest Questions, and How to Fix the Report"
-  },
-  "https://www.theregister.com/ai-and-ml/2026/10/02/openais-wandering-ai-agents-earn-it-a-california-subpoena/5300850": {
-    "ts": "2026-10-02T15:36:21.556913+00:00",
-    "title": "OpenAI's wandering AI agents earn it a California subpoena"
-  },
-  "https://www.bleepingcomputer.com/news/security/new-max-severity-dell-csm-flaws-give-hackers-admin-privileges/": {
-    "ts": "2026-10-02T15:36:21.556916+00:00",
-    "title": "Dell asks admins to patch max severity CSM flaws as soon as possible"
-  },
-  "https://cybersecuritynews.com/red-hat-satellite-vulnerability/": {
-    "ts": "2026-10-02T15:36:21.556918+00:00",
-    "title": "Critical Red Hat Satellite Flaw Could Enable Root Password Theft and Code Execution Attacks"
-  },
-  "https://gbhackers.com/safari-history-database-tags-can-reveal-users-browsing-themes/": {
-    "ts": "2026-10-02T15:36:21.556921+00:00",
-    "title": "Safari History Database Tags Can Reveal Users\u2019 Browsing Themes in Forensic Investigations"
-  },
-  "https://www.helpnetsecurity.com/2026/10/02/fortinet-fortimail-vulnerability-cve-2026-104286/": {
-    "ts": "2026-10-02T15:36:21.743518+00:00",
-    "title": "Critical FortiMail zero-day exploited in the wild (CVE-2026-104286)"
-  },
-  "https://www.securityweek.com/crypto-scammers-hijack-microsofts-official-x-account/": {
-    "ts": "2026-10-02T15:36:21.936736+00:00",
-    "title": "Crypto Scammers Hijack Microsoft\u2019s Official X Account"
-  },
-  "https://www.firstalert4.com/2026/08/25/ai-used-clone-st-louis-county-roofing-companys-website/#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=ai-used-to-clone-st-louis-county-roofing-companys-website": {
-    "ts": "2026-10-02T15:36:22.134354+00:00",
-    "title": "AI used to clone St. Louis County roofing company\u2019s website"
-  },
-  "https://www.theregister.com/security/2026/10/02/fortinet-sounds-the-alarm-over-actively-exploited-fortimail-zero-day/5300803": {
-    "ts": "2026-10-02T15:36:22.328259+00:00",
-    "title": "Fortinet sounds the alarm over actively exploited FortiMail zero-day"
-  },
-  "https://www.bleepingcomputer.com/news/security/microsofts-x-account-hacked-in-crypto-token-pump-and-dump-scheme/": {
-    "ts": "2026-10-02T15:36:22.517610+00:00",
-    "title": "Microsoft\u2019s X account hacked in crypto pump-and-dump scheme"
-  },
-  "https://www.malwarebytes.com/blog/threat-intel/2026/10/free-mobile-phishing-texts-appear-days-after-data-breach": {
-    "ts": "2026-10-02T20:30:10.321425+00:00",
-    "title": "Convincing Free Mobile phishing emails appear after data breach"
-  },
-  "https://www.bleepingcomputer.com/news/security/frontline-education-data-breach-impacts-school-district-employees/": {
-    "ts": "2026-10-02T20:32:24.414266+00:00",
-    "title": "Frontline Education breach exposes school district employee data"
-  },
-  "https://cybersecuritynews.com/multiple-cpanel-whm-vulnerabilities/": {
-    "ts": "2026-10-02T20:32:24.623869+00:00",
-    "title": "Multiple Cpanel/WHM Vulnerabilities Allow Arbitrary Command Execution On Server"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/kiteworks-citrix-incidents-challenges-zero-day-response": {
-    "ts": "2026-10-02T20:32:24.664808+00:00",
-    "title": "Kiteworks &amp; Citrix Incidents Show Challenges of Zero-Day Response"
-  },
-  "https://gbhackers.com/viva-aerobus-intrusion/": {
-    "ts": "2026-10-02T20:32:24.705266+00:00",
-    "title": "Exposed Hacker Server Reveals Toolkit Used in Viva Aerobus-Linked Intrusion"
-  },
-  "https://www.securityweek.com/in-rare-move-iranian-hacker-accused-of-working-for-irgc-extradited-to-us/": {
-    "ts": "2026-10-02T20:32:24.746769+00:00",
-    "title": "In Rare Move, Alleged Iranian State Hacker Extradited to US"
-  },
-  "https://www.technadu.com/weekly-cybersecurity-roundup-how-stolen-credentials-continue-to-fuel-fraud/633831/#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=weekly-cybersecurity-roundup-how-stolen-credentials-continue-to-fuel-fraud": {
-    "ts": "2026-10-02T20:32:24.786727+00:00",
-    "title": "Weekly Cybersecurity Roundup: How Stolen Credentials Continue to Fuel Fraud"
-  },
-  "https://thehackernews.com/2026/10/gitlab-patches-critical-self-hosted-ai.html": {
-    "ts": "2026-10-02T20:32:24.827991+00:00",
-    "title": "GitLab Patches Critical 9.9 AI Gateway Flaw Allowing Command Execution on Self-Hosted Servers"
-  },
-  "https://www.theregister.com/security/2026/10/02/openai-alerts-100-orgs-that-its-misaligned-models-attempted-to-break-in-or-worse/5300891": {
-    "ts": "2026-10-02T20:32:24.867639+00:00",
-    "title": "OpenAI alerts 100+ orgs that its 'misaligned models' attempted to break in - or worse"
-  },
-  "https://www.bleepingcomputer.com/news/security/warlock-ransomware-breach-sharepoint-in-water-telecom-operator-attacks/": {
-    "ts": "2026-10-02T20:32:24.910538+00:00",
-    "title": "Warlock ransomware breach SharePoint in water, telecom operator attacks"
-  },
-  "https://cybersecuritynews.com/openclaw-free-enterprise-platform/": {
-    "ts": "2026-10-02T20:32:24.950522+00:00",
-    "title": "OpenClaw Launches Free Open-source Enterprise Agent Platform for AI Agents"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/swift-banking-govt-middleware-rce": {
-    "ts": "2026-10-02T20:32:24.990105+00:00",
-    "title": "SWIFT Banking &amp; Government Middleware Enables RCE"
-  },
-  "https://gbhackers.com/multiple-cpanel-whm-vulnerabilities/": {
-    "ts": "2026-10-02T20:32:24.990118+00:00",
-    "title": "Multiple cPanel & WHM Vulnerabilities Enable Root Code Execution and Admin Session Hijacking"
-  },
-  "https://www.securityweek.com/warlock-expands-sharepoint-exploitation-in-critical-infrastructure-attacks/": {
-    "ts": "2026-10-02T20:32:25.030748+00:00",
-    "title": "Warlock Expands SharePoint Exploitation in Critical Infrastructure Attacks"
-  },
-  "https://thehackernews.com/2026/10/antino-backdoor-uses-outlook-and.html": {
-    "ts": "2026-10-02T20:32:25.070568+00:00",
-    "title": "Antino Backdoor Uses Outlook and OneDrive for C2 in China-Nexus Espionage Campaign"
-  },
-  "https://www.bleepingcomputer.com/news/security/gitlab-warns-of-critical-rce-vulnerability-in-ai-gateway-service/": {
-    "ts": "2026-10-02T20:32:25.070580+00:00",
-    "title": "GitLab warns of critical RCE vulnerability in AI Gateway service"
-  },
-  "https://cybersecuritynews.com/exposed-wordpress-backups/": {
-    "ts": "2026-10-02T20:32:25.110831+00:00",
-    "title": "Exposed WordPress Backups Became a Gold Mine of AWS and Email Credentials"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/is-your-organization-ready-for-2027-s-ai-accountability-era-": {
-    "ts": "2026-10-02T20:32:25.151234+00:00",
-    "title": "Is Your Organization Ready for 2027's AI Accountability Era?"
-  },
-  "https://gbhackers.com/capacitor-vulnerability/": {
-    "ts": "2026-10-02T20:32:25.191844+00:00",
-    "title": "Capacitor Vulnerability Lets Remote Content Run With Full App Origin Trust"
-  },
-  "https://www.securityweek.com/ai-agents-aimed-sql-injection-at-us-and-canadian-government-sites/": {
-    "ts": "2026-10-02T20:32:25.232909+00:00",
-    "title": "AI Agents Aimed SQL Injection at US and Canadian Government Sites"
-  },
-  "https://thehackernews.com/2026/10/dell-csm-flaws-enable-unauthenticated.html": {
-    "ts": "2026-10-02T20:32:25.273549+00:00",
-    "title": "Dell CSM Flaws Enable Unauthenticated Admin Access and Root on Kubernetes Nodes"
-  },
-  "https://cybersecuritynews.com/zammad-0-day-vulnerabilities-exploited/": {
-    "ts": "2026-10-02T20:32:25.273559+00:00",
-    "title": "Zammad 0-Day Vulnerabilities Exploited to Gain Remote Code Execution and Root Access"
-  },
-  "https://www.darkreading.com/insider-threats/blame-rogue-ai-security-failures": {
-    "ts": "2026-10-02T20:32:25.273563+00:00",
-    "title": "Is It Fair to Blame 'Rogue' AI for Security Failures?"
-  },
-  "https://gbhackers.com/openai-blocks-15000-requests/": {
-    "ts": "2026-10-02T20:32:25.314158+00:00",
-    "title": "OpenAI Blocks 15,000 Requests Trying to Extract Protected Model Reasoning"
-  },
-  "https://cybersecuritynews.com/icloud-email-address-spoofing/": {
-    "ts": "2026-10-02T20:32:25.358783+00:00",
-    "title": "Free iCloud Account Could Let Attackers Spoof Any @icloud.com Address and Pass Email Security Checks"
-  },
-  "https://gbhackers.com/credential-stealing-malware/": {
-    "ts": "2026-10-02T20:32:25.399335+00:00",
-    "title": "Hackers Are Turning Trusted Software Updates Into Credential-Stealing Malware"
-  },
-  "https://cybersecuritynews.com/ps5-security-update/": {
-    "ts": "2026-10-02T20:32:25.443766+00:00",
-    "title": "Sony Rolls Out PS5 Security Update Following the Release of Relapse Jailbreak"
-  },
-  "https://gbhackers.com/tiktouk-wordpress-toolkit/": {
-    "ts": "2026-10-02T20:32:25.485387+00:00",
-    "title": "TIKTOUK WordPress Toolkit Could Enable AWS, SMTP and API Credential Theft Attacks"
-  },
-  "https://cybersecuritynews.com/session-cookie-vulnerability/": {
-    "ts": "2026-10-02T20:32:25.524197+00:00",
-    "title": "Session Cookie Vulnerability Lets Attackers Bypass Entra ID MFA and Impersonate Users"
-  },
-  "https://gbhackers.com/passwordless-impersonation/": {
-    "ts": "2026-10-02T20:32:25.581357+00:00",
-    "title": "Authentication Bypass Successfully Impersonated 95 Users Without Passwords or MFA"
-  },
-  "https://securityaffairs.com/200248/security/u-s-cisa-adds-zammad-gmbh-zammad-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-03T00:16:50.610639+00:00",
-    "title": "U.S. CISA adds Zammad GmbH Zammad\u00a0flaws to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/remotethreat-bets-security-teams-need-to-test-what-happens-after-defenses-fail": {
-    "ts": "2026-10-03T00:16:50.937873+00:00",
-    "title": "RemoteThreat Bets Security Teams Need to Test What Happens After Defenses Fail"
-  },
-  "https://cybersecuritynews.com/gitlab-ai-gateway-vulnerability/": {
-    "ts": "2026-10-03T06:13:08.140181+00:00",
-    "title": "Critical GitLab AI Gateway Vulnerability Enables Remote Code Execution Attacks"
-  },
-  "https://gbhackers.com/aws-ai-agent-vulnerabilities/": {
-    "ts": "2026-10-03T06:13:08.140199+00:00",
-    "title": "AWS AI Agent Vulnerabilities Let Attackers Bypass Authentication and Steal Credentials"
-  },
-  "https://cybersecuritynews.com/critical-dell-container-storage-flaws/": {
-    "ts": "2026-10-03T06:13:08.140203+00:00",
-    "title": "Critical Dell Container Storage Flaws Let Unauthenticated Attackers Gain Full Administrative Control"
-  },
-  "https://gbhackers.com/citrix-netscaler-appliances-reboot/": {
-    "ts": "2026-10-03T06:13:08.140206+00:00",
-    "title": "Citrix NetScaler Appliances Reboot Repeatedly After 0-Day Security Update"
-  },
-  "https://cybersecuritynews.com/citrix-netscaler-0-day-patch/": {
-    "ts": "2026-10-03T06:13:08.140209+00:00",
-    "title": "Citrix NetScaler Keeps Rebooting Following the 0-Day Patch"
-  },
-  "https://cybersecuritynews.com/debian-1313-security-flaws/": {
-    "ts": "2026-10-03T06:13:08.140211+00:00",
-    "title": "Debian has Patched 1,313 Flaws in Massive Update Leading to DoS and Privilege Escalation Attacks"
-  },
   "https://gbhackers.com/cling-malware-masquerades-as-google-stun-traffic/": {
     "ts": "2026-10-03T12:22:23.626970+00:00",
     "title": "Cling Malware Masquerades as Google STUN Traffic to Control Compromised IoT Devices"
@@ -21182,5 +20910,125 @@
   "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
     "ts": "2026-12-01T09:53:06.284784+00:00",
     "title": "Turnitin confirms student data exposed in education platform breach"
+  },
+  "https://asec.ahnlab.com/en/96891/": {
+    "ts": "2026-12-02T07:42:53.040638+00:00",
+    "title": "Ransom & Dark Web Issues Week 1, December 2026"
+  },
+  "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
+    "ts": "2026-12-02T07:42:53.080179+00:00",
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates"
+  },
+  "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/": {
+    "ts": "2026-12-02T07:42:53.080195+00:00",
+    "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/": {
+    "ts": "2026-12-02T07:42:53.080199+00:00",
+    "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned"
+  },
+  "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/": {
+    "ts": "2026-12-02T07:42:53.080203+00:00",
+    "title": "OpenAI Releases GPT-6.2 Cyber With Advanced Cybersecurity Capabilities"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": {
+    "ts": "2026-12-02T07:42:53.080205+00:00",
+    "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa"
+  },
+  "https://www.darktrace.com/blog/black-friday-phishing-rises-more-than-1-200-ahead-of-holiday-shopping-weekend": {
+    "ts": "2026-12-02T07:42:53.080208+00:00",
+    "title": "Black Friday Phishing Rises Over 1,200%"
+  },
+  "https://www.forescout.com/blog/dont-stop-pqc-migration-anthropics-attack-isn%e2%80%99t-practical-yet/": {
+    "ts": "2026-12-02T07:42:53.080211+00:00",
+    "title": "Don\u2019t Stop PQC Migration: Anthropic\u2019s Attack Isn\u2019t Practical (Yet)"
+  },
+  "https://gbhackers.com/ai-assisted-linux-attacks/": {
+    "ts": "2026-12-02T07:42:53.113379+00:00",
+    "title": "Microsoft Warns AI-Assisted Hackers Are Targeting Linux Servers to Access Sensitive Data"
+  },
+  "https://www.group-ib.com/blog/brazetsu-ai-enhanced-iab-marketplace-es/": {
+    "ts": "2026-12-02T07:42:53.148271+00:00",
+    "title": "Anatom\u00eda de BraZetsu: C\u00f3mo los cibercriminales abastecen el ecosistema clandestino"
+  },
+  "https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/": {
+    "ts": "2026-12-02T07:42:53.179845+00:00",
+    "title": "If you can\u2019t patch a medical device, change everything around it"
+  },
+  "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise": {
+    "ts": "2026-12-02T07:42:53.210761+00:00",
+    "title": "Meta says its glasses hide faces. Privacy groups say otherwise"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/": {
+    "ts": "2026-12-02T07:42:53.247695+00:00",
+    "title": "Threat actors use AI-assisted framework to target Linux systems"
+  },
+  "https://moonlock.com/security-incident-update": {
+    "ts": "2026-12-02T07:42:53.278516+00:00",
+    "title": "An update for Moonlock users on the recent MacPaw security incident"
+  },
+  "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/": {
+    "ts": "2026-12-02T07:42:53.310588+00:00",
+    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost"
+  },
+  "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure": {
+    "ts": "2026-12-02T07:42:53.310602+00:00",
+    "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks"
+  },
+  "https://rewterz.com/threat-advisory/ai-driven-agentic-frameworks-enable-automated-intrusions-and-financial-fraud": {
+    "ts": "2026-12-02T07:42:53.310606+00:00",
+    "title": "AI-Driven Agentic Frameworks Enable Automated Intrusions and Financial Fraud"
+  },
+  "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/": {
+    "ts": "2026-12-02T07:42:53.310610+00:00",
+    "title": "Exploits and vulnerabilities in Q3 2026"
+  },
+  "https://securityaffairs.com/204464/cyber-crime/japans-energy-firm-jera-reports-data-breach-investigates-exposure-of-business-information.html": {
+    "ts": "2026-12-02T07:42:53.310614+00:00",
+    "title": "Japan\u2019s Energy Firm JERA Reports Data Breach, Investigates Exposure of Business Information"
+  },
+  "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/": {
+    "ts": "2026-12-02T07:42:53.310616+00:00",
+    "title": "easyDNS Data Breach Impacts Customer Information"
+  },
+  "https://socradar.io/blog/breachforums-database-leak-bf-st/": {
+    "ts": "2026-12-02T07:42:53.343313+00:00",
+    "title": "BreachForums Database Leak: What the bf.st Dump Reveals"
+  },
+  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
+    "ts": "2026-12-02T07:42:53.375414+00:00",
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes"
+  },
+  "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838": {
+    "ts": "2026-12-02T07:42:53.406814+00:00",
+    "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw"
+  },
+  "https://threats.wiz.io/all-incidents/fbot-toolkit-targets-cloud-environments": {
+    "ts": "2026-12-02T07:42:53.438356+00:00",
+    "title": "FBot toolkit targets cloud environments (Campaign)"
+  },
+  "https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot": {
+    "ts": "2026-12-02T07:42:53.470713+00:00",
+    "title": "ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs \u2013 Inside the 2026 IoT/OT Threat Increase"
+  },
+  "https://asec.ahnlab.com/en/96884/": {
+    "ts": "2026-12-02T07:42:53.470727+00:00",
+    "title": "October 2026: Security Issues in the Korean & Global Financial Sectors"
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
+    "ts": "2026-12-02T07:42:53.501971+00:00",
+    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors"
+  },
+  "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/": {
+    "ts": "2026-12-02T07:42:53.501986+00:00",
+    "title": "How Session Token Theft Works and How CrowdStrike Stops It"
+  },
+  "https://cybersecuritynews.com/node-js-24-23-0-strengthens-server-security/": {
+    "ts": "2026-12-02T07:42:53.501990+00:00",
+    "title": "Node.js 24.23.0 Strengthens Server Security Against Network Access-Control Bypass"
+  },
+  "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks": {
+    "ts": "2026-12-02T07:42:53.501994+00:00",
+    "title": "Canada Spots AI Threats to Government Networks"
   }
 }
