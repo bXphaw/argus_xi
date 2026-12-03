@@ -1,76 +1,4 @@
 {
-  "https://gbhackers.com/cling-malware-masquerades-as-google-stun-traffic/": {
-    "ts": "2026-10-03T12:22:23.626970+00:00",
-    "title": "Cling Malware Masquerades as Google STUN Traffic to Control Compromised IoT Devices"
-  },
-  "https://securityaffairs.com/200283/hacking/cve-2026-90970-critical-gitlab-ai-gateway-flaw-fixed.html": {
-    "ts": "2026-10-03T12:22:23.626991+00:00",
-    "title": "CVE-2026-90970: Critical GitLab AI Gateway Flaw Fixed"
-  },
-  "https://www.securityweek.com/doxx-net-raises-38-million-to-prevent-ai-agent-on-the-internet-misadventures/": {
-    "ts": "2026-10-03T12:22:23.626995+00:00",
-    "title": "doxx.net Raises $38 Million to Prevent AI Agent-on-the-Internet Misadventures"
-  },
-  "https://thehackernews.com/2026/10/the-state-of-cybersecurity-in-2026key.html": {
-    "ts": "2026-10-03T12:22:23.626999+00:00",
-    "title": "The State of Cybersecurity in 2026:\u00a0Key Segments, Insights, and Innovations"
-  },
-  "https://gbhackers.com/microsoft-warns-clickfix-attacks-use-fake-captcha/": {
-    "ts": "2026-10-03T12:22:23.869935+00:00",
-    "title": "Microsoft Warns ClickFix Attacks Use Fake CAPTCHA Lures to Execute Malicious Commands"
-  },
-  "https://securityaffairs.com/200264/apt/antino-backdoor-uses-your-inbox-as-its-control-panel.html": {
-    "ts": "2026-10-03T12:22:24.114135+00:00",
-    "title": "Antino Backdoor Lets China-Linked UAT-11587 Turn Microsoft 365 Into a C2 Channel"
-  },
-  "https://www.securityweek.com/fortra-patches-critical-vulnerabilities-in-boks/": {
-    "ts": "2026-10-03T12:22:24.114152+00:00",
-    "title": "Fortra Patches Critical Vulnerabilities in BoKS"
-  },
-  "https://gbhackers.com/critical-gitlab-ai-gateway-flaw/": {
-    "ts": "2026-10-03T12:22:24.114156+00:00",
-    "title": "Critical GitLab AI Gateway Flaw Lets Attackers Execute Arbitrary Commands"
-  },
-  "https://www.bleepingcomputer.com/news/security/danish-university-dtu-breach-exposes-data-of-up-to-200-000-people/": {
-    "ts": "2026-10-03T17:06:07.964057+00:00",
-    "title": "Danish university DTU breach exposes data of up to 200,000 people"
-  },
-  "https://cybersecuritynews.com/microsoft-reissues-exchange-server-update/": {
-    "ts": "2026-10-03T17:06:07.964074+00:00",
-    "title": "Microsoft Pushes New Exchange V2 Update After Discovering New Security Flaw"
-  },
-  "https://securityaffairs.com/200293/malware/fake-zoom-installer-hides-macos-backdoor-cloudsyncd.html": {
-    "ts": "2026-10-03T17:06:08.248194+00:00",
-    "title": "Fake Zoom installer hides macOS backdoor CloudSyncD"
-  },
-  "https://thehackernews.com/2026/10/mi5-says-chinas-mss-funded-research.html": {
-    "ts": "2026-10-03T17:06:08.248212+00:00",
-    "title": "MI5 Says China\u2019s MSS Funded Research Involving 100+ U.K.-Linked Academics"
-  },
-  "https://www.theregister.com/security/2026/10/03/anthropics-super-bug-hunting-model-mythos-is-hardcore-good-at-math-as-latest-vuln-under-attack-shows/5300933": {
-    "ts": "2026-10-03T17:06:08.248216+00:00",
-    "title": "Anthropic's super bug-hunting model Mythos is hardcore good at math, as latest vuln under attack shows"
-  },
-  "https://cybersecuritynews.com/rethinking-automotive-cyber-risk-for-the-age-of-accelerated-vulnerability-discovery/": {
-    "ts": "2026-10-03T17:06:08.248220+00:00",
-    "title": "Rethinking automotive cyber risk for the age of accelerated vulnerability discovery"
-  },
-  "https://thehackernews.com/2026/10/warlock-exploits-sharepoint-flaws-to.html": {
-    "ts": "2026-10-03T17:06:08.486376+00:00",
-    "title": "Warlock Exploits SharePoint Flaws to Disable Security Tools and Deploy Ransomware"
-  },
-  "https://www.bleepingcomputer.com/news/security/shinyhunters-hacker-reportedly-detained-in-jordan-aiding-fbi/": {
-    "ts": "2026-10-03T20:47:49.534488+00:00",
-    "title": "ShinyHunters hacker reportedly detained in Jordan, aiding FBI"
-  },
-  "https://cybersecuritynews.com/shinyhunters-hacker-helping-fbi/": {
-    "ts": "2026-10-03T20:47:49.534511+00:00",
-    "title": "ShinyHunters Member Detained in Jordan, Reportedly Helping FBI Identify Fellow Hackers"
-  },
-  "https://www.bleepingcomputer.com/news/google/google-gemini-could-soon-get-full-access-to-your-macs-files-apps-and-the-web/": {
-    "ts": "2026-10-03T23:37:08.242465+00:00",
-    "title": "Google Gemini could soon get full access to your Mac\u2019s files, apps and the web"
-  },
   "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-asks-claude-users-to-share-voice-data-for-ai-model-training/": {
     "ts": "2026-10-04T12:01:08.517397+00:00",
     "title": "Anthropic asks Claude users to share voice data for AI model training"
@@ -21030,5 +20958,125 @@
   "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks": {
     "ts": "2026-12-02T07:42:53.501994+00:00",
     "title": "Canada Spots AI Threats to Government Networks"
+  },
+  "https://asec.ahnlab.com/en/96898/": {
+    "ts": "2026-12-03T10:01:58.940299+00:00",
+    "title": "What Are the Two Backdoors Hidden in the Stock Trading Program?"
+  },
+  "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/": {
+    "ts": "2026-12-03T10:01:58.940323+00:00",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack"
+  },
+  "https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers": {
+    "ts": "2026-12-03T10:01:58.940328+00:00",
+    "title": "Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims\u2019 Computers"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/": {
+    "ts": "2026-12-03T10:01:58.940331+00:00",
+    "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale"
+  },
+  "https://cybersecuritynews.com/ai-powered-malware-attack/": {
+    "ts": "2026-12-03T10:01:59.177304+00:00",
+    "title": "AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions"
+  },
+  "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/": {
+    "ts": "2026-12-03T10:01:59.416945+00:00",
+    "title": "Decoding ShinyHunters: Separating the Real Operators from the Imposters"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms": {
+    "ts": "2026-12-03T10:01:59.675965+00:00",
+    "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'"
+  },
+  "https://www.darktrace.com/blog/gta-vi-cyber-threats-fake-downloads-ransomware-and-account-hijacking": {
+    "ts": "2026-12-03T10:01:59.913387+00:00",
+    "title": "GTA VI: Fake Downloads, Ransomware and Account Hijacking"
+  },
+  "https://gbhackers.com/windows-11-security-update-triggers-boot-failures/": {
+    "ts": "2026-12-03T10:02:00.149771+00:00",
+    "title": "Windows 11 Security Update Triggers Boot Failures and Endless Restart Loops"
+  },
+  "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/": {
+    "ts": "2026-12-03T10:02:00.410234+00:00",
+    "title": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup"
+  },
+  "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/": {
+    "ts": "2026-12-03T10:02:00.410255+00:00",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update": {
+    "ts": "2026-12-03T10:02:00.410259+00:00",
+    "title": "21 critical vulnerabilities in the latest Chrome update"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/": {
+    "ts": "2026-12-03T10:02:00.674224+00:00",
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor"
+  },
+  "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
+    "ts": "2026-12-03T10:02:00.674247+00:00",
+    "title": "Perspectives on the Cryptographic Threat Horizon"
+  },
+  "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2": {
+    "ts": "2026-12-03T10:02:00.674249+00:00",
+    "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)"
+  },
+  "https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases": {
+    "ts": "2026-12-03T10:02:00.915301+00:00",
+    "title": "Threat Intelligence Lifecycle: 6 Phases"
+  },
+  "https://rewterz.com/blog/how-do-you-know-if-your-organization-is-ready-for-an-ai-native-autonomous-soc": {
+    "ts": "2026-12-03T10:02:01.178947+00:00",
+    "title": "How Do You Know If Your Organization Is Ready for an AI-native Autonomous SOC?"
+  },
+  "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/": {
+    "ts": "2026-12-03T10:02:01.420303+00:00",
+    "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia"
+  },
+  "https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html": {
+    "ts": "2026-12-03T10:02:01.661323+00:00",
+    "title": "Android 17 Update Fixes RCE Flaws That Require No User Interaction"
+  },
+  "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/": {
+    "ts": "2026-12-03T10:02:01.899917+00:00",
+    "title": "Aikido Security\u2019s Valuation Climbs to $4B With $370M Funding Round"
+  },
+  "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems": {
+    "ts": "2026-12-03T10:02:01.899937+00:00",
+    "title": "Sekoia in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems"
+  },
+  "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/": {
+    "ts": "2026-12-03T10:02:01.899941+00:00",
+    "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute"
+  },
+  "https://www.silentpush.com/webinars-and-events/workshop-detecting-impersonation-at-scale/": {
+    "ts": "2026-12-03T10:02:01.899944+00:00",
+    "title": "Workshop: Detecting Impersonation at Scale"
+  },
+  "https://socradar.io/blog/socradar-sentinelone-integration/": {
+    "ts": "2026-12-03T10:02:01.899946+00:00",
+    "title": "SOCRadar SentinelOne Integration: Automated Threat Intelligence in Hyperautomation"
+  },
+  "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign": {
+    "ts": "2026-12-03T10:02:02.166344+00:00",
+    "title": "Access granted: Backstage at an ARTEX financial campaign"
+  },
+  "https://www.security.com/product-insights/lean-security-team-what-changed-when-company-adopted-sse": {
+    "ts": "2026-12-03T10:02:02.428941+00:00",
+    "title": "Lean Security Team? What Changed When This Company Adopted SSE"
+  },
+  "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": {
+    "ts": "2026-12-03T10:02:02.666047+00:00",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution"
+  },
+  "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095": {
+    "ts": "2026-12-03T10:02:02.926124+00:00",
+    "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause"
+  },
+  "https://threatmon.io/inside-chisel-based-c2-infrastructure/": {
+    "ts": "2026-12-03T10:02:03.161674+00:00",
+    "title": "Inside Chisel-Based C2 Infrastructure"
+  },
+  "https://threats.wiz.io/all-incidents/ivanti-connect-secure-targeting-campaign": {
+    "ts": "2026-12-03T10:02:03.400386+00:00",
+    "title": "Ivanti Connect Secure targeting campaign (Campaign)"
   }
 }
