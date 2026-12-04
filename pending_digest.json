@@ -1,4 +1,35 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_other",
+      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+      "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
+      "url": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
+      "url": "https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+    },
+    {
+      "category": "malware_linux",
+      "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+      "url": "https://cybersecuritynews.com/4everable2shell-flaw/"
+    }
+  ],
   "last_sent_date": "2026-12-04"
 }
