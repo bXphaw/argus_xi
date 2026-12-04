@@ -29,6 +29,41 @@
       "category": "malware_linux",
       "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
       "url": "https://cybersecuritynews.com/4everable2shell-flaw/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    },
+    {
+      "category": "new_technique",
+      "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
+      "url": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+    },
+    {
+      "category": "new_technique",
+      "title": "Apache app cryptojacking campaign (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/apache-app-cryptojacking-campaign"
+    },
+    {
+      "category": "new_technique",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs",
+      "url": "https://cybersecuritynews.com/phantomscan-malware/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
     }
   ],
   "last_sent_date": "2026-12-04"
