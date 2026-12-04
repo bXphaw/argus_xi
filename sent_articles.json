@@ -1,72 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-asks-claude-users-to-share-voice-data-for-ai-model-training/": {
-    "ts": "2026-10-04T12:01:08.517397+00:00",
-    "title": "Anthropic asks Claude users to share voice data for AI model training"
-  },
-  "https://www.helpnetsecurity.com/2026/10/04/week-in-review-researcher-breaks-into-microsoft-analytics-service-netscaler-rce-0-day-exploited/": {
-    "ts": "2026-10-04T12:01:08.517417+00:00",
-    "title": "Week in review: Researcher breaks into Microsoft analytics service, NetScaler RCE 0-day exploited"
-  },
-  "https://securityaffairs.com/200326/breaking-news/security-affairs-newsletter-round-598-by-pierluigi-paganini-international-edition.html": {
-    "ts": "2026-10-04T12:01:08.517422+00:00",
-    "title": "Security Affairs newsletter Round 598 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
-  },
-  "https://thehackernews.com/2026/10/shinyhunters-suspect-rey-reportedly.html": {
-    "ts": "2026-10-04T12:01:08.741520+00:00",
-    "title": "ShinyHunters Suspect Rey Reportedly Detained in Jordan, Helping FBI Identify Group Members"
-  },
-  "https://securityaffairs.com/200304/malware/warlock-ransomware-still-exploits-year-old-sharepoint-flaws-to-hit-critical-infrastructure.html": {
-    "ts": "2026-10-04T12:01:08.925133+00:00",
-    "title": "Warlock Ransomware Still Exploits Year-Old SharePoint Flaws to Hit Critical Infrastructure"
-  },
-  "https://thehackernews.com/2026/10/china-aligned-ta419-targets-us-ai.html": {
-    "ts": "2026-10-04T12:01:09.090247+00:00",
-    "title": "China-Aligned TA419 Targets U.S. AI Policy Experts With Microsoft AitM Phishing"
-  },
-  "https://securityaffairs.com/200354/security/security-affairs-malware-newsletter-round-117.html": {
-    "ts": "2026-10-04T16:49:51.479469+00:00",
-    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 117"
-  },
-  "https://cybersecuritynews.com/south-korean-president-orders-full-security-checks/": {
-    "ts": "2026-10-04T16:49:54.628836+00:00",
-    "title": "South Korean President Orders Full Security Checks After Financial Sector Hacks"
-  },
-  "https://securityaffairs.com/200367/ai/security-affairs-ai-cybersecurity-newsletter-round-2.html": {
-    "ts": "2026-10-04T16:49:54.628856+00:00",
-    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 2"
-  },
-  "https://www.securityweek.com/trump-names-national-intelligence-director-jay-clayton-to-lead-a-new-federal-ai-task-force/": {
-    "ts": "2026-10-04T16:49:54.628860+00:00",
-    "title": "Trump Names National Intelligence Director Jay Clayton to Lead a New Federal AI Task Force"
-  },
-  "https://socradar.io/blog/fortimail-zero-day-under-active-exploitation/": {
-    "ts": "2026-10-04T16:49:54.877777+00:00",
-    "title": "FortiMail Zero-Day Under Active Exploitation"
-  },
-  "https://threats.wiz.io/all-incidents/jadepuffer-agentic-ransomware-targeting-cloud-environments": {
-    "ts": "2026-10-04T16:49:54.926414+00:00",
-    "title": "JADEPUFFER Agentic Ransomware Targeting Cloud Environments (Campaign)"
-  },
-  "https://cybersecuritynews.com/kvm-zero-day-vm-escape/": {
-    "ts": "2026-10-04T16:49:54.978654+00:00",
-    "title": "Vercel Confirms KVM Zero-Day VM Escape, Awards Researcher $50,000"
-  },
-  "https://securityaffairs.com/200338/cyber-crime/shinyhunters-suspect-detained-in-jordan-helps-fbi-track-down-the-group.html": {
-    "ts": "2026-10-04T16:49:55.025076+00:00",
-    "title": "ShinyHunters Suspect Detained in Jordan Helps FBI Track Down the Group"
-  },
-  "https://www.bleepingcomputer.com/news/security/citrix-patches-netscaler-saml-zero-day-exploited-in-attacks/": {
-    "ts": "2026-10-04T22:59:59.901082+00:00",
-    "title": "Citrix patches NetScaler SAML zero-day exploited in attacks"
-  },
-  "https://cybersecuritynews.com/citrix-netscaler-saml-0-day-vulnerability/": {
-    "ts": "2026-10-05T01:51:04.560031+00:00",
-    "title": "Citrix NetScaler SAML 0-Day Vulnerability Actively Exploited in Attacks"
-  },
-  "https://cybersecuritynews.com/cybersecurity-newsletter-weekly-october-2/": {
-    "ts": "2026-10-05T01:51:04.560047+00:00",
-    "title": "Cybersecurity Newsletter Bulletin \u2013 Pentagon Data Breach, Citrix, Fortimail and Apple 0-days and 20+ stories"
-  },
   "https://gbhackers.com/cisa-adds-zammad-vulnerabilities/": {
     "ts": "2026-10-05T08:40:33.094482+00:00",
     "title": "CISA Adds Zammad Vulnerabilities to KEV Following Active Exploitation"
@@ -21078,5 +21010,125 @@
   "https://threats.wiz.io/all-incidents/ivanti-connect-secure-targeting-campaign": {
     "ts": "2026-12-03T10:02:03.400386+00:00",
     "title": "Ivanti Connect Secure targeting campaign (Campaign)"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction": {
+    "ts": "2026-12-04T07:06:33.320238+00:00",
+    "title": "Android 17 update fixes flaws that require no user interaction"
+  },
+  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": {
+    "ts": "2026-12-04T07:08:10.662903+00:00",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack"
+  },
+  "https://blog.talosintelligence.com/the-good-chocolate/": {
+    "ts": "2026-12-04T07:08:10.849322+00:00",
+    "title": "The Good Chocolate"
+  },
+  "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/": {
+    "ts": "2026-12-04T07:08:10.849346+00:00",
+    "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today"
+  },
+  "https://cyble.com/blog/saudi-and-uae-cyber-compliance-2027/": {
+    "ts": "2026-12-04T07:08:10.849350+00:00",
+    "title": "The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS"
+  },
+  "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": {
+    "ts": "2026-12-04T07:08:10.849353+00:00",
+    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes"
+  },
+  "https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era": {
+    "ts": "2026-12-04T07:08:11.037564+00:00",
+    "title": "ARTEX Attacks: Why Behavioral Security Matters in the AI Era"
+  },
+  "https://www.forescout.com/blog/the-time-to-plan-not-panic-for-pqc-transition-has-arrived/": {
+    "ts": "2026-12-04T07:08:11.222711+00:00",
+    "title": "The Time to Plan, Not Panic, for PQC Transition Has Arrived"
+  },
+  "https://gbhackers.com/ai-server-attacks/": {
+    "ts": "2026-12-04T07:08:11.417355+00:00",
+    "title": "AWS Warns Hackers Could Steal Cloud Credentials Through Exposed AI Servers as Attacks Surge"
+  },
+  "https://www.group-ib.com/blog/patchwork-exposed/": {
+    "ts": "2026-12-04T07:08:11.606463+00:00",
+    "title": "Patchwork Exposed: Revealing the Tradecraft and Operations"
+  },
+  "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/": {
+    "ts": "2026-12-04T07:08:11.793319+00:00",
+    "title": "Slow security in a hospital doesn\u2019t stop attackers, it stops doctors"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/": {
+    "ts": "2026-12-04T07:08:11.793341+00:00",
+    "title": "What\u2019s new in Microsoft Security: December 2026"
+  },
+  "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/": {
+    "ts": "2026-12-04T07:08:11.982215+00:00",
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails"
+  },
+  "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar": {
+    "ts": "2026-12-04T07:08:11.982239+00:00",
+    "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar"
+  },
+  "https://www.recordedfuture.com/research/post-quantum-cryptography-migration": {
+    "ts": "2026-12-04T07:08:11.982243+00:00",
+    "title": "Quantum Risk: What Security Leaders Need to Know"
+  },
+  "https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html": {
+    "ts": "2026-12-04T07:08:11.982245+00:00",
+    "title": "EU Commission IT Outage Leaves Thousands Unable to Work"
+  },
+  "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/": {
+    "ts": "2026-12-04T07:08:12.168442+00:00",
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+  },
+  "https://www.silentpush.com/blog/ai-vulnerability-discovery-preemptive-cyber-defense/": {
+    "ts": "2026-12-04T07:08:12.349018+00:00",
+    "title": "What AI-scale vulnerability discovery means for preemptive cyber defense"
+  },
+  "https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/": {
+    "ts": "2026-12-04T07:08:12.535101+00:00",
+    "title": "KmeX Operation: IMSS Breach Exposes 280M+ Mexican Records"
+  },
+  "https://www.security.com/expert-perspectives/ai-speedway-proven-compliance-drives-resilience": {
+    "ts": "2026-12-04T07:08:12.720875+00:00",
+    "title": "On the AI Speedway, Proven Compliance Drives Resilience"
+  },
+  "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": {
+    "ts": "2026-12-04T07:08:12.902227+00:00",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540": {
+    "ts": "2026-12-04T07:08:12.902250+00:00",
+    "title": "Woolworths suspends loyalty program as 14 million members\u2019 PII compromised"
+  },
+  "https://threatmon.io/contractskim-a-blockchain-based-magecart-skimmer-campaign-and-cpp-analysis/": {
+    "ts": "2026-12-04T07:08:13.092916+00:00",
+    "title": "ContractSkim: A Blockchain-Based Magecart Skimmer Campaign and CPP Analysis"
+  },
+  "https://threats.wiz.io/all-incidents/returgence-campaign-targeting-mssql-servers-with-ransomware": {
+    "ts": "2026-12-04T07:08:13.279632+00:00",
+    "title": "returgence-campaign-targeting-mssql-servers-with-ransomware (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": {
+    "ts": "2026-12-04T07:08:13.465392+00:00",
+    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts"
+  },
+  "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
+    "ts": "2026-12-04T07:08:13.661403+00:00",
+    "title": "Countering AI with AI: Reconstructing UAT-10147\u2019s observed operational attack chain"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/": {
+    "ts": "2026-12-04T07:08:13.661425+00:00",
+    "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security"
+  },
+  "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks": {
+    "ts": "2026-12-04T07:08:13.661428+00:00",
+    "title": "Game Consoles, Smartwatches Lurk on Critical Networks"
+  },
+  "https://www.darktrace.com/blog/living-off-the-ai-shared-memories-as-a-covert-c2-channel": {
+    "ts": "2026-12-04T07:08:13.850268+00:00",
+    "title": "Living off the AI: How Claude Memory Can Enable Covert C2 Attacks"
+  },
+  "https://gbhackers.com/21-year-old-linux-kernel-flaw/": {
+    "ts": "2026-12-04T07:08:14.027101+00:00",
+    "title": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls and Reach Restricted Services"
   }
 }
