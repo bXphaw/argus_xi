@@ -1,212 +1,4 @@
 {
-  "https://gbhackers.com/clingstun-malware/": {
-    "ts": "2026-10-06T07:21:52.005343+00:00",
-    "title": "ClingSTUN Malware Turns Vulnerable IoT Devices Into Persistent Remote Proxy Nodes"
-  },
-  "https://www.bleepingcomputer.com/news/security/suspected-dev-of-ploutus-atm-malware-appears-in-us-court-after-arrest/": {
-    "ts": "2026-10-06T07:23:11.712054+00:00",
-    "title": "Alleged dev of Ploutus ATM malware appears in US court after arrest"
-  },
-  "https://cybersecuritynews.com/best-jit-access-tools/": {
-    "ts": "2026-10-06T07:23:11.712074+00:00",
-    "title": "Top 10 Best Just-in-Time (JIT) Access Tools in 2026 [Ranked & Scored]"
-  },
-  "https://gbhackers.com/midnight-blizzard-subcluster/": {
-    "ts": "2026-10-06T07:23:11.942978+00:00",
-    "title": "Midnight Blizzard Uses Captive Portals to Deliver CornFlake RAT and Steal Traveler Credentials"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/ann-barron-dicamillo-collective-cyber-defense/": {
-    "ts": "2026-10-06T07:23:11.942999+00:00",
-    "title": "U.S. Bank CISO says the security role keeps growing and no one can own all of it"
-  },
-  "https://securityaffairs.com/200450/uncategorized/clingstun-linux-backdoor-abuses-public-stun-infrastructure.html": {
-    "ts": "2026-10-06T07:23:12.183810+00:00",
-    "title": "ClingSTUN Linux Backdoor Abuses Public STUN Infrastructure"
-  },
-  "https://thehackernews.com/2026/10/denmark-says-attackers-accessed-cpr.html": {
-    "ts": "2026-10-06T07:23:12.424909+00:00",
-    "title": "Denmark Says Attackers Accessed CPR Data for 8.8 Million People via Company Account"
-  },
-  "https://www.theregister.com/security/2026/10/06/atlassian-warns-of-critical-file-access-flaw-in-its-datacenter-products/5301284": {
-    "ts": "2026-10-06T07:23:12.654041+00:00",
-    "title": "Atlassian warns of critical file access flaw in its datacenter products"
-  },
-  "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-will-show-visual-ads-in-chatgpt-while-you-generate-images/": {
-    "ts": "2026-10-06T07:23:12.882069+00:00",
-    "title": "OpenAI will show visual ads in ChatGPT while you generate images"
-  },
-  "https://cybersecuritynews.com/clickfix-fake-captcha-attack/": {
-    "ts": "2026-10-06T07:23:13.119543+00:00",
-    "title": "ClickFix Fake CAPTCHA Attack Executes Malware Hidden Inside Browser Cache"
-  },
-  "https://gbhackers.com/weekly-cybersecurity-newsletter-september-28-october-2-2026/": {
-    "ts": "2026-10-06T07:23:13.366079+00:00",
-    "title": "Weekly Cybersecurity Newsletter \u2013 Top 50 Biggest Cybersecurity Stories of the Week"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/reflections-beam-trails-top-open-models-on-coding-tests-but-claims-lower-inference-compute/": {
-    "ts": "2026-10-06T07:23:13.366094+00:00",
-    "title": "Reflection\u2019s Beam trails top open models on coding tests but claims lower inference compute"
-  },
-  "https://thehackernews.com/2026/10/clickfix-smuggles-payloads-through.html": {
-    "ts": "2026-10-06T07:23:13.598613+00:00",
-    "title": "ClickFix Smuggles Payloads Through Browser Cache to Bypass Windows Run Limits"
-  },
-  "https://www.theregister.com/offbeat/2026/10/06/security-researcher-claims-they-found-kvm-guest-host-escape-flaw/5301267": {
-    "ts": "2026-10-06T07:23:13.598632+00:00",
-    "title": "Security researcher claims they found KVM guest-host escape flaw"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-kb5124010-update-crashes-some-games-and-apps/": {
-    "ts": "2026-10-06T07:23:13.598637+00:00",
-    "title": "Microsoft: Windows KB5124010 update crashes some games and apps"
-  },
-  "https://cybersecuritynews.com/removemacai-removes-ai-models/": {
-    "ts": "2026-10-06T07:23:13.598640+00:00",
-    "title": "RemoveMacAI Free Up 12GB of Data by Removing Apple Intelligence Models"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/passwork-nis2-credential-security/": {
-    "ts": "2026-10-06T07:23:13.841280+00:00",
-    "title": "NIS2 compliance: 7 low-cost steps to secure credentials"
-  },
-  "https://thehackernews.com/2026/10/attackers-target-rejetto-hfs-flaw-that.html": {
-    "ts": "2026-10-06T07:23:14.072377+00:00",
-    "title": "Attackers Target Rejetto HFS Flaw That Enables Admin Session Forgery and RCE"
-  },
-  "https://cybersecuritynews.com/glassworm-supply-chain-attack/": {
-    "ts": "2026-10-06T07:23:14.296609+00:00",
-    "title": "GlassWorm Supply Chain Attack Uses Fake VS Code Themes to Deliver Hidden Malware"
-  },
-  "https://gbhackers.com/researcher-infiltrates-chinese-crime-syndicate-laundering-crypto/": {
-    "ts": "2026-10-06T07:23:14.535456+00:00",
-    "title": "Researcher Infiltrates Chinese Crime Syndicate Laundering Crypto for Lazarus Group"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/product-showcase-webroot-mobile-security/": {
-    "ts": "2026-10-06T07:23:14.760783+00:00",
-    "title": "Product showcase: Webroot Mobile Security screens texts, blocks risky sites, and checks for data leaks"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/cybersecurity-jobs-available-right-now-october-6-2026/": {
-    "ts": "2026-10-06T07:23:14.760801+00:00",
-    "title": "Cybersecurity jobs available right now: October 6, 2026"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/dell-system-update-vulnerability-cve-2026-86360/": {
-    "ts": "2026-10-06T14:55:31.587444+00:00",
-    "title": "Dell System Update flaw allows attackers to gain root privileges (CVE-2026-86360)"
-  },
-  "https://www.bleepingcomputer.com/news/security/how-to-secure-rmm-software-8-controls-msps-should-test/": {
-    "ts": "2026-10-06T14:57:06.371701+00:00",
-    "title": "How to secure RMM software: 8 controls MSPs should test"
-  },
-  "https://www.group-ib.com/blog/from-detonation-to-detection-sandbox-rules/": {
-    "ts": "2026-10-06T14:57:06.371715+00:00",
-    "title": "From Detonation to Detection: The Sandbox Now Writes the Rules"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/openai-rogue-agents-wikimedia-wikipedia/": {
-    "ts": "2026-10-06T14:57:06.371719+00:00",
-    "title": "Rogue OpenAI agents made unauthorized Wikipedia edits and millions of requests to Wikimedia"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/asos-hackers-send-push-notifications-to-customers": {
-    "ts": "2026-10-06T14:57:06.371722+00:00",
-    "title": "ASOS \u201chackers\u201d send push notifications to customers"
-  },
-  "https://unit42.paloaltonetworks.com/blinder-tunnel-targets-critical-infrastructure/": {
-    "ts": "2026-10-06T14:57:06.828060+00:00",
-    "title": "Blinder Tunnel Campaign Targets Iraqi Infrastructure"
-  },
-  "https://www.rapid7.com/blog/post/ai-securing-agent-to-agent-communication-next-identity-frontier": {
-    "ts": "2026-10-06T14:57:06.875939+00:00",
-    "title": "Securing Agent-to-Agent Communication: The Next Identity Frontier"
-  },
-  "https://securityaffairs.com/200476/security/cve-2026-96940-microsoft-fixes-high-severity-exchange-server-flaw.html": {
-    "ts": "2026-10-06T14:57:06.925016+00:00",
-    "title": "CVE-2026-96940: Microsoft Fixes Exchange Server Flaw For Which Exploitation Is More Likely"
-  },
-  "https://www.securityweek.com/fbi-blames-contractors-missed-patch-for-shinyhunters-breach/": {
-    "ts": "2026-10-06T14:57:06.971703+00:00",
-    "title": "FBI Blames Contractor\u2019s Missed Patch for ShinyHunters Breach"
-  },
-  "https://www.sekoia.com/blog/the-era-of-super-intelligence-is-also-the-era-of-super-intelligent-threats": {
-    "ts": "2026-10-06T14:57:07.024339+00:00",
-    "title": "Super Intelligence: The Rise of Super-Intelligent Threats"
-  },
-  "https://www.silentpush.com/blog/platform-6-2/?utm_source=rss&utm_medium=rss&utm_campaign=platform-6-2": {
-    "ts": "2026-10-06T14:57:07.076248+00:00",
-    "title": "Gaining Greater Control and Access Management with Preemptive Cyber Defense"
-  },
-  "https://socradar.io/blog/cve-2026-88779-citrix-netscaler-zero-day/": {
-    "ts": "2026-10-06T14:57:07.125774+00:00",
-    "title": "CVE-2026-88779: Citrix NetScaler Zero-Day"
-  },
-  "https://www.security.com/product-insights/dlp-inspection-where-your-agents-run-extending-symantec-dlp-tetrate-agent-router": {
-    "ts": "2026-10-06T14:57:07.125787+00:00",
-    "title": "DLP Inspection Where Your Agents Run: Extending Symantec DLP to Tetrate Agent Router"
-  },
-  "https://thehackernews.com/2026/10/libreoffice-and-openoffice-flaws-let.html": {
-    "ts": "2026-10-06T14:57:07.170727+00:00",
-    "title": "LibreOffice and OpenOffice Flaws Let Malicious Spreadsheets Run Code Without Macro Warnings"
-  },
-  "https://www.theregister.com/ai-and-ml/2026/10/06/zombie-instructions-on-carefully-constructed-web-pages-could-trick-github-copilot-cli-into-sharing-secrets/5301206": {
-    "ts": "2026-10-06T14:57:07.170740+00:00",
-    "title": "Zombie instructions on carefully constructed web pages could trick GitHub Copilot CLI into sharing secrets"
-  },
-  "https://cyberpress.org/mssql-toolkit-threatens-credentials/?utm_#new_tab": {
-    "ts": "2026-10-06T14:57:07.215173+00:00",
-    "title": "MSSQL Post-Exploitation Toolkit Could Enable Credential Theft and Lateral Movement Attacks"
-  },
-  "https://www.bleepingcomputer.com/news/security/rogue-openai-agents-behind-potentially-malicious-wikipedia-edits/": {
-    "ts": "2026-10-06T14:57:07.263018+00:00",
-    "title": "Wikimedia: Rogue OpenAI agents behind unauthorized Wikipedia edits"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/atlassian-data-center-cve-2026-21589/": {
-    "ts": "2026-10-06T14:57:07.263028+00:00",
-    "title": "Atlassian urges immediate patching of critical Data Center file access vulnerability (CVE-2026-21589)"
-  },
-  "https://www.malwarebytes.com/blog/threat-intel/2026/10/facebook-marketplace-phish-uses-your-name-and-number": {
-    "ts": "2026-10-06T14:57:07.263032+00:00",
-    "title": "Facebook Marketplace scam uses your name and number"
-  },
-  "https://securityaffairs.com/200468/data-breach/fbi-drops-accenture-contractor-after-sensitive-data-breach.html": {
-    "ts": "2026-10-06T14:57:07.312715+00:00",
-    "title": "FBI Drops Accenture Contractor After Sensitive Data Breach"
-  },
-  "https://www.securityweek.com/fbi-arrests-most-wanted-developer-of-ploutus-atm-malware/": {
-    "ts": "2026-10-06T14:57:07.364008+00:00",
-    "title": "FBI Arrests \u2018Most Wanted\u2019 Developer of Ploutus ATM Malware"
-  },
-  "https://socradar.io/blog/cve-2026-90970-gitlab-ai-gateway-rce/": {
-    "ts": "2026-10-06T14:57:07.412470+00:00",
-    "title": "CVE-2026-90970: GitLab AI Gateway RCE"
-  },
-  "https://thehackernews.com/2026/10/wikimedia-says-openai-agents-tried-to.html": {
-    "ts": "2026-10-06T14:57:07.457348+00:00",
-    "title": "Wikimedia Says OpenAI Agents Tried to Compromise Etherpad and Use Wiki Tools as Proxies"
-  },
-  "https://www.theregister.com/security/2026/10/06/asos-app-delivers-a-data-leak-threat-instead-of-fast-fashion/5301332": {
-    "ts": "2026-10-06T14:57:07.502450+00:00",
-    "title": "Asos app delivers a data leak threat instead of fast fashion"
-  },
-  "https://gbhackers.com/viva-aerobus-intrusion/?utm_#new_tab": {
-    "ts": "2026-10-06T14:57:07.547525+00:00",
-    "title": "Exposed Hacker Server Reveals Toolkit Used in Viva Aerobus-Linked Intrusion"
-  },
-  "https://www.bleepingcomputer.com/news/security/nikkei-discloses-breaches-of-employees-microsoft-google-email-accounts/": {
-    "ts": "2026-10-06T14:57:07.593130+00:00",
-    "title": "Nikkei discloses breaches of employees\u2019 Microsoft, Google email accounts"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/dominos-customers-targeted-in-credential-stuffing-attacks": {
-    "ts": "2026-10-06T14:57:07.593142+00:00",
-    "title": "Domino\u2019s customers targeted in credential stuffing attacks"
-  },
-  "https://securityaffairs.com/200458/security/dell-urges-customers-to-patch-critical-dsu-flaw-that-can-give-attackers-root-access.html": {
-    "ts": "2026-10-06T14:57:07.593147+00:00",
-    "title": "Dell Urges Customers to Patch Critical DSU Flaw That Can Give Attackers Root Access"
-  },
-  "https://www.securityweek.com/apple-to-tighten-full-disk-access-controls-in-macos-amid-ai-risks/": {
-    "ts": "2026-10-06T14:57:07.593151+00:00",
-    "title": "Apple to Tighten Full Disk Access Controls in macOS Amid AI Risks"
-  },
-  "https://thehackernews.com/2026/10/welcome-to-jungle-what-we-found-inside.html": {
-    "ts": "2026-10-06T14:57:07.593154+00:00",
-    "title": "Welcome to the Jungle: What We Found Inside 15,465 Public MCP Servers"
-  },
   "https://tetmo.com/cyber-security-brief/storm-ransomware-group-adds-two-organizations-to-dark-web-threat-list/?utm_#new_tab": {
     "ts": "2026-10-06T20:07:39.665303+00:00",
     "title": "Storm Ransomware Group Adds Two Organizations to Dark-Web Threat List"
@@ -21138,5 +20930,125 @@
   "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/": {
     "ts": "2026-12-05T06:51:15.484432+00:00",
     "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime"
+  },
+  "https://cybersecuritynews.com/teamcity-vulnerability-exploited/": {
+    "ts": "2026-12-05T16:12:15.454262+00:00",
+    "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents"
+  },
+  "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-05T16:12:35.363255+00:00",
+    "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": {
+    "ts": "2026-12-05T16:13:58.027178+00:00",
+    "title": "GL.iNet admits using reverse shells on routers during breach response"
+  },
+  "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats": {
+    "ts": "2026-12-05T16:13:58.257192+00:00",
+    "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats"
+  },
+  "https://gbhackers.com/new-phantomnet-backdoor/": {
+    "ts": "2026-12-05T16:13:58.480097+00:00",
+    "title": "Hackers Deploy New PhantomNet Backdoor to Target Government and Enterprise Networks"
+  },
+  "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/": {
+    "ts": "2026-12-05T16:13:58.480119+00:00",
+    "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam"
+  },
+  "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training": {
+    "ts": "2026-12-05T16:13:58.480123+00:00",
+    "title": "Google will stop making you turn off search history to opt out of AI training"
+  },
+  "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html": {
+    "ts": "2026-12-05T16:13:58.702981+00:00",
+    "title": "BreachForums leak was copied on handover day in August, not stolen in November"
+  },
+  "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/": {
+    "ts": "2026-12-05T16:13:58.934277+00:00",
+    "title": "UK Advances Targeted Ransomware Payment Ban"
+  },
+  "https://www.silentpush.com/use-cases/monitor-supplier-external-infrastructure/": {
+    "ts": "2026-12-05T16:13:59.157257+00:00",
+    "title": "Monitor a Supplier\u2019s External Infrastructure Continuously"
+  },
+  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": {
+    "ts": "2026-12-05T16:13:59.379806+00:00",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
+  },
+  "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326": {
+    "ts": "2026-12-05T16:13:59.603017+00:00",
+    "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm"
+  },
+  "https://threats.wiz.io/all-incidents/gambleforce-sql-injection-campaign": {
+    "ts": "2026-12-05T16:13:59.603056+00:00",
+    "title": "GambleForce SQL injection campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": {
+    "ts": "2026-12-05T16:13:59.603061+00:00",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams"
+  },
+  "https://cybersecuritynews.com/new-linux-backdoor/": {
+    "ts": "2026-12-05T16:13:59.825362+00:00",
+    "title": "New Linux Backdoor Could Let Hackers Secretly Control Devices Through Encrypted Networks"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp": {
+    "ts": "2026-12-05T16:14:00.056664+00:00",
+    "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP"
+  },
+  "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/": {
+    "ts": "2026-12-05T16:14:00.287416+00:00",
+    "title": "Hackers Use 1,075 YouTube Videos to Spread Malicious Chrome Extensions Targeting Roblox Players"
+  },
+  "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/": {
+    "ts": "2026-12-05T16:14:00.511698+00:00",
+    "title": "AI has ended the assumption that an obscure OT device is a safe one"
+  },
+  "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found": {
+    "ts": "2026-12-05T16:14:00.511719+00:00",
+    "title": "Can AI break post-quantum encryption? Here\u2019s what Anthropic found"
+  },
+  "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html": {
+    "ts": "2026-12-05T16:14:00.735259+00:00",
+    "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure"
+  },
+  "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/": {
+    "ts": "2026-12-05T16:14:00.735280+00:00",
+    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal"
+  },
+  "https://www.silentpush.com/use-cases/assess-vendor-before-onboarding/": {
+    "ts": "2026-12-05T16:14:00.735284+00:00",
+    "title": "Assess a Vendor Before Onboarding Them"
+  },
+  "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": {
+    "ts": "2026-12-05T16:14:00.960414+00:00",
+    "title": "The State of Cybersecurity in the Age of AI"
+  },
+  "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463": {
+    "ts": "2026-12-05T16:14:01.182551+00:00",
+    "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss"
+  },
+  "https://threats.wiz.io/all-incidents/apt29-teamcity-campaign": {
+    "ts": "2026-12-05T16:14:01.411846+00:00",
+    "title": "APT29 TeamCity campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": {
+    "ts": "2026-12-05T16:14:01.634963+00:00",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads"
+  },
+  "https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/": {
+    "ts": "2026-12-05T16:14:01.864885+00:00",
+    "title": "Exposed ARTEX Servers Reveal 19 AI Hacking Skills Used in South Korean Bank Attack"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands": {
+    "ts": "2026-12-05T16:14:02.087489+00:00",
+    "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands"
+  },
+  "https://gbhackers.com/aws-launches-open-source-credential-daemon/": {
+    "ts": "2026-12-05T16:14:02.087509+00:00",
+    "title": "AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks"
+  },
+  "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": {
+    "ts": "2026-12-05T16:14:02.321338+00:00",
+    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks"
   }
 }
