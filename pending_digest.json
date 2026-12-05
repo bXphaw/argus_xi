@@ -64,6 +64,26 @@
       "category": "new_technique",
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
       "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "category": "malware_ios",
+      "title": "WhatsApp will block vulnerable iPhones unless you update iOS",
+      "url": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios"
+    },
+    {
+      "category": "new_technique",
+      "title": "Gemini CLI CVE-2026-85259: CVSS 10 Flaw in GitHub Triage Workflows",
+      "url": "https://socradar.io/blog/gemini-cli-cve-2026-85259-github-triage-workflows/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers Use Trusted Canon Software to Secretly Run Malware on Windows Computers",
+      "url": "https://gbhackers.com/trusted-canon-software/"
     }
   ],
   "last_sent_date": "2026-12-04"

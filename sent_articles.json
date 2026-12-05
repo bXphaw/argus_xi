@@ -1,124 +1,4 @@
 {
-  "https://www.malwarebytes.com/blog/news/2026/10/a-week-in-security-september-28-october-4-2": {
-    "ts": "2026-10-06T00:41:33.807559+00:00",
-    "title": "A week in security (September 28 \u2013 October 4)"
-  },
-  "https://cybersecuritynews.com/cisa-citrix-netscaler-vulnerability-exploited/": {
-    "ts": "2026-10-06T00:41:39.457329+00:00",
-    "title": "CISA Warns of Citrix NetScaler Vulnerability Actively Exploited in Attacks"
-  },
-  "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-is-adding-invisible-watermarks-to-chatgpt-and-codex-text-in-the-eu/": {
-    "ts": "2026-10-06T00:43:28.834328+00:00",
-    "title": "OpenAI is adding invisible watermarks to ChatGPT and Codex text in the EU"
-  },
-  "https://www.crowdstrike.com/en-us/blog/falcon-cloud-security-third-party-app-insights-ai-enhanced-remedation/": {
-    "ts": "2026-10-06T00:43:28.834345+00:00",
-    "title": "New in Falcon Cloud Security: Third-Party App Insights and AI-Enhanced Remediation"
-  },
-  "https://cybersecuritynews.com/zammad-zero-day/": {
-    "ts": "2026-10-06T00:43:28.888032+00:00",
-    "title": "Zammad Zero-Day Chain Lets AI Agent Hijack Sessions, Execute Code and Escalate to Root"
-  },
-  "https://www.darkreading.com/iot/clingstun-vulnerable-iot-devices-proxy-nodes": {
-    "ts": "2026-10-06T00:43:28.934183+00:00",
-    "title": "ClingSTUN Turns Vulnerable IoT Devices Into Proxy Nodes"
-  },
-  "https://gbhackers.com/libheif-vulnerability/": {
-    "ts": "2026-10-06T00:43:28.934200+00:00",
-    "title": "Critical libheif Vulnerability Could Enable Remote Code Execution Through WordPress Image Uploads"
-  },
-  "https://www.helpnetsecurity.com/2026/10/05/removemacai-turn-off-apple-intelligence/": {
-    "ts": "2026-10-06T00:43:28.934204+00:00",
-    "title": "RemoveMacAI turns off Apple Intelligence on macOS 27 and deletes its models"
-  },
-  "https://rewterz.com/threat-advisory/ai-agent-discovers-linux-kernel-flaw-enabling-root-access": {
-    "ts": "2026-10-06T00:43:28.977851+00:00",
-    "title": "AI Agent Discovers Linux Kernel Flaw Enabling Root Access"
-  },
-  "https://securityaffairs.com/200444/ai/anthropic-mythos-found-a-bug-in-rejetto-hfs-attackers-are-now-exploiting-it.html": {
-    "ts": "2026-10-06T00:43:29.024369+00:00",
-    "title": "Anthropic Mythos Found A Bug in Rejetto HFS. Attackers Are Now Exploiting It."
-  },
-  "https://www.securityweek.com/250000-impacted-by-data-breaches-at-new-jersey-texas-healthcare-firms/": {
-    "ts": "2026-10-06T00:43:29.024383+00:00",
-    "title": "250,000 Impacted by Data Breaches at New Jersey, Texas Healthcare Firms"
-  },
-  "https://thehackernews.com/2026/10/the-credential-layer-is-expanding.html": {
-    "ts": "2026-10-06T00:43:29.024387+00:00",
-    "title": "The Credential Layer Is Expanding Faster Than Security Teams Can See It"
-  },
-  "https://www.theregister.com/security/2026/10/05/citrix-netscaler-security-snafus-get-even-worse-amid-more-0-day-reports/5301232": {
-    "ts": "2026-10-06T00:43:29.071577+00:00",
-    "title": "Citrix NetScaler security snafus get even worse amid more 0-day reports"
-  },
-  "https://www.bleepingcomputer.com/news/security/rejetto-hfs-servers-now-actively-scanned-for-critical-rce-flaw/": {
-    "ts": "2026-10-06T00:43:29.116196+00:00",
-    "title": "Rejetto HFS servers now actively scanned for critical RCE flaw"
-  },
-  "https://www.crowdstrike.com/en-us/blog/falcon-data-security-for-saas-secures-sensitive-data/": {
-    "ts": "2026-10-06T00:43:29.161290+00:00",
-    "title": "Falcon Data Security for SaaS Secures Sensitive Data in Microsoft 365"
-  },
-  "https://gbhackers.com/japanese-police-impersonation/": {
-    "ts": "2026-10-06T00:43:29.207692+00:00",
-    "title": "Japanese Police Impersonation Scam Operation Dismantled as 16 Suspects Detained in Timor-Leste"
-  },
-  "https://www.helpnetsecurity.com/2026/10/05/exchange-server-vulnerability-cve-2026-96940/": {
-    "ts": "2026-10-06T00:43:29.251628+00:00",
-    "title": "Out-of-band Exchange Server update fixes high-severity mailbox access bug (CVE-2026-96940)"
-  },
-  "https://rewterz.com/threat-advisory/apple-coregraphics-zero-day-actively-exploited": {
-    "ts": "2026-10-06T00:43:29.251640+00:00",
-    "title": "Apple CoreGraphics Zero-Day Actively Exploited"
-  },
-  "https://securityaffairs.com/200396/intelligence/mi5-raises-alarm-over-chinese-funding-of-uk-academic-research.html": {
-    "ts": "2026-10-06T00:43:29.251644+00:00",
-    "title": "MI5 Raises Alarm Over Chinese Funding of UK Academic Research"
-  },
-  "https://www.securityweek.com/exploitation-hits-rejetto-hfs-vulnerability-discovered-by-ai/": {
-    "ts": "2026-10-06T00:43:29.300528+00:00",
-    "title": "Exploitation Hits Rejetto HFS Vulnerability Discovered by AI"
-  },
-  "https://thehackernews.com/2026/10/realtek-jungle-sdk-exploit-attempts.html": {
-    "ts": "2026-10-06T00:43:29.346995+00:00",
-    "title": "Realtek Jungle SDK Exploit Attempts Deliver Cling Botnet With STUN-Based C2"
-  },
-  "https://www.theregister.com/security/2026/10/05/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156": {
-    "ts": "2026-10-06T00:43:29.347011+00:00",
-    "title": "Legacy sign-on service comes back to bite school software provider Bromcom"
-  },
-  "https://www.bleepingcomputer.com/news/security/south-korea-probes-bank-breaches-amid-suspected-ai-powered-attacks/": {
-    "ts": "2026-10-06T00:43:29.393968+00:00",
-    "title": "South Korea probes bank breaches amid suspected AI-powered attacks"
-  },
-  "https://cybersecuritynews.com/google-gemini-computer-access/": {
-    "ts": "2026-10-06T00:43:29.439133+00:00",
-    "title": "Google Gemini Will Soon Get Full Access Permission to Use Your Computer"
-  },
-  "https://gbhackers.com/denmark-confirms-major-security-incident/": {
-    "ts": "2026-10-06T00:43:29.485611+00:00",
-    "title": "Denmark Confirms Major Security Incident Exposing 8.8 Million Citizen Records"
-  },
-  "https://www.helpnetsecurity.com/2026/10/05/shinyhunters-member-rey-detained-jordan-fbi/": {
-    "ts": "2026-10-06T00:43:29.530925+00:00",
-    "title": "Detained ShinyHunters hacker reportedly helping FBI track down fellow members"
-  },
-  "https://rewterz.com/threat-advisory/php-bug-could-leak-login-credentials": {
-    "ts": "2026-10-06T00:43:29.578061+00:00",
-    "title": "PHP Bug Could Leak Login Credentials"
-  },
-  "https://www.securityweek.com/senate-passes-bipartisan-bill-to-strengthen-healthcare-cybersecurity/": {
-    "ts": "2026-10-06T00:43:29.578077+00:00",
-    "title": "Senate Passes Bipartisan Bill to Strengthen Healthcare Cybersecurity"
-  },
-  "https://thehackernews.com/2026/10/apple-plans-tighter-macos-full-disk.html": {
-    "ts": "2026-10-06T00:43:29.625350+00:00",
-    "title": "Apple Plans Tighter macOS Full Disk Access Controls Over AI Agent Data Access"
-  },
-  "https://www.bleepingcomputer.com/news/security/tenfold-ce-our-free-identity-governance-tool-just-got-2-new-features/": {
-    "ts": "2026-10-06T00:43:29.625366+00:00",
-    "title": "tenfold CE: Our free Identity Governance tool just got 2 new features"
-  },
   "https://gbhackers.com/clingstun-malware/": {
     "ts": "2026-10-06T07:21:52.005343+00:00",
     "title": "ClingSTUN Malware Turns Vulnerable IoT Devices Into Persistent Remote Proxy Nodes"
@@ -21138,5 +21018,125 @@
   "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707": {
     "ts": "2026-12-04T23:43:37.022754+00:00",
     "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness"
+  },
+  "https://cybersecuritynews.com/g-skills-official-website-hacked/": {
+    "ts": "2026-12-05T06:49:51.893077+00:00",
+    "title": "G.SKILL\u2019s Official Website Hacked to Deliver Windows Malware Via Software Downloads"
+  },
+  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": {
+    "ts": "2026-12-05T06:51:14.925220+00:00",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
+  },
+  "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/": {
+    "ts": "2026-12-05T06:51:14.925237+00:00",
+    "title": "NIST Plans Faster Phaseout of Quantum-Vulnerable Encryption After New AI Security Research"
+  },
+  "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent": {
+    "ts": "2026-12-05T06:51:14.925241+00:00",
+    "title": "AWS Announces New Continuum Capabilities to Boost AI Security"
+  },
+  "https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/": {
+    "ts": "2026-12-05T06:51:14.925244+00:00",
+    "title": "Google Chrome to Display Full-Page Security Warnings for Websites Using Older HTTPS Certificates"
+  },
+  "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/": {
+    "ts": "2026-12-05T06:51:14.925247+00:00",
+    "title": "DoorDash breached by attackers using AI, user data accessed"
+  },
+  "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios": {
+    "ts": "2026-12-05T06:51:15.060093+00:00",
+    "title": "WhatsApp will block vulnerable iPhones unless you update iOS"
+  },
+  "https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html": {
+    "ts": "2026-12-05T06:51:15.060110+00:00",
+    "title": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets"
+  },
+  "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/": {
+    "ts": "2026-12-05T06:51:15.060113+00:00",
+    "title": "Acquia Data Breach Puts Customer Credentials at Risk"
+  },
+  "https://www.silentpush.com/use-cases/suspicious-vpn-tor-use-sign-up/": {
+    "ts": "2026-12-05T06:51:15.060117+00:00",
+    "title": "Spot Suspicious VPN and Tor Use During Account Sign-Up"
+  },
+  "https://socradar.io/blog/gemini-cli-cve-2026-85259-github-triage-workflows/": {
+    "ts": "2026-12-05T06:51:15.093052+00:00",
+    "title": "Gemini CLI CVE-2026-85259: CVSS 10 Flaw in GitHub Triage Workflows"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
+    "ts": "2026-12-05T06:51:15.125779+00:00",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation"
+  },
+  "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595": {
+    "ts": "2026-12-05T06:51:15.157617+00:00",
+    "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks"
+  },
+  "https://threats.wiz.io/all-incidents/cyber-toufan-linux-destruction": {
+    "ts": "2026-12-05T06:51:15.188851+00:00",
+    "title": "Cyber Toufan Linux destruction (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
+    "ts": "2026-12-05T06:51:15.220333+00:00",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft"
+  },
+  "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/": {
+    "ts": "2026-12-05T06:51:15.254018+00:00",
+    "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting": {
+    "ts": "2026-12-05T06:51:15.254033+00:00",
+    "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting"
+  },
+  "https://gbhackers.com/multiple-synology-nas-vulnerabilities/": {
+    "ts": "2026-12-05T06:51:15.254038+00:00",
+    "title": "Multiple Synology NAS Vulnerabilities Let Hackers Steal Sensitive Files and Disrupt Services"
+  },
+  "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/": {
+    "ts": "2026-12-05T06:51:15.254041+00:00",
+    "title": "Anthropic\u2019s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust"
+  },
+  "https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway": {
+    "ts": "2026-12-05T06:51:15.254044+00:00",
+    "title": "Comet users say their private searches went to Perplexity anyway"
+  },
+  "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html": {
+    "ts": "2026-12-05T06:51:15.254048+00:00",
+    "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login"
+  },
+  "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/": {
+    "ts": "2026-12-05T06:51:15.287089+00:00",
+    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure"
+  },
+  "https://www.silentpush.com/use-cases/investigate-geofencing-evasion/": {
+    "ts": "2026-12-05T06:51:15.321271+00:00",
+    "title": "Investigate Geofencing Evasion"
+  },
+  "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": {
+    "ts": "2026-12-05T06:51:15.355436+00:00",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway"
+  },
+  "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622": {
+    "ts": "2026-12-05T06:51:15.388299+00:00",
+    "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4"
+  },
+  "https://threats.wiz.io/all-incidents/cloud-lateral-movement-via-citrix-cookie": {
+    "ts": "2026-12-05T06:51:15.420809+00:00",
+    "title": "Cloud lateral movement via Citrix cookie (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
+    "ts": "2026-12-05T06:51:15.452902+00:00",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account": {
+    "ts": "2026-12-05T06:51:15.452917+00:00",
+    "title": "What We Missed: 1Password Breached Via GitHub Account"
+  },
+  "https://gbhackers.com/trusted-canon-software/": {
+    "ts": "2026-12-05T06:51:15.484418+00:00",
+    "title": "Hackers Use Trusted Canon Software to Secretly Run Malware on Windows Computers"
+  },
+  "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/": {
+    "ts": "2026-12-05T06:51:15.484432+00:00",
+    "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime"
   }
 }
