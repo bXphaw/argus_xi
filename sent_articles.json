@@ -1,120 +1,4 @@
 {
-  "https://tetmo.com/cyber-security-brief/storm-ransomware-group-adds-two-organizations-to-dark-web-threat-list/?utm_#new_tab": {
-    "ts": "2026-10-06T20:07:39.665303+00:00",
-    "title": "Storm Ransomware Group Adds Two Organizations to Dark-Web Threat List"
-  },
-  "https://www.bleepingcomputer.com/news/security/atlassian-warns-of-critical-file-access-flaw-in-jira-confluence/": {
-    "ts": "2026-10-06T20:05:47.121871+00:00",
-    "title": "Atlassian warns of critical file-access flaw in Jira, Confluence"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-32-zero-days-on-first-day-of-pwn2own-ireland/": {
-    "ts": "2026-10-06T20:07:38.511998+00:00",
-    "title": "Hackers exploit 32 zero-days on first day of Pwn2Own Ireland"
-  },
-  "https://www.crowdstrike.com/en-us/blog/how-attackers-can-bypass-llm-safety-classifiers/": {
-    "ts": "2026-10-06T20:07:38.843736+00:00",
-    "title": "Request, Aggregate, Bypass: How Attackers Can Evade LLM Safety Classifiers"
-  },
-  "https://cybersecuritynews.com/apache-struts-vulnerabilities/": {
-    "ts": "2026-10-06T20:07:38.843756+00:00",
-    "title": "Critical Apache Struts Vulnerabilities Enables Remote Code Execution Attacks"
-  },
-  "https://www.darkreading.com/application-security/google-pagebreak-ai-agent-500-flaws-web-apps": {
-    "ts": "2026-10-06T20:07:38.843759+00:00",
-    "title": "Google's PageBreak AI Agent Finds 500 Flaws in Its Web Apps"
-  },
-  "https://gbhackers.com/aembit-extends-access-controls-to-personal-ai-agents/": {
-    "ts": "2026-10-06T20:07:38.843762+00:00",
-    "title": "Aembit Extends Access Controls to Personal AI Agents"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/github-reviewbench-ai-code-review-benchmark/": {
-    "ts": "2026-10-06T20:07:38.843764+00:00",
-    "title": "GitHub\u2019s ReviewBench puts AI code reviewers to the test"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/06/ciso-perspectives-on-managing-vulnerability-risks-in-the-age-of-ai/": {
-    "ts": "2026-10-06T20:07:38.843766+00:00",
-    "title": "CISO perspectives on managing vulnerability risks in the age of AI"
-  },
-  "https://www.securityweek.com/cybersecurity-ma-roundup-39-deals-announced-in-september-2026/": {
-    "ts": "2026-10-06T20:07:38.843768+00:00",
-    "title": "Cybersecurity M&A Roundup: 39 Deals Announced in September 2026"
-  },
-  "https://thehackernews.com/2026/10/google-pauses-oss-product-bug-bounty.html": {
-    "ts": "2026-10-06T20:07:38.843770+00:00",
-    "title": "Google Pauses OSS Product Bug Bounty Rewards After Surge in Invalid Automated Reports"
-  },
-  "https://www.theregister.com/security/2026/10/06/trump-mobile-customers-data-dumped-and-some-never-even-received-their-gold-device/5301433": {
-    "ts": "2026-10-06T20:07:38.843772+00:00",
-    "title": "Trump Mobile customers' data dumped - and some never even received their gold device"
-  },
-  "https://cybersecuritynews.com/former-infrastructure-engineer-sentenced/": {
-    "ts": "2026-10-06T20:07:38.963218+00:00",
-    "title": "Former Infrastructure Engineer Sentenced for Sabotaging Employer\u2019s Windows Network"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/ai-reshaping-ciso-budgets-security-teams": {
-    "ts": "2026-10-06T20:07:39.079530+00:00",
-    "title": "IANS' Kakolowski: How AI Is Reshaping CISO Budgets &amp; Security Teams"
-  },
-  "https://gbhackers.com/criminal-ip-introduces-aitem-as-the-next-evolution-of-attack-surface-management/": {
-    "ts": "2026-10-06T20:07:39.197465+00:00",
-    "title": "Criminal IP Introduces AITEM as the Next Evolution of Attack Surface Management"
-  },
-  "https://www.helpnetsecurity.com/2026/10/06/denmark-central-population-register-cpr-data-breach/": {
-    "ts": "2026-10-06T20:07:39.316969+00:00",
-    "title": "Data breach at Denmark\u2019s population register exposes 8.8 million people"
-  },
-  "https://www.securityweek.com/long-running-npm-malware-campaign-accumulates-40000-downloads/": {
-    "ts": "2026-10-06T20:07:39.436365+00:00",
-    "title": "Long-Running NPM Malware Campaign Accumulates 40,000 Downloads"
-  },
-  "https://thehackernews.com/2026/10/critical-atlassian-flaw-lets.html": {
-    "ts": "2026-10-06T20:07:39.548814+00:00",
-    "title": "Critical Atlassian Flaw Lets Unauthenticated Attackers Read Known Files Across 8 Products"
-  },
-  "https://www.theregister.com/software/2026/10/06/microsoft-extends-the-outlook-naughty-step-with-two-more-file-types/5301350": {
-    "ts": "2026-10-06T20:07:39.548834+00:00",
-    "title": "Microsoft extends the Outlook naughty step with two more file types"
-  },
-  "https://www.bleepingcomputer.com/news/security/asos-confirms-data-breach-after-hacked-in-app-notifications/": {
-    "ts": "2026-10-06T20:07:39.665323+00:00",
-    "title": "ASOS confirms data breach after \u201cHACKED\u201d in-app notifications"
-  },
-  "https://cybersecuritynews.com/github-copilot-cli-vulnerability/": {
-    "ts": "2026-10-06T20:07:39.789090+00:00",
-    "title": "GitHub Copilot CLI Vulnerability Lets Attackers Steal Developer Secrets Using Encrypted Prompt Injection"
-  },
-  "https://www.darkreading.com/application-security/bigdiskbuster-microsoft-defender-running-blocking-updates": {
-    "ts": "2026-10-06T20:07:39.919314+00:00",
-    "title": "'BigDiskBuster' Leaves Microsoft Defender Running While Blocking Updates"
-  },
-  "https://gbhackers.com/appviewx-adds-shadow-ai-visibility-and-a-runtime-kill-switch-to-agent-identity-security/": {
-    "ts": "2026-10-06T20:07:40.042818+00:00",
-    "title": "AppViewX Adds Shadow AI Visibility and a Runtime Kill Switch to Agent Identity Security"
-  },
-  "https://www.securityweek.com/8-8-million-impacted-by-data-breach-at-denmarks-central-person-register/": {
-    "ts": "2026-10-06T20:07:40.153720+00:00",
-    "title": "8.8 Million Impacted by Data Breach at Denmark\u2019s Central Person Register"
-  },
-  "https://thehackernews.com/2026/10/fbi-removes-accenture-contractor-after.html": {
-    "ts": "2026-10-06T20:07:40.270291+00:00",
-    "title": "FBI Removes Accenture Contractor After Patch Failure Led to ShinyHunters Breach"
-  },
-  "https://www.theregister.com/security/2026/10/06/denmarks-id-register-spills-more-peoples-details-than-the-country-has-residents/5301307": {
-    "ts": "2026-10-06T20:07:40.393158+00:00",
-    "title": "Denmark's ID register spills more people's details than the country has residents"
-  },
-  "https://www.bleepingcomputer.com/news/security/fake-chatgpt-gemini-sites-steal-advertising-accounts-mfa-codes/": {
-    "ts": "2026-10-06T20:07:40.510378+00:00",
-    "title": "Fake ChatGPT, Gemini Sites steal advertising accounts, MFA codes"
-  },
-  "https://cybersecuritynews.com/how-soc-and-mssp-leaders-can-build-intelligence-led-threat-monitoring/": {
-    "ts": "2026-10-06T20:07:40.510396+00:00",
-    "title": "From Telemetry to Defense: How SOC and MSSP Leaders Can Build Intelligence-Led Threat Monitoring"
-  },
-  "https://gbhackers.com/shelbyloader-v2-malware/": {
-    "ts": "2026-10-06T20:07:40.629046+00:00",
-    "title": "Hackers Pose as Dubai Airports Recruiters to Infect Software Engineers With ShelbyLoader V2"
-  },
   "https://www.theregister.com/security/2026/10/06/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156": {
     "ts": "2026-10-07T00:29:54.842040+00:00",
     "title": "Legacy sign-on service comes back to bite school software provider Bromcom"
@@ -21050,5 +20934,125 @@
   "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": {
     "ts": "2026-12-05T16:14:02.321338+00:00",
     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks"
+  },
+  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": {
+    "ts": "2026-12-05T22:59:24.767251+00:00",
+    "title": "Mixpanel discloses new security breach impacting customers"
+  },
+  "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/": {
+    "ts": "2026-12-05T22:59:24.767273+00:00",
+    "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography"
+  },
+  "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity": {
+    "ts": "2026-12-05T22:59:24.767278+00:00",
+    "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity"
+  },
+  "https://gbhackers.com/microsoft-edge-merkle-tree-certificates/": {
+    "ts": "2026-12-05T22:59:24.767281+00:00",
+    "title": "Microsoft Edge to Introduce Merkle Tree Certificates for Post-Quantum Authentication"
+  },
+  "https://www.group-ib.com/blog/from-detonation-to-detection-sandbox-rules/": {
+    "ts": "2026-12-05T22:59:24.767284+00:00",
+    "title": "From Detonation to Detection: The Sandbox Now Writes the Rules"
+  },
+  "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html": {
+    "ts": "2026-12-05T22:59:24.767287+00:00",
+    "title": "NSA Urges Immediate Move to Post-Quantum Cryptography"
+  },
+  "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/": {
+    "ts": "2026-12-05T22:59:24.767290+00:00",
+    "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead"
+  },
+  "https://www.sekoia.com/blog/the-era-of-super-intelligence-is-also-the-era-of-super-intelligent-threats": {
+    "ts": "2026-12-05T22:59:24.767293+00:00",
+    "title": "Super Intelligence: The Rise of Super-Intelligent Threats"
+  },
+  "https://www.silentpush.com/use-cases/detect-supplier-impersonation-invoice-fraud/": {
+    "ts": "2026-12-05T22:59:24.767296+00:00",
+    "title": "Detect Suppliers Being Impersonated for Invoice Fraud"
+  },
+  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": {
+    "ts": "2026-12-05T22:59:24.767299+00:00",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456": {
+    "ts": "2026-12-05T22:59:24.940951+00:00",
+    "title": "Upgrading encryption is Y2K without a deadline \u2013 but even more painful"
+  },
+  "https://threats.wiz.io/all-incidents/oauth-applications-to-deploy-vms-for-cryptomining": {
+    "ts": "2026-12-05T22:59:24.973529+00:00",
+    "title": "OAuth applications to deploy VMs for cryptomining (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": {
+    "ts": "2026-12-05T22:59:25.008135+00:00",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
+  },
+  "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": {
+    "ts": "2026-12-05T22:59:25.040085+00:00",
+    "title": "A Security Skeptic's Guide to Frontier Model Speculation"
+  },
+  "https://gbhackers.com/exploit-geovision-camera-software/": {
+    "ts": "2026-12-05T22:59:25.072318+00:00",
+    "title": "Hackers Exploit GeoVision Camera Software to Deploy XMRig Cryptominer on Windows Systems"
+  },
+  "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": {
+    "ts": "2026-12-05T22:59:25.105297+00:00",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398": {
+    "ts": "2026-12-05T22:59:25.105314+00:00",
+    "title": "Nvidia ransomed again, crew claims execs didn\u2019t care"
+  },
+  "https://threats.wiz.io/all-incidents/first-republic-bank-incident": {
+    "ts": "2026-12-05T22:59:25.105319+00:00",
+    "title": "First Republic Bank incident (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": {
+    "ts": "2026-12-05T22:59:25.105323+00:00",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool": {
+    "ts": "2026-12-05T22:59:25.138028+00:00",
+    "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
+    "ts": "2026-12-05T22:59:25.171970+00:00",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+  },
+  "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385": {
+    "ts": "2026-12-05T22:59:25.171987+00:00",
+    "title": "Socket polishes RubyGems to make packages nearly flawless"
+  },
+  "https://threats.wiz.io/all-incidents/krasue-thailand-campaign": {
+    "ts": "2026-12-05T22:59:25.204048+00:00",
+    "title": "Krasue Thailand campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
+    "ts": "2026-12-05T22:59:25.237666+00:00",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild"
+  },
+  "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems": {
+    "ts": "2026-12-05T22:59:25.271049+00:00",
+    "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems"
+  },
+  "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": {
+    "ts": "2026-12-05T22:59:25.303920+00:00",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
+  },
+  "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346": {
+    "ts": "2026-12-05T22:59:25.338081+00:00",
+    "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat"
+  },
+  "https://threats.wiz.io/all-incidents/package-hijacking-redteam-op": {
+    "ts": "2026-12-05T22:59:25.370426+00:00",
+    "title": "Package hijacking redteam op (Research)"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience": {
+    "ts": "2026-12-05T22:59:25.404240+00:00",
+    "title": "The CISO's Evolving Role: From Risk to Resilience"
+  },
+  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
+    "ts": "2026-12-05T22:59:25.438845+00:00",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets"
   }
 }
