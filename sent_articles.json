@@ -1,40 +1,4 @@
 {
-  "https://www.theregister.com/security/2026/10/06/legacy-sign-on-service-comes-back-to-bite-school-software-provider-bromcom/5301156": {
-    "ts": "2026-10-07T00:29:54.842040+00:00",
-    "title": "Legacy sign-on service comes back to bite school software provider Bromcom"
-  },
-  "https://www.bleepingcomputer.com/news/security/ninja-forms-plugin-flaw-exploited-to-hack-wordpress-sites/": {
-    "ts": "2026-10-07T00:30:13.481631+00:00",
-    "title": "Ninja Forms plugin flaw exploited to hack WordPress sites"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/clickfix-attacks-evolve-better-hide-malicious-payloads": {
-    "ts": "2026-10-07T00:30:13.576041+00:00",
-    "title": "ClickFix Attacks Evolve to Better Hide Malicious Payloads"
-  },
-  "https://www.securityweek.com/social-engineering-detection-moves-into-the-live-conversation/": {
-    "ts": "2026-10-07T00:30:13.576054+00:00",
-    "title": "Social Engineering Detection Moves Into the Live Conversation"
-  },
-  "https://thehackernews.com/2026/10/fake-chatgpt-gemini-and-claude-ad.html": {
-    "ts": "2026-10-07T00:30:13.666677+00:00",
-    "title": "Fake ChatGPT, Gemini, and Claude Ad Portals Capture Credentials and MFA Codes"
-  },
-  "https://www.theregister.com/security/2026/10/07/anthropic-reconfigures-its-cool-kids-security-program/5301509": {
-    "ts": "2026-10-07T00:30:13.666693+00:00",
-    "title": "Anthropic reconfigures its cool kids security program"
-  },
-  "https://www.bleepingcomputer.com/news/security/engineer-sentenced-for-locking-thousands-of-devices-on-employer-network/": {
-    "ts": "2026-10-07T00:30:13.666697+00:00",
-    "title": "Engineer sentenced for locking over 3,000 devices on employer network"
-  },
-  "https://www.darkreading.com/iot/exposed-healthcare-systems-quantum-ready": {
-    "ts": "2026-10-07T00:30:13.666700+00:00",
-    "title": "Critical Healthcare Systems Aren't Quantum-Ready"
-  },
-  "https://thehackernews.com/2026/10/linux-backdoors-impersonate-email.html": {
-    "ts": "2026-10-07T00:30:13.763608+00:00",
-    "title": "Linux Backdoors Impersonate Email Security Tools to Evade Detection in Korea and Taiwan"
-  },
   "https://asec.ahnlab.com/en/95733/": {
     "ts": "2026-10-07T07:01:46.228776+00:00",
     "title": "Q3 2026 Attack Techniques Trend Report"
@@ -21054,5 +21018,49 @@
   "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
     "ts": "2026-12-05T22:59:25.438845+00:00",
     "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets"
+  },
+  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": {
+    "ts": "2026-12-06T03:49:00.048840+00:00",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets"
+  },
+  "https://threats.wiz.io/all-incidents/oracleiv-campaign": {
+    "ts": "2026-12-06T03:49:08.476261+00:00",
+    "title": "OracleIV campaign (Campaign)"
+  },
+  "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": {
+    "ts": "2026-12-06T03:50:33.033162+00:00",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
+  },
+  "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115": {
+    "ts": "2026-12-06T03:50:33.033179+00:00",
+    "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes"
+  },
+  "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266": {
+    "ts": "2026-12-06T03:50:33.063304+00:00",
+    "title": "UK tells public services to stop paying the ransomware racket"
+  },
+  "https://threats.wiz.io/all-incidents/line-and-naver-cloud-incident": {
+    "ts": "2026-12-06T03:50:33.063318+00:00",
+    "title": "LINE and NAVER Cloud incident (Incident)"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238": {
+    "ts": "2026-12-06T03:50:33.093948+00:00",
+    "title": "Foxconn confirms cyberattack as extortion crew demands $15M"
+  },
+  "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012": {
+    "ts": "2026-12-06T03:50:33.329207+00:00",
+    "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms"
+  },
+  "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041": {
+    "ts": "2026-12-06T03:50:33.358423+00:00",
+    "title": "Italy fines security firm \u20ac2M for watching the watchmen"
+  },
+  "https://threats.wiz.io/all-incidents/sumologic-breach": {
+    "ts": "2026-12-06T03:50:33.358441+00:00",
+    "title": "sumologic-breach (Incident)"
+  },
+  "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677": {
+    "ts": "2026-12-06T03:50:33.578237+00:00",
+    "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers"
   }
 }
