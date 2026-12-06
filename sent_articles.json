@@ -1,60 +1,4 @@
 {
-  "https://asec.ahnlab.com/en/95733/": {
-    "ts": "2026-10-07T07:01:46.228776+00:00",
-    "title": "Q3 2026 Attack Techniques Trend Report"
-  },
-  "https://www.helpnetsecurity.com/2026/10/07/open-source-ai-agent-gateway/": {
-    "ts": "2026-10-07T07:01:46.228796+00:00",
-    "title": "AI Agent Gateway: Open-source tool keeps credentials out of agent configs"
-  },
-  "https://www.securityweek.com/androids-october-2026-updates-patch-25-vulnerabilities/": {
-    "ts": "2026-10-07T07:01:46.228800+00:00",
-    "title": "Android\u2019s October 2026 Updates Patch 25 Vulnerabilities"
-  },
-  "https://www.sekoia.com/blog/sekoia-is-now-ens-alta-certified-what-it-means-for-security-in-spain": {
-    "ts": "2026-10-07T07:01:46.228803+00:00",
-    "title": "Sekoia Obtains ENS Alta Certification for the Spanish Market"
-  },
-  "https://www.theregister.com/public-sector/2026/10/07/south-korean-president-calls-for-creation-of-tools-that-stop-all-cyber-attacks/5301533": {
-    "ts": "2026-10-07T07:01:46.228807+00:00",
-    "title": "South Korean president calls for creation of tools that stop all cyber-attacks"
-  },
-  "https://asec.ahnlab.com/en/95738/": {
-    "ts": "2026-10-07T07:01:46.685585+00:00",
-    "title": "Ransom & Dark Web Issues Week 2, October 2026"
-  },
-  "https://www.helpnetsecurity.com/2026/10/07/openssh-10-6-released/": {
-    "ts": "2026-10-07T07:01:46.685605+00:00",
-    "title": "OpenSSH 10.6 enables a post-quantum signature algorithm, so experimental keys need replacing"
-  },
-  "https://www.securityweek.com/atlassian-patches-critical-vulnerability-affecting-8-products/": {
-    "ts": "2026-10-07T07:01:46.685609+00:00",
-    "title": "Atlassian Patches Critical Vulnerability Affecting 8 Products"
-  },
-  "https://asec.ahnlab.com/en/95741/": {
-    "ts": "2026-10-07T07:01:46.685612+00:00",
-    "title": "Q3 2026 Vulnerability Trend Report"
-  },
-  "https://www.helpnetsecurity.com/2026/10/07/hcl-software-ai-endpoint-management/": {
-    "ts": "2026-10-07T07:01:46.685615+00:00",
-    "title": "AI endpoint management: Visibility, compliance, and remediation"
-  },
-  "https://www.securityweek.com/personal-information-for-over-1-million-people-stolen-in-a-cyberattack-on-arizonas-court-system/": {
-    "ts": "2026-10-07T07:01:46.878955+00:00",
-    "title": "Personal Information for Over 1 Million People Stolen in a Cyberattack on Arizona\u2019s Court System"
-  },
-  "https://www.helpnetsecurity.com/2026/10/07/ot-network-visibility-challenges/": {
-    "ts": "2026-10-07T07:01:47.070078+00:00",
-    "title": "Even with OT network visibility, critical infrastructure operators struggle with legacy equipment"
-  },
-  "https://www.helpnetsecurity.com/2026/10/07/software-security-vulnerability-management-survey/": {
-    "ts": "2026-10-07T07:01:47.262638+00:00",
-    "title": "Automation, AI agents or people? Sorting out who handles each security finding"
-  },
-  "https://www.helpnetsecurity.com/2026/10/07/x-org-server-fixed-vulnerabilities/": {
-    "ts": "2026-10-07T07:01:47.453636+00:00",
-    "title": "Check your X.Org server version because a dozen vulnerabilities have been patched"
-  },
   "https://www.bleepingcomputer.com/news/security/ransomware-has-a-new-target-is-your-backup-ready/": {
     "ts": "2026-10-07T14:29:13.233998+00:00",
     "title": "Ransomware has a new target. Is your backup ready?"
@@ -21062,5 +21006,125 @@
   "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677": {
     "ts": "2026-12-06T03:50:33.578237+00:00",
     "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers"
+  },
+  "https://threats.wiz.io/all-incidents/gotitan-activemq-campaign": {
+    "ts": "2026-12-06T13:00:53.125047+00:00",
+    "title": "GoTitan ActiveMQ campaign (Campaign)"
+  },
+  "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/": {
+    "ts": "2026-12-06T13:02:41.046224+00:00",
+    "title": "Hackers Use AI to Breach DoorDash and Steal Users\u2019 Home Addresses and Phone Numbers"
+  },
+  "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": {
+    "ts": "2026-12-06T13:02:41.256045+00:00",
+    "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos"
+  },
+  "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/": {
+    "ts": "2026-12-06T13:02:41.364539+00:00",
+    "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast"
+  },
+  "https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html": {
+    "ts": "2026-12-06T13:02:41.473116+00:00",
+    "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
+  },
+  "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": {
+    "ts": "2026-12-06T13:02:41.588465+00:00",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories"
+  },
+  "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101": {
+    "ts": "2026-12-06T13:02:41.588487+00:00",
+    "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack"
+  },
+  "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/": {
+    "ts": "2026-12-06T13:02:41.711325+00:00",
+    "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses"
+  },
+  "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html": {
+    "ts": "2026-12-06T13:02:41.711347+00:00",
+    "title": "Greece takes tax portal offline after cyberattack on government systems"
+  },
+  "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": {
+    "ts": "2026-12-06T13:02:41.711350+00:00",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password"
+  },
+  "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087": {
+    "ts": "2026-12-06T13:02:41.820000+00:00",
+    "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers"
+  },
+  "https://threats.wiz.io/all-incidents/andariel-exploiting-apache-activemq": {
+    "ts": "2026-12-06T13:02:41.935501+00:00",
+    "title": "Andariel exploiting Apache ActiveMQ (Campaign)"
+  },
+  "https://cybersecuritynews.com/woolworths-data-breach-2/": {
+    "ts": "2026-12-06T13:02:42.047754+00:00",
+    "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database"
+  },
+  "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": {
+    "ts": "2026-12-06T13:02:42.166412+00:00",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware"
+  },
+  "https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132": {
+    "ts": "2026-12-06T13:02:42.264074+00:00",
+    "title": "You're scaling content. But can you scale trust?"
+  },
+  "https://threats.wiz.io/all-incidents/cryptojacking-against-apache-servers-with-cobalt-strike": {
+    "ts": "2026-12-06T13:02:42.376980+00:00",
+    "title": "cryptojacking-against-apache-servers-with-cobalt-strike (Campaign)"
+  },
+  "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": {
+    "ts": "2026-12-06T13:02:42.496945+00:00",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware"
+  },
+  "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752": {
+    "ts": "2026-12-06T13:02:42.496967+00:00",
+    "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems"
+  },
+  "https://threats.wiz.io/all-incidents/confluence-targeting-by-c3rb3r": {
+    "ts": "2026-12-06T13:02:42.612451+00:00",
+    "title": "Confluence targeting by C3RB3R (Campaign)"
+  },
+  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": {
+    "ts": "2026-12-06T13:02:42.727509+00:00",
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531": {
+    "ts": "2026-12-06T13:02:42.727531+00:00",
+    "title": "AWS presents a new way to rein in rogue agents"
+  },
+  "https://threats.wiz.io/all-incidents/elektra-leak": {
+    "ts": "2026-12-06T13:02:42.845707+00:00",
+    "title": "EleKtra-Leak (Campaign)"
+  },
+  "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": {
+    "ts": "2026-12-06T13:02:42.962555+00:00",
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks"
+  },
+  "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625": {
+    "ts": "2026-12-06T13:02:43.076526+00:00",
+    "title": "Raspberry Pi moves to daily OS images in the name of security"
+  },
+  "https://threats.wiz.io/all-incidents/okta-support-system-supply-chain-attack": {
+    "ts": "2026-12-06T13:02:43.200268+00:00",
+    "title": "Okta support system supply chain attack (Incident)"
+  },
+  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": {
+    "ts": "2026-12-06T13:02:43.325011+00:00",
+    "title": "Patches Take Weeks, Here's What to Do Until Then"
+  },
+  "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605": {
+    "ts": "2026-12-06T13:02:43.325033+00:00",
+    "title": "UK ministers blame AI-assisted hackers for benefits system meltdown"
+  },
+  "https://threats.wiz.io/all-incidents/qubitstrike-crypto-mining-and-rootkit-campaign": {
+    "ts": "2026-12-06T13:02:43.427612+00:00",
+    "title": "Qubitstrike Crypto Mining and Rootkit Campaign (Campaign)"
+  },
+  "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": {
+    "ts": "2026-12-06T13:02:43.537802+00:00",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies"
+  },
+  "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264": {
+    "ts": "2026-12-06T13:02:43.537825+00:00",
+    "title": "Norway's biggest universities resist an identity crisis made in America"
   }
 }
