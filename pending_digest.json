@@ -1,4 +1,35 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "apt_campaign",
+      "title": "Cloud tools imitation campaign (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/cloud-tools-imitation-campaign"
+    },
+    {
+      "category": "new_technique",
+      "title": "SQL Server to cloud lateral movement (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/sql-server-to-cloud-lateral-movement"
+    },
+    {
+      "category": "new_technique",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+    },
+    {
+      "category": "malware_android",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "peach-sandstorm-cloud-activity (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/peach-sandstorm-cloud-activity"
+    }
+  ],
   "last_sent_date": "2026-12-06"
 }
