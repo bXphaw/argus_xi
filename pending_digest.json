@@ -29,6 +29,36 @@
       "category": "apt_campaign",
       "title": "peach-sandstorm-cloud-activity (Campaign)",
       "url": "https://threats.wiz.io/all-incidents/peach-sandstorm-cloud-activity"
+    },
+    {
+      "category": "new_technique",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+    },
+    {
+      "category": "malware_linux",
+      "title": "From SSH bruteforce to cryptojacking (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/from-ssh-bruteforce-to-cryptojacking"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "SugarCRM as initial access to AWS envs (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/sugarcrm-as-initial-access-to-aws-envs"
     }
   ],
   "last_sent_date": "2026-12-06"
