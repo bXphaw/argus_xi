@@ -1,92 +1,4 @@
 {
-  "https://thehackernews.com/2026/10/100-compromised-websites-use-fake.html": {
-    "ts": "2026-10-08T07:08:42.947822+00:00",
-    "title": "100+ Compromised Websites Use Fake Cloudflare Checks to Deliver LunexStealer"
-  },
-  "https://gbhackers.com/poellm-malware/": {
-    "ts": "2026-10-08T07:08:43.638084+00:00",
-    "title": "PoeLLM Malware Hijacks 3,400+ Servers for Crypto Mining and Botnet Expansion"
-  },
-  "https://asec.ahnlab.com/en/95751/": {
-    "ts": "2026-10-08T07:10:04.217893+00:00",
-    "title": "RMM tools currently being distributed through phishing attacks (ScreenConnect, FleetDeck, Datto, SimpleHelp, JumpCloud, N-able)"
-  },
-  "https://www.bleepingcomputer.com/news/security/samsung-galaxy-s26-hacked-three-more-times-at-pwn2own-ireland/": {
-    "ts": "2026-10-08T07:10:04.217912+00:00",
-    "title": "Samsung Galaxy S26 hacked three more times at Pwn2Own Ireland"
-  },
-  "https://cybersecuritynews.com/splunk-patches-critical-flaw/": {
-    "ts": "2026-10-08T07:10:04.217917+00:00",
-    "title": "Splunk Patches Critical 9.8 Flaw Allowing Unauthenticated Remote Command Execution"
-  },
-  "https://gbhackers.com/citrix-netscaler-cve-2026-88771-exploited/": {
-    "ts": "2026-10-08T07:10:04.311356+00:00",
-    "title": "Critical Citrix NetScaler CVE-2026-88771 Exploited for Reverse Shells and Persistent Access"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/ivan-milenkovic-qualys-cyber-risk-quantification/": {
-    "ts": "2026-10-08T07:10:04.311374+00:00",
-    "title": "Pricing your bad days and how to build an economic model for security decisions"
-  },
-  "https://www.morphisec.com/blog/copy-of-how-to-stop-ransomware-before-execution/": {
-    "ts": "2026-10-08T07:10:04.416758+00:00",
-    "title": "From WhatsApp to SYSTEM: Inside the VulcanRAT207.A Intrusion Chain"
-  },
-  "https://thehackernews.com/2026/10/tensorlake-npm-package-compromised-to.html": {
-    "ts": "2026-10-08T07:10:04.509555+00:00",
-    "title": "Tensorlake npm Package Compromised to Deliver Shai-Hulud Credential-Stealing Worm"
-  },
-  "https://www.theregister.com/cyber-crime/2026/10/08/ransomware-fixer-claimed-he-could-decrypt-files-allegedly-defrauded-clients-instead/5301831": {
-    "ts": "2026-10-08T07:10:04.597642+00:00",
-    "title": "Ransomware fixer claimed he could decrypt files, allegedly defrauded clients instead"
-  },
-  "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/": {
-    "ts": "2026-10-08T07:10:04.690848+00:00",
-    "title": "Inside a brand deal scam targeting YouTube creators"
-  },
-  "https://cybersecuritynews.com/domain-with-exact-microsoft-teams-interface/": {
-    "ts": "2026-10-08T07:10:04.785876+00:00",
-    "title": "Hackers Registered New Domain with Exact Microsoft Teams Interface to Steal Logins"
-  },
-  "https://gbhackers.com/github-actions-workflows/": {
-    "ts": "2026-10-08T07:10:04.874749+00:00",
-    "title": "Hackers Abuse GitHub Actions to Steal SSH Keys, Cloud Credentials and Access Tokens"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/ai-surveillance-cameras-privacy/": {
-    "ts": "2026-10-08T07:10:04.874768+00:00",
-    "title": "Who watches the AI watching your street?"
-  },
-  "https://cybersecuritynews.com/elastic-fixes-14-security-flaws/": {
-    "ts": "2026-10-08T07:10:04.874774+00:00",
-    "title": "Elastic Fixes 14 Security Flaws Including One That Lets Attackers Intercept Other Users\u2019 Data"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/espresso-labs-ai-cybersecurity-compliance/": {
-    "ts": "2026-10-08T07:10:04.874777+00:00",
-    "title": "How AI can fix cybersecurity compliance: From dashboards to continuous execution"
-  },
-  "https://cybersecuritynews.com/claude-haiku-5-5/": {
-    "ts": "2026-10-08T07:10:04.874780+00:00",
-    "title": "Claude Haiku 5.5 \u2013 Cheapest Model with Enhanced Coding and Computer Use"
-  },
-  "https://gbhackers.com/npm-supply-chain-campaign/": {
-    "ts": "2026-10-08T07:10:04.967201+00:00",
-    "title": "Malicious npm Packages Steal Browser Passwords, Discord Tokens and Crypto Wallets."
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/passkey-adoption-typing-passwords/": {
-    "ts": "2026-10-08T07:10:05.062852+00:00",
-    "title": "The people who know passkeys best are still typing passwords"
-  },
-  "https://cybersecuritynews.com/u-s-offers-10-million-reward-chinese-hacker/": {
-    "ts": "2026-10-08T07:10:05.152633+00:00",
-    "title": "U.S. Offers $10 Million Reward for Chinese Hacker Who Tried to Steal COVID-19 Research"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/lightwell-java-library-vulnerabilities/": {
-    "ts": "2026-10-08T07:10:05.252718+00:00",
-    "title": "Java library vulnerabilities: IBM and Red Hat fix 400+ previously unknown flaws"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/forescout-healthcare-quantum-readiness-report/": {
-    "ts": "2026-10-08T07:10:05.345633+00:00",
-    "title": "Medical devices patients rely on most are least prepared for quantum attacks"
-  },
   "https://www.bitdefender.com/en-us/blog/labs/midnight-mimosa-malware": {
     "ts": "2026-10-08T15:26:22.184071+00:00",
     "title": "The phone was compromised before the user turned it on: the rise of Midnight Mimosa"
@@ -21006,5 +20918,125 @@
   "https://threats.wiz.io/all-incidents/sugarcrm-as-initial-access-to-aws-envs": {
     "ts": "2026-12-07T03:09:58.507508+00:00",
     "title": "SugarCRM as initial access to AWS envs (Campaign)"
+  },
+  "https://gbhackers.com/hashicorp-release-keys/": {
+    "ts": "2026-12-07T14:53:12.992688+00:00",
+    "title": "Hackers Steal HashiCorp Release Keys, Putting Terraform and Vault Updates at Risk"
+  },
+  "https://asec.ahnlab.com/en/96989/": {
+    "ts": "2026-12-07T14:54:46.336679+00:00",
+    "title": "Analysis of the nginx2root Vulnerability and Attack Traces"
+  },
+  "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/": {
+    "ts": "2026-12-07T14:54:46.336696+00:00",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/": {
+    "ts": "2026-12-07T14:54:46.367825+00:00",
+    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities"
+  },
+  "https://cybersecuritynews.com/steal-hashicorp-release-keys/": {
+    "ts": "2026-12-07T14:54:46.367836+00:00",
+    "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious"
+  },
+  "https://gbhackers.com/mozilla-firefox-use-after-free-vulnerability/": {
+    "ts": "2026-12-07T14:54:46.398228+00:00",
+    "title": "Mozilla Firefox Use-After-Free Vulnerability Lets Attackers Crash Browsers via Malicious Web Pages"
+  },
+  "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/": {
+    "ts": "2026-12-07T14:54:46.429460+00:00",
+    "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)"
+  },
+  "https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x": {
+    "ts": "2026-12-07T14:54:46.460707+00:00",
+    "title": "Your bank may have sent your SSN to Reddit and X"
+  },
+  "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html": {
+    "ts": "2026-12-07T14:54:46.559700+00:00",
+    "title": "LG Energy Solution resumes production at seven plants after global cyberattack"
+  },
+  "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/": {
+    "ts": "2026-12-07T14:54:46.591744+00:00",
+    "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B"
+  },
+  "https://socradar.io/blog/socradar-microsoft-teams-integration/": {
+    "ts": "2026-12-07T14:54:46.622132+00:00",
+    "title": "SOCRadar Microsoft Teams Integration: Alarms and Two-Way Triage in Teams"
+  },
+  "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": {
+    "ts": "2026-12-07T14:54:46.655974+00:00",
+    "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware"
+  },
+  "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969": {
+    "ts": "2026-12-07T14:54:46.655986+00:00",
+    "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid"
+  },
+  "https://threatmon.io/enisa-threat-landscape-2026-key-cyber-threats-ransomware-and-emerging-risks-across-the-eu/": {
+    "ts": "2026-12-07T14:54:46.655991+00:00",
+    "title": "ENISA Threat Landscape 2026: Key Cyber Threats, Ransomware and Emerging Risks Across the EU"
+  },
+  "https://threats.wiz.io/all-incidents/meow-jupyter-notebook-campaign": {
+    "ts": "2026-12-07T14:54:46.655995+00:00",
+    "title": "Meow Jupyter Notebook campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": {
+    "ts": "2026-12-07T14:54:46.686377+00:00",
+    "title": "TeamViewer urges customers to patch max severity RCE chain"
+  },
+  "https://cybersecuritynews.com/payment-certificate/": {
+    "ts": "2026-12-07T14:54:46.718907+00:00",
+    "title": "Hackers Use Stolen Payment Certificate to Process $265,000 in Fraudulent Payouts in Under an Hour"
+  },
+  "https://gbhackers.com/nsa-considers-sweeping-restrictions-on-ai/": {
+    "ts": "2026-12-07T14:54:46.718916+00:00",
+    "title": "NSA Considers Sweeping Restrictions on AI-Powered Cryptography Research"
+  },
+  "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/": {
+    "ts": "2026-12-07T14:54:46.718920+00:00",
+    "title": "Google previews a tool to catch AI assistants running up your bills"
+  },
+  "https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos": {
+    "ts": "2026-12-07T14:54:46.718924+00:00",
+    "title": "Hackers claim they leaked Liberty Mutual customers\u2019 home photos"
+  },
+  "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html": {
+    "ts": "2026-12-07T14:54:46.750016+00:00",
+    "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability"
+  },
+  "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/": {
+    "ts": "2026-12-07T14:54:46.782795+00:00",
+    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards"
+  },
+  "https://socradar.io/blog/commerce-department-air-china-anza-peru-sbs/": {
+    "ts": "2026-12-07T14:54:46.815487+00:00",
+    "title": "Commerce Department, Air China, Anza, EV Certificate, Law Enforcement Panels, Dachser VPN, and Peru SBS"
+  },
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": {
+    "ts": "2026-12-07T14:54:46.847489+00:00",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932": {
+    "ts": "2026-12-07T14:54:46.878352+00:00",
+    "title": "LG battery biz pulls plug on factories worldwide after cyberattack"
+  },
+  "https://threats.wiz.io/all-incidents/skidmap-targeting-redis": {
+    "ts": "2026-12-07T14:54:46.908396+00:00",
+    "title": "SkidMap targeting Redis (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": {
+    "ts": "2026-12-07T14:54:46.908406+00:00",
+    "title": "NRG Energy discloses data breach exposing customer information"
+  },
+  "https://cybersecuritynews.com/teamviewer-remote-code-execution/": {
+    "ts": "2026-12-07T14:54:46.908410+00:00",
+    "title": "Critical TeamViewer Vulnerability Lets an Attacker Execute Code Over a Network"
+  },
+  "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/": {
+    "ts": "2026-12-07T14:54:46.908413+00:00",
+    "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed"
+  },
+  "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6": {
+    "ts": "2026-12-07T14:54:46.908415+00:00",
+    "title": "A week in security (November 30 \u2013 December 6)"
   }
 }
