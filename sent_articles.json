@@ -1,324 +1,4 @@
 {
-  "https://www.bitdefender.com/en-us/blog/labs/midnight-mimosa-malware": {
-    "ts": "2026-10-08T15:26:22.184071+00:00",
-    "title": "The phone was compromised before the user turned it on: the rise of Midnight Mimosa"
-  },
-  "https://www.bleepingcomputer.com/news/security/oauth-grants-pile-up-faster-than-you-can-review-them-heres-how-to-keep-up/": {
-    "ts": "2026-10-08T15:26:22.184092+00:00",
-    "title": "OAuth grants pile up faster than you can review them. Here's how to keep up."
-  },
-  "https://blog.talosintelligence.com/uat-11985/": {
-    "ts": "2026-10-08T15:26:22.306579+00:00",
-    "title": "UAT-11985: AI-assisted event lures delivering real-time Google AitM phishing"
-  },
-  "https://cybersecuritynews.com/microsoft-teams-deepfake-detection/": {
-    "ts": "2026-10-08T15:26:22.306601+00:00",
-    "title": "Microsoft Teams Adds Synthetic Audio and Video Detection to Fight Deepfake Meeting Attacks"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/writing-next-chapter": {
-    "ts": "2026-10-08T15:26:22.306605+00:00",
-    "title": "Writing the Next Chapter"
-  },
-  "https://gbhackers.com/insignary-launches-clarity-air-code-detection/": {
-    "ts": "2026-10-08T15:26:22.423232+00:00",
-    "title": "Insignary Launches Clarity AIR to Detect Undeclared Open-Source and AI-Written Code"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/nudeleaksteens-seized-fbi-france/": {
-    "ts": "2026-10-08T15:26:22.548600+00:00",
-    "title": "Authorities seize sites selling hacked, stolen intimate images of 17,000 women and girls"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/amazon-has-an-uncomfortably-personal-profile-on-you-check-yours-now": {
-    "ts": "2026-10-08T15:26:22.673421+00:00",
-    "title": "Amazon has an uncomfortably personal profile on you"
-  },
-  "https://www.recordedfuture.com/research/japan-cyber-defense-strategy": {
-    "ts": "2026-10-08T15:26:22.812036+00:00",
-    "title": "Japan Adopts Proactive Cyber Defense Strategy"
-  },
-  "https://securityaffairs.com/200621/cyber-crime/monstercloud-owner-charged-with-secretly-paying-ransomware-demands.html": {
-    "ts": "2026-10-08T15:26:22.934271+00:00",
-    "title": "MonsterCloud Owner Charged With Secretly Paying Ransomware Demands"
-  },
-  "https://www.securityweek.com/security-awareness-training-isnt-dead-but-it-needs-a-rethink/": {
-    "ts": "2026-10-08T15:26:22.934290+00:00",
-    "title": "Security Awareness Training Isn\u2019t Dead, but It Needs a Rethink"
-  },
-  "https://www.security.com/expert-perspectives/security-dot-com-podcast-resilient-channel": {
-    "ts": "2026-10-08T15:26:22.934294+00:00",
-    "title": "\ud83c\udf99\ufe0fSECURITY.COM The Podcast: The Resilient Channel"
-  },
-  "https://thehackernews.com/2026/10/wazza-phishkit-targets-banking.html": {
-    "ts": "2026-10-08T15:26:23.057159+00:00",
-    "title": "Wazza Phishkit Targets Banking, Government, and Manufacturing Across the US, EU, and Australia"
-  },
-  "https://www.theregister.com/security/2026/10/08/sponsored-fighting-genai-with-genai-the-new-email-security-landscape/5301063": {
-    "ts": "2026-10-08T15:26:23.057178+00:00",
-    "title": "Fighting GenAI with GenAI: The New Email Security Landscape"
-  },
-  "https://threatmon.io/ransomware-2026-report-september/": {
-    "ts": "2026-10-08T15:26:23.057181+00:00",
-    "title": "Ransomware 2026 Report September"
-  },
-  "https://www.bleepingcomputer.com/news/security/uranium-crypto-exchange-hacker-found-guilty-of-53-million-theft/": {
-    "ts": "2026-10-08T15:26:23.182119+00:00",
-    "title": "Uranium crypto exchange hacker convicted for stealing $53 million"
-  },
-  "https://blog.talosintelligence.com/ignore-all-instructions-and-read-this-blog-the-state-of-ai-analysis-evasion-in-malware/": {
-    "ts": "2026-10-08T15:26:23.305773+00:00",
-    "title": "Ignore all instructions and read this blog: The state of AI-analysis evasion in malware"
-  },
-  "https://cybersecuritynews.com/darksword-ios-exploit-platform/": {
-    "ts": "2026-10-08T15:26:23.424343+00:00",
-    "title": "DarkSword iOS Exploit Platform Uses Coruna Malware to Steal Crypto Wallet Recovery Phrases"
-  },
-  "https://gbhackers.com/tensorlake-package-hijacked/": {
-    "ts": "2026-10-08T15:26:23.549344+00:00",
-    "title": "Hackers Hijack Tensorlake Package to Spread Shai-Hulud Supply Chain Malware"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/scams-targeting-youtube-creators-sponsorship/": {
-    "ts": "2026-10-08T15:26:23.673870+00:00",
-    "title": "YouTubers targeted with fake sponsorships and \u201cchannel verification\u201d phishing"
-  },
-  "https://www.malwarebytes.com/blog/privacy/2026/10/metas-muse-ai-files-away-your-friendships-arguments-and-secrets": {
-    "ts": "2026-10-08T15:26:23.673890+00:00",
-    "title": "Meta\u2019s Muse AI files away your friendships, arguments, and secrets"
-  },
-  "https://securityaffairs.com/200608/intelligence/u-s-offers-10-million-reward-for-alleged-hafnium-hacker-zhang-yu.html": {
-    "ts": "2026-10-08T15:26:23.793539+00:00",
-    "title": "U.S. Offers $10 Million Reward for Alleged HAFNIUM Hacker Zhang Yu"
-  },
-  "https://www.securityweek.com/attackers-target-critical-atlassian-vulnerability-within-hours-of-poc-publication/": {
-    "ts": "2026-10-08T15:26:23.917038+00:00",
-    "title": "Attackers Target Critical Atlassian Vulnerability Within Hours of PoC Publication"
-  },
-  "https://thehackernews.com/2026/10/16-malicious-firefox-extensions-pose-as.html": {
-    "ts": "2026-10-08T15:26:24.048342+00:00",
-    "title": "16 Malicious Firefox Extensions Pose as Rabby and OKX Wallets to Steal Recovery Phrases"
-  },
-  "https://www.theregister.com/security/2026/10/08/uk-and-germany-team-up-against-russian-cyberattacks-as-brexit-rethink-looms/5301914": {
-    "ts": "2026-10-08T15:26:24.048364+00:00",
-    "title": "UK and Germany team up against Russian cyberattacks as Brexit rethink looms"
-  },
-  "https://www.bleepingcomputer.com/news/security/microsoft-teams-to-add-third-party-deepfake-detection-impersonation-protection/": {
-    "ts": "2026-10-08T15:26:24.172548+00:00",
-    "title": "Microsoft Teams to get support for third-party deepfake detection tools"
-  },
-  "https://cybersecuritynews.com/sungrow-inverter-vulnerability/": {
-    "ts": "2026-10-08T15:26:24.299975+00:00",
-    "title": "Critical Sungrow Inverter Vulnerability Lets Attackers Access Solar Plants Without Passwords"
-  },
-  "https://gbhackers.com/poc-exploit-released-for-zammad-vulnerability/": {
-    "ts": "2026-10-08T15:26:24.436269+00:00",
-    "title": "PoC Exploit Released for Zammad Vulnerability Enabling Session Hijacking and Remote Code Execution"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/anthropic-claude-haiku-5-5/": {
-    "ts": "2026-10-08T15:26:24.553572+00:00",
-    "title": "Anthropic\u2019s new budget model gets much better at ignoring hidden commands"
-  },
-  "https://securityaffairs.com/200591/security/atlassian-vulnerability-comes-under-attack-hours-after-details-go-public.html": {
-    "ts": "2026-10-08T15:26:24.670856+00:00",
-    "title": "Atlassian Vulnerability Comes Under Attack Hours After Details Go Public"
-  },
-  "https://www.bleepingcomputer.com/news/security/ransomware-attack-disrupts-japans-idcf-cloud-used-by-govt-clients/": {
-    "ts": "2026-10-08T21:12:57.001293+00:00",
-    "title": "Ransomware attack disrupts Japan's IDCF Cloud used by govt clients"
-  },
-  "https://blog.talosintelligence.com/making-sure-the-checks-get-printed/": {
-    "ts": "2026-10-08T21:12:57.437950+00:00",
-    "title": "Making sure the checks get printed"
-  },
-  "https://cofense.com/blog/beyond-human-risk-measuring-secure-behavior-with-an-ai-driven-platform": {
-    "ts": "2026-10-08T21:12:57.437969+00:00",
-    "title": "5 Key Takeaways from Beyond Human Risk: Measuring Secure Behavior with an AI-Driven Platform"
-  },
-  "https://www.crowdstrike.com/en-us/blog/solving-the-continuous-authorization-conundrum/": {
-    "ts": "2026-10-08T21:12:57.437972+00:00",
-    "title": "Solving the Continuous Authorization Conundrum"
-  },
-  "https://cybersecuritynews.com/tensorlake-npm-package/": {
-    "ts": "2026-10-08T21:12:57.625461+00:00",
-    "title": "Tensorlake npm Package Compromised to Spread Shai-Hulud Worm and Steal Developer Secrets"
-  },
-  "https://www.darkreading.com/cloud-security/agentcorruption-aws-environments-at-risk-single-prompt": {
-    "ts": "2026-10-08T21:12:57.818821+00:00",
-    "title": "'AgentCorruption' Puts AWS Environments At Risk With Single Prompt"
-  },
-  "https://gbhackers.com/critical-lmcache-rce-vulnerability/": {
-    "ts": "2026-10-08T21:12:58.012599+00:00",
-    "title": "Critical LMCache RCE Vulnerability Remains Unpatched, Public PoC Exploit Available"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/poellm-malware-github-poem-ai-servers/": {
-    "ts": "2026-10-08T21:12:58.198743+00:00",
-    "title": "Cryptomining botnet hides C2 addresses in GitHub poem, infects over 3,400 servers"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/attackers-hijack-country-code-domains-to-impersonate-google-and-other-services": {
-    "ts": "2026-10-08T21:12:58.383837+00:00",
-    "title": "Attackers hijack country-code domains to impersonate Google and other services"
-  },
-  "https://moonlock.com/depop-scams": {
-    "ts": "2026-10-08T21:12:58.569870+00:00",
-    "title": "The Depop scams no one warns you about until it\u2019s too late"
-  },
-  "https://securityaffairs.com/200650/cyber-warfare-2/italys-foreign-ministry-under-cyberattack-as-embassy-sites-come-under-review.html": {
-    "ts": "2026-10-08T21:12:58.756530+00:00",
-    "title": "Italy\u2019s Foreign Ministry Under Cyberattack as Embassy Sites Come Under Review"
-  },
-  "https://www.securityweek.com/cisco-patches-a-dozen-critical-vulnerabilities/": {
-    "ts": "2026-10-08T21:12:58.756548+00:00",
-    "title": "Cisco Patches a Dozen Critical Vulnerabilities"
-  },
-  "https://thehackernews.com/2026/10/fbi-says-china-linked-hackers-ran.html": {
-    "ts": "2026-10-08T21:12:58.943800+00:00",
-    "title": "FBI Says China-Linked Hackers Ran Portal Giving Third Parties Access to Stolen Emails"
-  },
-  "https://www.theregister.com/security/2026/10/08/high-severity-nvidia-bug-could-crash-gpu-monitoring-on-exposed-servers/5302077": {
-    "ts": "2026-10-08T21:12:58.943817+00:00",
-    "title": "High-severity Nvidia bug could crash GPU monitoring on exposed servers"
-  },
-  "https://www.zscaler.com/blogs/security-research/suspected-tradertraitor-group-uses-trojanized-terraform-provider-deliver": {
-    "ts": "2026-10-08T21:12:59.131153+00:00",
-    "title": "Suspected TraderTraitor Group Uses Trojanized Terraform Provider to Deliver Cross-Platform Malware"
-  },
-  "https://www.bleepingcomputer.com/news/security/low-cost-android-phones-ship-with-residential-proxy-malware/": {
-    "ts": "2026-10-08T21:12:59.319346+00:00",
-    "title": "Low-cost Android phones ship with residential proxy malware"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-anthropic-critical-infrastructure-defense-program/": {
-    "ts": "2026-10-08T21:12:59.506145+00:00",
-    "title": "CrowdStrike and Anthropic Give Critical Infrastructure Defenders the AI Advantage"
-  },
-  "https://cybersecuritynews.com/hikvision-camera-vulnerability-2/": {
-    "ts": "2026-10-08T21:12:59.692468+00:00",
-    "title": "Hikvision Camera Vulnerability Targeted in Remote Code Execution Exploitation Attempts"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/venezuelan-cartel-malware-honcho-nabbed-atm-jackpotting": {
-    "ts": "2026-10-08T21:12:59.877656+00:00",
-    "title": "Venezuelan Cartel's Malware Honcho Nabbed for ATM Jackpotting"
-  },
-  "https://gbhackers.com/16-malicious-firefox-extensions/": {
-    "ts": "2026-10-08T21:13:00.064969+00:00",
-    "title": "16 Malicious Firefox Extensions Impersonate Crypto Wallets to Steal Seed Phrases and Private Keys"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/github-push-protection-modernbert/": {
-    "ts": "2026-10-08T21:13:00.064986+00:00",
-    "title": "GitHub adds AI to catch passwords before a code push"
-  },
-  "https://moonlock.com/how-to-lock-apps-on-iphone": {
-    "ts": "2026-10-08T21:13:00.064989+00:00",
-    "title": "How to lock apps on iPhone with Face ID, Touch ID, or a passcode"
-  },
-  "https://securityaffairs.com/200634/cyber-crime/hunt-io-finds-new-brazetsu-infrastructure-months-before-disclosure.html": {
-    "ts": "2026-10-08T21:13:00.251572+00:00",
-    "title": "Hunt.io Finds New Infrastructure Of BraZetsu Access Broker Months Before Disclosure"
-  },
-  "https://www.securityweek.com/us-seeks-alleged-chinese-hafnium-hacker-with-10-million-reward/": {
-    "ts": "2026-10-08T21:13:00.438476+00:00",
-    "title": "US Seeks Alleged Chinese Hafnium Hacker With $10 Million Reward"
-  },
-  "https://thehackernews.com/2026/10/threatsday-ransomware-affiliate.html": {
-    "ts": "2026-10-08T21:13:00.631952+00:00",
-    "title": "ThreatsDay: Ransomware Affiliate Betrayal, WhatsApp RAT, Exposed Hacker Tools and 12 More Stories"
-  },
-  "https://www.theregister.com/security/2026/10/08/shai-hulud-worm-makes-jump-to-ai-infrastructure-with-tensorlake-compromise/5302054": {
-    "ts": "2026-10-08T21:13:00.821981+00:00",
-    "title": "Shai-Hulud worm makes jump to AI infrastructure with Tensorlake compromise"
-  },
-  "https://www.bleepingcomputer.com/news/security/fakegit-malware-campaign-returns-with-17-610-malicious-github-repos/": {
-    "ts": "2026-10-08T21:13:01.007953+00:00",
-    "title": "FakeGit malware campaign returns with 17,610 malicious GitHub repos"
-  },
-  "https://cybersecuritynews.com/fake-firefox-wallet-extensions/": {
-    "ts": "2026-10-08T21:13:01.196227+00:00",
-    "title": "Hackers Use Fake Firefox Wallet Extensions to Steal Crypto Recovery Phrases"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/russian-spies-matchboil-malware-facelift": {
-    "ts": "2026-10-08T21:13:01.381101+00:00",
-    "title": "Russian Spies Give 'MatchBoil' Malware a Stealthy Facelift"
-  },
-  "https://gbhackers.com/exposed-darksword-ios-servers/": {
-    "ts": "2026-10-08T21:13:01.568555+00:00",
-    "title": "Exposed DarkSword iOS Servers Reveal Crypto Wallet Theft From Compromised iPhones"
-  },
-  "https://www.bleepingcomputer.com/news/security/fbi-disrupts-chinese-hacking-tools-used-to-breach-critical-infrastructure/": {
-    "ts": "2026-10-09T01:52:56.410160+00:00",
-    "title": "FBI disrupts Chinese hacking tools used to breach critical infrastructure"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/matchboil-malware-uac-0099/": {
-    "ts": "2026-10-09T01:52:56.602287+00:00",
-    "title": "What is MATCHBOIL? The Russia-aligned malware that installs a spying backdoor"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/": {
-    "ts": "2026-10-09T01:52:56.602304+00:00",
-    "title": "Post-quantum authentication: Why organizations should start testing certificate ecosystems now"
-  },
-  "https://www.securityweek.com/sonicwall-and-splunk-patch-critical-vulnerabilities/": {
-    "ts": "2026-10-09T01:52:56.602308+00:00",
-    "title": "SonicWall and Splunk Patch Critical Vulnerabilities"
-  },
-  "https://thehackernews.com/2026/10/japan-sees-sharp-rise-in-web-data-leaks.html": {
-    "ts": "2026-10-09T01:52:56.602312+00:00",
-    "title": "Japan Sees Sharp Rise in Web Data Leaks Amid Mobile API Abuse and Metabase Attacks"
-  },
-  "https://www.theregister.com/security/2026/10/08/us-disrupts-chinese-hacking-tools-as-7-govts-warn-of-prc-spies-stealing-sensitive-data-worldwide/5302107": {
-    "ts": "2026-10-09T01:52:56.794350+00:00",
-    "title": "US disrupts Chinese hacking tools as 7 govts warn of PRC spies stealing sensitive data worldwide"
-  },
-  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-critical-flaws-allowing-nexus-switch-takeover/": {
-    "ts": "2026-10-09T01:52:56.987752+00:00",
-    "title": "Cisco warns of critical flaws allowing Nexus switch takeover"
-  },
-  "https://www.helpnetsecurity.com/2026/10/08/monstercloud-owner-ransomware-fraud-charges/": {
-    "ts": "2026-10-09T01:52:57.183172+00:00",
-    "title": "Ransomware recovery firm boss charged with secretly paying attackers and overcharging victims"
-  },
-  "https://www.securityweek.com/rein-security-raises-25-million-to-guard-ai-agents-at-runtime/": {
-    "ts": "2026-10-09T01:52:57.376496+00:00",
-    "title": "Rein Security Raises $25 Million to Guard AI Agents at Runtime"
-  },
-  "https://thehackernews.com/2026/10/uac-0099-targets-ukrainian-government.html": {
-    "ts": "2026-10-09T01:52:57.569305+00:00",
-    "title": "UAC-0099 Targets Ukrainian Government Personnel With ASHVEIN RAT Hiding Commands in HTML"
-  },
-  "https://www.theregister.com/security/2026/10/08/cheapskates-wouldnt-pay-for-security-help-got-hit-by-ransomware-and-went-bust-months-later/5301757": {
-    "ts": "2026-10-09T01:52:57.569322+00:00",
-    "title": "Cheapskates wouldn't pay for security help, got hit by ransomware, and went bust months later"
-  },
-  "https://www.bleepingcomputer.com/news/security/asos-links-data-breach-to-social-engineering-attack-credential-theft/": {
-    "ts": "2026-10-09T01:52:57.569326+00:00",
-    "title": "ASOS links data breach to social engineering attack, credential theft"
-  },
-  "https://www.securityweek.com/tp-link-faces-state-lawsuits-and-new-scrutiny-over-isp-router-flaws/": {
-    "ts": "2026-10-09T01:52:57.569329+00:00",
-    "title": "TP-Link Faces State Lawsuits and New Scrutiny Over ISP Router Flaws"
-  },
-  "https://thehackernews.com/2026/10/artex-ai-pentesting-tool-used-in-data.html": {
-    "ts": "2026-10-09T01:52:57.759812+00:00",
-    "title": "ARTEX AI Pentesting Tool Used in Data Theft Attacks on South Korean Financial Firms"
-  },
-  "https://www.bleepingcomputer.com/news/security/owner-of-empire-cybercrime-market-gets-40-years-in-prison/": {
-    "ts": "2026-10-09T01:52:57.759830+00:00",
-    "title": "Owner of Empire cybercrime market gets 40 years in prison"
-  },
-  "https://www.securityweek.com/fake-decryption-tools-masked-11m-markup-in-ransomware-recovery-scheme/": {
-    "ts": "2026-10-09T01:52:57.950116+00:00",
-    "title": "Fake Decryption Tools Masked $11M Markup in Ransomware Recovery Scheme"
-  },
-  "https://thehackernews.com/2026/10/us-offers-up-to-10-million-for-tips-on.html": {
-    "ts": "2026-10-09T01:52:58.142514+00:00",
-    "title": "U.S. Offers Up to $10 Million for Tips on Zhang Yu, Charged in HAFNIUM Hacks"
-  },
-  "https://www.securityweek.com/oracle-health-data-breach-tally-climbs-to-nearly-20-million/": {
-    "ts": "2026-10-09T01:52:58.341495+00:00",
-    "title": "Oracle Health Data Breach Tally Climbs to Nearly 20 Million"
-  },
-  "https://thehackernews.com/2026/10/monstercloud-owner-accused-of-billing.html": {
-    "ts": "2026-10-09T01:52:58.534511+00:00",
-    "title": "MonsterCloud Owner Accused of Billing Over $19M While Secretly Paying Ransoms to Decrypt Data"
-  },
-  "https://www.securityweek.com/fortibleed-attackers-locking-victims-out-of-fortinet-devices/": {
-    "ts": "2026-10-09T01:52:58.733621+00:00",
-    "title": "FortiBleed Attackers Locking Victims Out of Fortinet Devices"
-  },
   "https://gbhackers.com/best-api-security-compared/": {
     "ts": "2026-10-09T08:41:15.234631+00:00",
     "title": "11 Best API Security Tools Compared (2026): Features & Pricing"
@@ -21038,5 +20718,125 @@
   "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6": {
     "ts": "2026-12-07T14:54:46.908415+00:00",
     "title": "A week in security (November 30 \u2013 December 6)"
+  },
+  "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-08T04:06:12.643054+00:00",
+    "title": "U.S. CISA adds Microsoft Exchange Server\u00a0flaw to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/": {
+    "ts": "2026-12-08T04:06:17.869244+00:00",
+    "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion"
+  },
+  "https://www.silentpush.com/blog/myanmar-scam-centers-connectivity-disruption/": {
+    "ts": "2026-12-08T04:06:22.941489+00:00",
+    "title": "Silent Push Supports Disruption Week Bangkok Operation Against Myanmar Scam Centers"
+  },
+  "https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/": {
+    "ts": "2026-12-08T04:06:25.524940+00:00",
+    "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure"
+  },
+  "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": {
+    "ts": "2026-12-08T04:07:55.680093+00:00",
+    "title": "AARP takes systems offline over AI-related security concerns"
+  },
+  "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/": {
+    "ts": "2026-12-08T04:07:55.680110+00:00",
+    "title": "7th December\u2013 Threat Intelligence Report"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/": {
+    "ts": "2026-12-08T04:07:55.680114+00:00",
+    "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity"
+  },
+  "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/": {
+    "ts": "2026-12-08T04:07:55.801338+00:00",
+    "title": "Nestl\u00e9 Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog": {
+    "ts": "2026-12-08T04:07:55.801360+00:00",
+    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog"
+  },
+  "https://gbhackers.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/": {
+    "ts": "2026-12-08T04:07:55.801364+00:00",
+    "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion"
+  },
+  "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/": {
+    "ts": "2026-12-08T04:07:55.846278+00:00",
+    "title": "Hisense TV keeps tracking what you watch even with personalised ads turned off"
+  },
+  "https://moonlock.com/private-chats": {
+    "ts": "2026-12-08T04:07:55.846296+00:00",
+    "title": "Need a private chat? Here are the best iOS apps for secret chatting"
+  },
+  "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/": {
+    "ts": "2026-12-08T04:07:55.893372+00:00",
+    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference"
+  },
+  "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/": {
+    "ts": "2026-12-08T04:07:55.893397+00:00",
+    "title": "US Power Giant NRG Reveals Customer Data Theft"
+  },
+  "https://www.silentpush.com/press-releases/disruption-week-bangkok-myanmar-scam-centers/": {
+    "ts": "2026-12-08T04:07:55.939340+00:00",
+    "title": "Silent Push joins disruption week Bangkok to disrupt myanmar scam centers"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": {
+    "ts": "2026-12-08T04:07:55.986408+00:00",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets"
+  },
+  "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179": {
+    "ts": "2026-12-08T04:07:56.032974+00:00",
+    "title": "Korea\u2019s national AI datacenter cracked through an insecure Nvidia driver"
+  },
+  "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/": {
+    "ts": "2026-12-08T04:07:56.080248+00:00",
+    "title": "Inside a brand deal scam targeting YouTube creators"
+  },
+  "https://threats.wiz.io/all-incidents/depositfiles-exposed-config-file": {
+    "ts": "2026-12-08T04:07:56.125862+00:00",
+    "title": "DepositFiles exposed config file (Research)"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/": {
+    "ts": "2026-12-08T04:07:56.171676+00:00",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers"
+  },
+  "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures": {
+    "ts": "2026-12-08T04:07:56.171695+00:00",
+    "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures"
+  },
+  "https://gbhackers.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/": {
+    "ts": "2026-12-08T04:07:56.171700+00:00",
+    "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure"
+  },
+  "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/": {
+    "ts": "2026-12-08T04:07:56.218116+00:00",
+    "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes"
+  },
+  "https://moonlock.com/instagram-hacked": {
+    "ts": "2026-12-08T04:07:56.218136+00:00",
+    "title": "Instagram hacked? Here\u2019s how to recover and secure your account"
+  },
+  "https://securityaffairs.com/204790/intelligence/ai-and-hybrid-warfare-mi6-warns-of-growing-threats-to-democracies.html": {
+    "ts": "2026-12-08T04:07:56.263401+00:00",
+    "title": "AI and hybrid warfare: MI6 warns of growing threats to democracies"
+  },
+  "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/": {
+    "ts": "2026-12-08T04:07:56.309260+00:00",
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack"
+  },
+  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": {
+    "ts": "2026-12-08T04:07:56.355911+00:00",
+    "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
+  },
+  "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159": {
+    "ts": "2026-12-08T04:07:56.407578+00:00",
+    "title": "Now we\u2019re starting to see AI bots fake sign-in credentials after learning from past attacks"
+  },
+  "https://threats.wiz.io/all-incidents/jumpcloud-supply-chain-attack": {
+    "ts": "2026-12-08T04:07:56.452033+00:00",
+    "title": "JumpCloud supply chain attack (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/": {
+    "ts": "2026-12-08T04:07:56.498235+00:00",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach"
   }
 }

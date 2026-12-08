@@ -1,4 +1,35 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "threat_actor",
+      "title": "Nestl\u00e9 Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
+      "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hisense TV keeps tracking what you watch even with personalised ads turned off",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    }
+  ],
   "last_sent_date": "2026-12-07"
 }
