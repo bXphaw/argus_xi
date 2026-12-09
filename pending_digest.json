@@ -1,4 +1,25 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_other",
+      "title": "Tracking CyberStrikeAI Consoles Across Disposable Infrastructure",
+      "url": "https://www.silentpush.com/blog/tracking-cyberstrikeai-consoles/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Exchange OWA Flaw CVE-2026-145693: Exploited Before Microsoft\u2019s Fix",
+      "url": "https://socradar.io/blog/exchange-owa-cve-2026-145693/"
+    },
+    {
+      "category": "new_technique",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Storm-0558 phishing campaigns (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/storm-0558-phishing-campaigns"
+    }
+  ],
   "last_sent_date": "2026-12-08"
 }

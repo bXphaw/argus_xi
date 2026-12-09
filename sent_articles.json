@@ -1,140 +1,4 @@
 {
-  "https://gbhackers.com/terraform-supply-chain/": {
-    "ts": "2026-10-09T20:45:24.647583+00:00",
-    "title": "Suspected TraderTraitor Hackers Trojanize Terraform Provider to Deploy Cross-Platform Malware"
-  },
-  "https://www.morphisec.com/blog/vulcanrat207-a_intrusion-chain_explained/": {
-    "ts": "2026-10-09T20:45:25.463067+00:00",
-    "title": "From WhatsApp to SYSTEM: Inside the VulcanRAT207.A Intrusion Chain"
-  },
-  "https://securityaffairs.com/200695/uncategorized/germany-arrests-suspected-qilin-ransomware-leader-after-japan-detention.html": {
-    "ts": "2026-10-09T20:45:25.506626+00:00",
-    "title": "Germany Arrests Suspected Qilin Ransomware Leader After Japan Detention"
-  },
-  "https://cybersecuritynews.com/best-container-image-scanning-tools/": {
-    "ts": "2026-10-09T20:45:42.570741+00:00",
-    "title": "Top 10 Best Container Image Scanning Tools in 2026 [Ranked & Scored]"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-abuse-google-ads-bing-redirects-to-push-claude-clickfix-attacks/": {
-    "ts": "2026-10-09T20:47:07.055096+00:00",
-    "title": "Hackers abuse Google Ads, Bing redirects to push Claude ClickFix attacks"
-  },
-  "https://cybersecuritynews.com/anydesk-linux-vulnerability/": {
-    "ts": "2026-10-09T20:47:07.278455+00:00",
-    "title": "AnyDesk Linux Flaw Lets Remote Attackers Execute Code as Root Without Authentication"
-  },
-  "https://www.darkreading.com/cybersecurity-analytics/ai-scramble-cybersecurity-ma-boom": {
-    "ts": "2026-10-09T20:47:07.278474+00:00",
-    "title": "AI Scramble Drives Cybersecurity M&amp;A Boom"
-  },
-  "https://www.helpnetsecurity.com/2026/10/09/product-showcase-simplelogin/": {
-    "ts": "2026-10-09T20:47:07.278478+00:00",
-    "title": "Product showcase: SimpleLogin keeps your email address private with aliases"
-  },
-  "https://www.securityweek.com/pre-baked-firmware-malware-hits-budget-android-devices-in-150-countries/": {
-    "ts": "2026-10-09T20:47:07.505255+00:00",
-    "title": "Pre-Baked Firmware Malware Hits Budget Android Devices in 150+ Countries"
-  },
-  "https://thehackernews.com/2026/10/credential-stealing-github-actions.html": {
-    "ts": "2026-10-09T20:47:07.743019+00:00",
-    "title": "Credential-Stealing GitHub Actions Workflows Planted in Tens of Thousands of Repositories"
-  },
-  "https://www.theregister.com/security/2026/10/09/aws-agentcore-security-undone-by-prompt-requesting-credentials/5302436": {
-    "ts": "2026-10-09T20:47:07.976958+00:00",
-    "title": "AWS AgentCore security undone by prompt requesting credentials"
-  },
-  "https://www.bleepingcomputer.com/news/security/unpatched-ahsaycbs-flaws-exploited-to-deploy-webshells-mine-crypto/": {
-    "ts": "2026-10-09T20:47:08.198683+00:00",
-    "title": "Unpatched AhsayCBS flaws exploited to deploy webshells, mine crypto"
-  },
-  "https://cybersecuritynews.com/ghostaction-github-repo-attack/": {
-    "ts": "2026-10-09T20:47:08.432507+00:00",
-    "title": "New GhostAction Attack Compromises Hundreds of GitHub Repos to Steal Secrets"
-  },
-  "https://www.darkreading.com/identity-access-management-security/fbi-shinyhunters-claims-hack": {
-    "ts": "2026-10-09T20:47:08.664750+00:00",
-    "title": "What We Missed: FBI Strikes Back at ShinyHunters"
-  },
-  "https://gbhackers.com/matchboil-malware/": {
-    "ts": "2026-10-09T20:47:08.884894+00:00",
-    "title": "MATCHBOIL Malware Adds Sandbox Checks, .NET Reactor Obfuscation and Persistent C2"
-  },
-  "https://securityaffairs.com/200661/hacking/ai-driven-tool-artex-used-in-attacks-against-south-korean-banks.html": {
-    "ts": "2026-10-09T20:47:09.107780+00:00",
-    "title": "AI-Driven tool ARTEX used in attacks against South Korean Banks"
-  },
-  "https://thehackernews.com/2026/10/fbi-arrests-another-shinyhunters.html": {
-    "ts": "2026-10-09T20:47:09.107800+00:00",
-    "title": "FBI Arrests Another ShinyHunters Suspect Reportedly Involved in Its Jobs Portal Hack"
-  },
-  "https://www.bleepingcomputer.com/news/security/fbi-arrests-another-suspected-shinyhunters-hacker-after-agency-breach/": {
-    "ts": "2026-10-09T20:47:09.107804+00:00",
-    "title": "FBI arrests another suspected ShinyHunters hacker after agency breach"
-  },
-  "https://cybersecuritynews.com/agentic-ai-red-team-checklist/": {
-    "ts": "2026-10-09T20:47:09.107807+00:00",
-    "title": "New Agentic AI Red Team Checklist Adds 222 Tests Across 20 Attack Categories"
-  },
-  "https://www.darkreading.com/cyber-risk/security-threats-don-t-stop-at-the-office-why-executives-families-need-training-too": {
-    "ts": "2026-10-09T20:47:09.340167+00:00",
-    "title": "Security Threats Don't Stop at the Office: Why Executives' Families Need Training, Too"
-  },
-  "https://thehackernews.com/2026/10/p7-darksword-ios-exploit-kit-adds.html": {
-    "ts": "2026-10-09T20:47:09.577494+00:00",
-    "title": "P7 DarkSword iOS Exploit Kit Adds Crypto Wallet Data Theft and Remote Commands"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-outdated-windows-devices-will-lose-security-protection-next-year/": {
-    "ts": "2026-10-09T20:47:09.808752+00:00",
-    "title": "Microsoft: Outdated Windows devices will stop receiving security updates"
-  },
-  "https://cybersecuritynews.com/warden-stealer/": {
-    "ts": "2026-10-09T20:47:10.037497+00:00",
-    "title": "Warden Stealer Spreads Through ClickFix, Malvertising, Cracked Software and Game Cheats"
-  },
-  "https://thehackernews.com/2026/10/attackers-exploit-ahsaycbs-flaws-to.html": {
-    "ts": "2026-10-09T20:47:10.258476+00:00",
-    "title": "Attackers Exploit AhsayCBS Flaws to Deploy XMRig Miners Disguised as Microsoft Edge"
-  },
-  "https://cybersecuritynews.com/matchboil-malware/": {
-    "ts": "2026-10-09T20:47:10.481974+00:00",
-    "title": "MATCHBOIL Malware Uses Cloudflare-Hidden C2 Servers to Deliver Backdoor Payloads"
-  },
-  "https://thehackernews.com/2026/10/flax-typhoon-exploits-five-flaws-as.html": {
-    "ts": "2026-10-09T20:47:10.711834+00:00",
-    "title": "Flax Typhoon Exploits Five Flaws as CISA Sets October 11 Deadline for Federal Agencies"
-  },
-  "https://cybersecuritynews.com/poc-released-for-telegram-desktop-flaw/": {
-    "ts": "2026-10-09T20:47:10.940017+00:00",
-    "title": "PoC Released for Telegram Desktop Flaw Enabling One-Click File Account Takeover"
-  },
-  "https://thehackernews.com/2026/10/the-ai-velocity-paradox-why-security-is.html": {
-    "ts": "2026-10-09T20:47:10.940034+00:00",
-    "title": "The AI Velocity Paradox: Why Security Is Decades Behind AI Ambition"
-  },
-  "https://thehackernews.com/2026/10/gobalance-flaw-lets-attackers-hijack.html": {
-    "ts": "2026-10-09T20:47:11.163191+00:00",
-    "title": "GoBalance Flaw Lets Attackers Hijack .onion Addresses by Recovering Tor-Format Keys"
-  },
-  "https://thehackernews.com/2026/10/three-teams-demonstrate-remote-hacks-of.html": {
-    "ts": "2026-10-09T20:47:11.384783+00:00",
-    "title": "Three Teams Demonstrate Remote Hacks of Fully Patched Google Pixel 10 at Pwn2Own"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/asos-breach-risks-customer-facing-saas": {
-    "ts": "2026-10-10T00:36:04.205885+00:00",
-    "title": "ASOS Breach Reveals the Risks in Customer-Facing SaaS"
-  },
-  "https://krebsonsecurity.com/2026/10/fbi-arrests-founder-of-ransomware-negotiation-firm/": {
-    "ts": "2026-10-10T00:36:04.369362+00:00",
-    "title": "FBI Arrests Founder of Ransomware Negotiation Firm"
-  },
-  "https://www.securityweek.com/openai-fires-3-safety-researchers-in-dispute-over-ai-risks/": {
-    "ts": "2026-10-10T00:36:04.369403+00:00",
-    "title": "OpenAI Fires 3 Safety Researchers in Dispute Over AI Risks"
-  },
-  "https://thehackernews.com/2026/10/citrix-patches-critical-netscaler-flaw.html": {
-    "ts": "2026-10-10T00:36:04.369409+00:00",
-    "title": "Citrix Patches Critical NetScaler Flaw That Could Enable RCE in SAML Deployments"
-  },
   "https://cybersecuritynews.com/teams-qr-code-protection/": {
     "ts": "2026-10-10T06:49:28.176774+00:00",
     "title": "Microsoft Teams to Warn Users About Malicious Links Hidden in QR Codes"
@@ -20718,5 +20582,125 @@
   "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/": {
     "ts": "2026-12-08T16:25:24.114586+00:00",
     "title": "SAP Patches Critical Flaws on December 2026 Patch Day"
+  },
+  "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/": {
+    "ts": "2026-12-09T02:22:00.468811+00:00",
+    "title": "Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/": {
+    "ts": "2026-12-09T02:23:40.751067+00:00",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness"
+  },
+  "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/": {
+    "ts": "2026-12-09T02:23:40.751087+00:00",
+    "title": "Microsoft Patch Tuesday for December 2026 \u2014 Snort rules and prominent vulnerabilities"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/": {
+    "ts": "2026-12-09T02:23:40.751091+00:00",
+    "title": "CrowdStrike Advances Open Standards for AI Agent Security"
+  },
+  "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/": {
+    "ts": "2026-12-09T02:23:40.751094+00:00",
+    "title": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes": {
+    "ts": "2026-12-09T02:23:40.751097+00:00",
+    "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes"
+  },
+  "https://gbhackers.com/woolworths-shuts-down-online-shopping/": {
+    "ts": "2026-12-09T02:23:40.751100+00:00",
+    "title": "Woolworths Shuts Down Online Shopping and Rewards Services Following Fresh Cyberattack"
+  },
+  "https://www.group-ib.com/blog/agentic-ai-cybersecurity-next-step/": {
+    "ts": "2026-12-09T02:23:40.751103+00:00",
+    "title": "Agentic AI In Cybersecurity: What Changes When The System Chooses The Next Step"
+  },
+  "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/": {
+    "ts": "2026-12-09T02:23:40.751106+00:00",
+    "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)"
+  },
+  "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/": {
+    "ts": "2026-12-09T02:23:40.751108+00:00",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
+  },
+  "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack": {
+    "ts": "2026-12-09T02:23:40.751111+00:00",
+    "title": "DoorDash customers\u2019 and drivers\u2019 details stolen in AI-assisted attack"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/": {
+    "ts": "2026-12-09T02:23:41.017060+00:00",
+    "title": "ClickFix campaign targets crypto users with AI coding agent"
+  },
+  "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026": {
+    "ts": "2026-12-09T02:23:41.264884+00:00",
+    "title": "Patch Tuesday - December 2026"
+  },
+  "https://www.recordedfuture.com/blog/insikt-group-agent": {
+    "ts": "2026-12-09T02:23:41.492722+00:00",
+    "title": "Same Playbooks, Greater Scale: Introducing the Insikt Group Agent"
+  },
+  "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html": {
+    "ts": "2026-12-09T02:23:41.720768+00:00",
+    "title": "Two hacking groups claim to have stolen nearly one million Nestl\u00e9 records"
+  },
+  "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve": {
+    "ts": "2026-12-09T02:23:41.952938+00:00",
+    "title": "MI6 Warns On AI Warfare: What It Means For Cyber Defense"
+  },
+  "https://www.silentpush.com/blog/tracking-cyberstrikeai-consoles/": {
+    "ts": "2026-12-09T02:23:42.197403+00:00",
+    "title": "Tracking CyberStrikeAI Consoles Across Disposable Infrastructure"
+  },
+  "https://socradar.io/blog/exchange-owa-cve-2026-145693/": {
+    "ts": "2026-12-09T02:23:42.441232+00:00",
+    "title": "Exchange OWA Flaw CVE-2026-145693: Exploited Before Microsoft\u2019s Fix"
+  },
+  "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": {
+    "ts": "2026-12-09T02:23:42.670572+00:00",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457": {
+    "ts": "2026-12-09T02:23:42.670594+00:00",
+    "title": "AI may have become dangerously radioactive, Microsoft president warns"
+  },
+  "https://threats.wiz.io/all-incidents/storm-0558-phishing-campaigns": {
+    "ts": "2026-12-09T02:23:42.897877+00:00",
+    "title": "Storm-0558 phishing campaigns (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/": {
+    "ts": "2026-12-09T02:23:43.124899+00:00",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks"
+  },
+  "https://cybersecuritynews.com/claude-cryptography-safeguards/": {
+    "ts": "2026-12-09T02:23:43.360880+00:00",
+    "title": "Anthropic Restricts Claude AI From Developing Attacks on Encryption Protecting Online Banking and Email"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem": {
+    "ts": "2026-12-09T02:23:43.586252+00:00",
+    "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem"
+  },
+  "https://gbhackers.com/artex-ai-powered-attacks/": {
+    "ts": "2026-12-09T02:23:43.819559+00:00",
+    "title": "Hackers Use ARTEX AI in Rapid Cyberattacks That Target Payment Data and Login Credentials"
+  },
+  "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/": {
+    "ts": "2026-12-09T02:23:44.046124+00:00",
+    "title": "AI vulnerability discovery runs inside the Windows build pipeline"
+  },
+  "https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists": {
+    "ts": "2026-12-09T02:23:44.046144+00:00",
+    "title": "Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools"
+  },
+  "https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html": {
+    "ts": "2026-12-09T02:23:44.046149+00:00",
+    "title": "DoorDash data breach exposes information on over 273 million customers"
+  },
+  "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/": {
+    "ts": "2026-12-09T02:23:44.046152+00:00",
+    "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding"
+  },
+  "https://www.sekoia.com/blog/ai-moves-faster-but-humans-are-setting-the-course": {
+    "ts": "2026-12-09T02:23:44.046155+00:00",
+    "title": "AI And Cybersecurity: An Interview With Cyril Simonnet"
   }
 }
