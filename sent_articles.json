@@ -1,48 +1,4 @@
 {
-  "https://cybersecuritynews.com/teams-qr-code-protection/": {
-    "ts": "2026-10-10T06:49:28.176774+00:00",
-    "title": "Microsoft Teams to Warn Users About Malicious Links Hidden in QR Codes"
-  },
-  "https://cybersecuritynews.com/att-to-pay-177-million/": {
-    "ts": "2026-10-10T06:49:28.176791+00:00",
-    "title": "AT&T to Pay $177 Million After Two Massive Customer Data Breaches"
-  },
-  "https://www.bleepingcomputer.com/news/security/criminal-ip-introduces-aitem-as-the-next-evolution-of-attack-surface-management/": {
-    "ts": "2026-10-10T13:25:52.494340+00:00",
-    "title": "Criminal IP Introduces AITEM as the Next Evolution of Attack Surface Management"
-  },
-  "https://securityaffairs.com/200704/cyber-crime/us-sentences-empire-market-co-creator-over-430-million-criminal-marketplace.html": {
-    "ts": "2026-10-10T13:25:52.494361+00:00",
-    "title": "US Sentences Empire Market Co-Creator Over $430 Million Criminal Marketplace"
-  },
-  "https://www.securityweek.com/insider-cyber-extortion-plot-against-industrial-firm-lands-engineer-in-prison/": {
-    "ts": "2026-10-10T13:25:52.494365+00:00",
-    "title": "Insider Cyber Extortion Plot Against Industrial Firm Lands Engineer in Prison"
-  },
-  "https://socradar.io/blog/critical-cisco-nx-os-nexus-switches/": {
-    "ts": "2026-10-10T13:25:52.494368+00:00",
-    "title": "Critical Cisco NX-OS Flaws Threaten Nexus Switches"
-  },
-  "https://thehackernews.com/2026/10/the-third-party-agent-problem-why.html": {
-    "ts": "2026-10-10T13:25:52.494371+00:00",
-    "title": "The Third-Party Agent Problem: Why Security Built for AI You Chose Misses the Agents You Didn't"
-  },
-  "https://www.theregister.com/security/2026/10/10/two-characters-open-up-a-world-of-typosquatting-opportunities-in-chromium-browsers/5302383": {
-    "ts": "2026-10-10T13:25:52.652686+00:00",
-    "title": "Two characters open up a world of typosquatting opportunities in Chromium browsers"
-  },
-  "https://socradar.io/blog/socradar-freshdesk-integration/": {
-    "ts": "2026-10-10T13:25:52.747812+00:00",
-    "title": "SOCRadar Freshdesk Integration: Track and Resolve Security Incidents as Tickets"
-  },
-  "https://thehackernews.com/2026/10/anthropic-cuts-live-internet-access-for.html": {
-    "ts": "2026-10-10T13:25:52.842182+00:00",
-    "title": "Anthropic Cuts Live Internet Access for Internal AI Tests After Claude Exploits Injection Flaws"
-  },
-  "https://socradar.io/blog/cve-2026-21589-atlassian-file-access/": {
-    "ts": "2026-10-10T13:25:52.936773+00:00",
-    "title": "CVE-2026-21589: Critical Atlassian File Access"
-  },
   "https://www.bleepingcomputer.com/news/security/cyber-exec-arrested-in-case-allegedly-tied-to-shinyhunters-hackers/": {
     "ts": "2026-10-10T18:19:56.391415+00:00",
     "title": "Cyber exec arrested in case allegedly tied to ShinyHunters hackers"
@@ -20702,5 +20658,125 @@
   "https://www.sekoia.com/blog/ai-moves-faster-but-humans-are-setting-the-course": {
     "ts": "2026-12-09T02:23:44.046155+00:00",
     "title": "AI And Cybersecurity: An Interview With Cyril Simonnet"
+  },
+  "https://threats.wiz.io/all-incidents/pyloose-campaign": {
+    "ts": "2026-12-09T16:09:03.599379+00:00",
+    "title": "PyLoose campaign (Campaign)"
+  },
+  "https://asec.ahnlab.com/en/97033/": {
+    "ts": "2026-12-09T16:10:51.185209+00:00",
+    "title": "Ransom & Dark Web Issues Week 2, December 2026"
+  },
+  "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/": {
+    "ts": "2026-12-09T16:10:51.245379+00:00",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE"
+  },
+  "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/": {
+    "ts": "2026-12-09T16:10:51.289266+00:00",
+    "title": "Caspian Raven Targets Energy and Defense Across the Caucasus"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
+    "ts": "2026-12-09T16:10:51.289281+00:00",
+    "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026"
+  },
+  "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/": {
+    "ts": "2026-12-09T16:10:51.289285+00:00",
+    "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts"
+  },
+  "https://cyble.com/blog/post-quantum-cryptography-in-the-cloud/": {
+    "ts": "2026-12-09T16:10:51.289289+00:00",
+    "title": "Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP Environments Need a Quantum-Safe Audit"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork": {
+    "ts": "2026-12-09T16:10:51.321170+00:00",
+    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork"
+  },
+  "https://gbhackers.com/hasanbroker-alleged-identity/": {
+    "ts": "2026-12-09T16:10:51.352179+00:00",
+    "title": "Researchers Claim to Unmask HasanBroker, Founder of BreachForums Rival, Through Social Media Clues"
+  },
+  "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/": {
+    "ts": "2026-12-09T16:10:51.352190+00:00",
+    "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web"
+  },
+  "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data": {
+    "ts": "2026-12-09T16:10:51.352194+00:00",
+    "title": "Check this setting to stop your Hisense TV from sharing viewing data"
+  },
+  "https://www.morphisec.com/blog/vulcanrat207-a_intrusion-chain_explained/": {
+    "ts": "2026-12-09T16:10:51.386972+00:00",
+    "title": "From WhatsApp to SYSTEM: Inside the VulcanRAT207.A Intrusion Chain"
+  },
+  "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework": {
+    "ts": "2026-12-09T16:10:51.420619+00:00",
+    "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework"
+  },
+  "https://www.recordedfuture.com/blog/ai-enabled-cybercrime": {
+    "ts": "2026-12-09T16:10:51.452897+00:00",
+    "title": "AI-Enabled Cybercrime: The Race to Autonomy"
+  },
+  "https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html": {
+    "ts": "2026-12-09T16:10:51.487652+00:00",
+    "title": "5.3 Million People Affected by Australia Post Data Breach"
+  },
+  "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/": {
+    "ts": "2026-12-09T16:10:51.519265+00:00",
+    "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light"
+  },
+  "https://socradar.io/blog/december-2026-patch-tuesday/": {
+    "ts": "2026-12-09T16:10:51.519278+00:00",
+    "title": "December 2026 Patch Tuesday: 1,329 Flaws, Exchange Zero-Day Still Open"
+  },
+  "https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate": {
+    "ts": "2026-12-09T16:10:51.554642+00:00",
+    "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company"
+  },
+  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
+    "ts": "2026-12-09T16:10:51.587621+00:00",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root"
+  },
+  "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494": {
+    "ts": "2026-12-09T16:10:51.587632+00:00",
+    "title": "Microsoft issues a hotpatch for a hotpatch on the same day"
+  },
+  "https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/": {
+    "ts": "2026-12-09T16:10:51.622948+00:00",
+    "title": "MATCHBOIL: New tricks, same old evil intentions"
+  },
+  "https://www.zscaler.com/blogs/security-research/new-innovations-securing-ai-agents-everywhere": {
+    "ts": "2026-12-09T16:10:51.622958+00:00",
+    "title": "New Innovations For Securing AI Agents Everywhere"
+  },
+  "https://asec.ahnlab.com/en/97035/": {
+    "ts": "2026-12-09T16:10:51.622961+00:00",
+    "title": "Cyber Threat Trends in 2026 and Outlook for 2027"
+  },
+  "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/": {
+    "ts": "2026-12-09T16:10:51.622965+00:00",
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security"
+  },
+  "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/": {
+    "ts": "2026-12-09T16:10:51.622967+00:00",
+    "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities"
+  },
+  "https://cybersecuritynews.com/emperador-ransomware-uses-systemkiller/": {
+    "ts": "2026-12-09T16:10:51.654691+00:00",
+    "title": "Emperador Ransomware Uses SystemKiller to Disable Security Software From 30 Vendors"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches": {
+    "ts": "2026-12-09T16:10:51.685217+00:00",
+    "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches"
+  },
+  "https://gbhackers.com/neural-override-ai-malware/": {
+    "ts": "2026-12-09T16:10:51.717336+00:00",
+    "title": "Neural Override AI Malware Can Encrypt Files and Disable Windows Defender Without Human Commands"
+  },
+  "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/": {
+    "ts": "2026-12-09T16:10:51.749250+00:00",
+    "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in": {
+    "ts": "2026-12-09T16:10:51.780484+00:00",
+    "title": "Update Windows now to fix a flaw that lets attackers bypass sign-in"
   }
 }
