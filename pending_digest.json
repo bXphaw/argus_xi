@@ -1,25 +1,4 @@
 {
-  "items": [
-    {
-      "category": "threat_actor",
-      "title": "Check Point Warns Caspian Raven Hackers Are Targeting Energy and Defense Organizations to Steal Sensitive Emails",
-      "url": "https://gbhackers.com/caspian-raven-cyberattacks/"
-    },
-    {
-      "category": "new_technique",
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-    },
-    {
-      "category": "new_technique",
-      "title": "NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705): IIS RCE Flaws Explained",
-      "url": "https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/"
-    },
-    {
-      "category": "new_technique",
-      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
-      "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/"
-    }
-  ],
-  "last_sent_date": "2026-12-09"
+  "items": [],
+  "last_sent_date": "2026-12-10"
 }

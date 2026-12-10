@@ -1,80 +1,4 @@
 {
-  "https://cybersecuritynews.com/best-protected-website-builder/": {
-    "ts": "2026-10-11T08:31:11.135827+00:00",
-    "title": "The Best Protected Website Builder in 2027: Which Platform Keeps Your Site Truly Safe [Ranked & Scored]"
-  },
-  "https://gbhackers.com/ghostaction-hackers-compromise-500-github-accounts-to-steal-cloud-and-ai-api-credentials/": {
-    "ts": "2026-10-11T08:31:11.375390+00:00",
-    "title": "GhostAction Hackers Compromise 500+ GitHub Accounts to Steal Cloud and AI API Credentials"
-  },
-  "https://www.helpnetsecurity.com/2026/10/11/week-in-review-fortibleed-is-still-active-patch-tuesday-forecast/": {
-    "ts": "2026-10-11T08:31:11.562013+00:00",
-    "title": "Week in review: FortiBleed is still active, Patch Tuesday forecast"
-  },
-  "https://cybersecuritynews.com/palo-alto-globalprotect-flaw-vpn-access/": {
-    "ts": "2026-10-11T08:31:11.745551+00:00",
-    "title": "Ransomware Actors Exploiting Palo Alto GlobalProtect Flaw for Stealthy VPN Access"
-  },
-  "https://gbhackers.com/iranian-vpn-over-dns-activity-generates-40-billion/": {
-    "ts": "2026-10-11T08:31:11.923871+00:00",
-    "title": "Iranian VPN-over-DNS Activity Generates 40 Billion DNS Observations During Military Conflict"
-  },
-  "https://cybersecuritynews.com/reverse-engineer-anything-tool/": {
-    "ts": "2026-10-11T08:31:12.108169+00:00",
-    "title": "REA Tool Connects Claude Code and Cursor to Ghidra and IDA Pro to Reverse Engineer Anything"
-  },
-  "https://gbhackers.com/darkblinders-hackers-use-fake-meeting-app/": {
-    "ts": "2026-10-11T08:31:12.285101+00:00",
-    "title": "DarkBlinders Hackers Use Fake Meeting App to Deploy Backdoor and Steal Government Data"
-  },
-  "https://cybersecuritynews.com/agentcorruption-attack/": {
-    "ts": "2026-10-11T08:31:12.461466+00:00",
-    "title": "One Prompt Could Hijack AWS AI Agents and Steal Cloud Credentials"
-  },
-  "https://gbhackers.com/two-ahsaycbs-zero-day-vulnerabilities/": {
-    "ts": "2026-10-11T08:31:12.650358+00:00",
-    "title": "Two AhsayCBS Zero-Day Vulnerabilities Actively Exploited to Take Over Backup Servers"
-  },
-  "https://gbhackers.com/hackers-use-ai-agents-and-godpotato-exploit/": {
-    "ts": "2026-10-11T08:31:12.834678+00:00",
-    "title": "Hackers Use AI Agents and GodPotato Exploit to Gain Windows SYSTEM Privileges"
-  },
-  "https://gbhackers.com/aws-bedrock-agentcore-flaw-allowed-attackers/": {
-    "ts": "2026-10-11T08:31:13.016326+00:00",
-    "title": "AWS Bedrock AgentCore Flaw Allowed Attackers to Hijack AI Agents Using a Single Prompt"
-  },
-  "https://www.bleepingcomputer.com/news/security/nippon-columbia-malware-incident-exposes-86-million-karaoke-fan-records/": {
-    "ts": "2026-10-11T15:27:14.387501+00:00",
-    "title": "Nippon Columbia malware incident exposes 8.6 million karaoke fan records"
-  },
-  "https://securityaffairs.com/200759/malware/bitdefender-finds-preinstalled-android-malware-you-cant-uninstall-seen-in-150-countries.html": {
-    "ts": "2026-10-11T15:27:14.437468+00:00",
-    "title": "Bitdefender finds preinstalled Android malware you can\u2019t uninstall, seen in 150 countries"
-  },
-  "https://www.theregister.com/security/2026/10/11/ai-systems-are-fully-capable-of-carrying-out-nightmare-attacks-against-infrastructure-and-nobodys-ready/5302450": {
-    "ts": "2026-10-11T15:27:14.483024+00:00",
-    "title": "AI systems are fully capable of carrying out nightmare attacks against infrastructure and nobody's ready"
-  },
-  "https://securityaffairs.com/200752/breaking-news/security-affairs-newsletter-round-599-by-pierluigi-paganini-international-edition.html": {
-    "ts": "2026-10-11T15:27:14.483034+00:00",
-    "title": "Security Affairs newsletter Round 599 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
-  },
-  "https://securityaffairs.com/200734/security/u-s-cisa-adds-proftpd-onlyoffice-docs-strapi-apache-struts-and-isc-bind-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-11T15:27:14.483038+00:00",
-    "title": "U.S. CISA adds ProFTPD, ONLYOFFICE Docs, Strapi, Apache Struts, and ISC BIND flaws to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://securityaffairs.com/200775/breaking-news/security-affairs-malware-newsletter-round-118.html": {
-    "ts": "2026-10-11T20:02:52.960360+00:00",
-    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 118"
-  },
-  "https://cybersecuritynews.com/claude-exploited-software-flaws/": {
-    "ts": "2026-10-11T20:02:53.440949+00:00",
-    "title": "Claude Exploited SQL Injection Flaws to Execute Commands on Real Servers"
-  },
-  "https://securityaffairs.com/200794/ai/security-affairs-ai-cybersecurity-newsletter-round-3.html": {
-    "ts": "2026-10-11T20:02:53.440965+00:00",
-    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 3"
-  },
   "https://asec.ahnlab.com/en/95769/": {
     "ts": "2026-10-12T07:05:52.409202+00:00",
     "title": "September 2026 Dark Web Issue Trend Report"
@@ -20882,5 +20806,125 @@
   "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/": {
     "ts": "2026-12-10T06:40:00.096686+00:00",
     "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape"
+  },
+  "https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html": {
+    "ts": "2026-12-10T23:52:00.460515+00:00",
+    "title": "Nestl\u00e9 confirms data breach after two hacking groups claim to have stolen nearly one million records"
+  },
+  "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/": {
+    "ts": "2026-12-10T23:53:57.726905+00:00",
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+  },
+  "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/": {
+    "ts": "2026-12-10T23:53:57.726920+00:00",
+    "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together"
+  },
+  "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/": {
+    "ts": "2026-12-10T23:53:57.726924+00:00",
+    "title": "Planning for the holidays, and your next cybersecurity event"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
+    "ts": "2026-12-10T23:53:57.910698+00:00",
+    "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security"
+  },
+  "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/": {
+    "ts": "2026-12-10T23:53:57.953400+00:00",
+    "title": "H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games": {
+    "ts": "2026-12-10T23:53:57.953412+00:00",
+    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games"
+  },
+  "https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/": {
+    "ts": "2026-12-10T23:53:57.953416+00:00",
+    "title": "Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/": {
+    "ts": "2026-12-10T23:53:58.000805+00:00",
+    "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework"
+  },
+  "https://www.group-ib.com/blog/cybersuperman-ai-agent/": {
+    "ts": "2026-12-10T23:53:58.000818+00:00",
+    "title": "CyberSuperMan\u2019s Intrusion: How an AI Agent Targeted Micro-Lending Platforms"
+  },
+  "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/": {
+    "ts": "2026-12-10T23:53:58.000821+00:00",
+    "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products"
+  },
+  "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states": {
+    "ts": "2026-12-10T23:53:58.044534+00:00",
+    "title": "Cyberattacks hit unemployment systems in at least 17 US states"
+  },
+  "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424": {
+    "ts": "2026-12-10T23:53:58.089285+00:00",
+    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception"
+  },
+  "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams": {
+    "ts": "2026-12-10T23:53:58.133981+00:00",
+    "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot"
+  },
+  "https://www.recordedfuture.com/blog/threat-intelligence-analyst": {
+    "ts": "2026-12-10T23:53:58.179030+00:00",
+    "title": "What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path"
+  },
+  "https://rewterz.com/threat-advisory/ai-driven-fraud-escalation-across-the-global-payment-ecosystem": {
+    "ts": "2026-12-10T23:53:58.222401+00:00",
+    "title": "AI-Driven Fraud Escalation Across the Global Payment Ecosystem"
+  },
+  "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/": {
+    "ts": "2026-12-10T23:53:58.265406+00:00",
+    "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)"
+  },
+  "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/": {
+    "ts": "2026-12-10T23:53:58.308104+00:00",
+    "title": "Exploitation of NemesIIS .NET Framework Flaw Surges"
+  },
+  "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do": {
+    "ts": "2026-12-10T23:53:58.351577+00:00",
+    "title": "ARTEX and Agentic Attacks: What Defenders Must Change"
+  },
+  "https://www.silentpush.com/blog/cve-2026-142748-nemesiis-exposed-aspnet-pages/": {
+    "ts": "2026-12-10T23:53:58.394735+00:00",
+    "title": "NemesIIS: Which of your IIS assets are exposed to CVE-2026-142748?"
+  },
+  "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/": {
+    "ts": "2026-12-10T23:53:58.448930+00:00",
+    "title": "Contracon Ransomware Exposed: Affiliate Server Reveals Ties to The Gentlemen and Krybit"
+  },
+  "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys": {
+    "ts": "2026-12-10T23:53:58.491972+00:00",
+    "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys"
+  },
+  "https://www.security.com/expert-perspectives/detection-gap-mitre-attck-t1570-and-t1021002": {
+    "ts": "2026-12-10T23:53:58.491985+00:00",
+    "title": "The Detection Gap: MITRE ATT&CK T1570 and T1021.002"
+  },
+  "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": {
+    "ts": "2026-12-10T23:53:58.491990+00:00",
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+  },
+  "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861": {
+    "ts": "2026-12-10T23:53:58.491992+00:00",
+    "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA"
+  },
+  "https://www.channelcity.it/news/32864/proxima-distribution-piu-forte-nella-cybersecurity-con-la-threat-intelligence-di-threatmon.html#new_tab": {
+    "ts": "2026-12-10T23:53:58.491995+00:00",
+    "title": "ProXima Distribution, pi\u00f9 forte nella cybersecurity con la Threat Intelligence di ThreatMon"
+  },
+  "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/": {
+    "ts": "2026-12-10T23:53:58.536794+00:00",
+    "title": "StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing"
+  },
+  "https://threats.wiz.io/all-incidents/storm-0558-signing-key-compromise": {
+    "ts": "2026-12-10T23:53:58.580728+00:00",
+    "title": "storm-0558-signing-key-compromise (Incident)"
+  },
+  "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack": {
+    "ts": "2026-12-10T23:53:58.625141+00:00",
+    "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/": {
+    "ts": "2026-12-10T23:53:58.668819+00:00",
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks"
   }
 }
