@@ -1,20 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/cyber-exec-arrested-in-case-allegedly-tied-to-shinyhunters-hackers/": {
-    "ts": "2026-10-10T18:19:56.391415+00:00",
-    "title": "Cyber exec arrested in case allegedly tied to ShinyHunters hackers"
-  },
-  "https://securityaffairs.com/200719/cyber-crime/silent-ransom-group-allegedly-extorted-207-million-without-encrypting-files.html": {
-    "ts": "2026-10-10T18:19:56.578431+00:00",
-    "title": "Silent Ransom Group Allegedly Extorted $207 Million Without Encrypting Files"
-  },
-  "https://www.bleepingcomputer.com/news/security/hacker-used-artex-ai-and-claude-agents-to-target-south-korean-banks/": {
-    "ts": "2026-10-10T18:19:56.765204+00:00",
-    "title": "ARTEX AI, Claude agents used in cyberattacks on South Korean banks"
-  },
-  "https://securityaffairs.com/200726/ai/anthropic-restricts-live-internet-access-after-claude-evaluation-failures.html": {
-    "ts": "2026-10-10T22:20:12.739012+00:00",
-    "title": "Anthropic Restricts Live Internet Access After Claude Evaluation Failures"
-  },
   "https://cybersecuritynews.com/best-protected-website-builder/": {
     "ts": "2026-10-11T08:31:11.135827+00:00",
     "title": "The Best Protected Website Builder in 2027: Which Platform Keeps Your Site Truly Safe [Ranked & Scored]"
@@ -20778,5 +20762,125 @@
   "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in": {
     "ts": "2026-12-09T16:10:51.780484+00:00",
     "title": "Update Windows now to fix a flaw that lets attackers bypass sign-in"
+  },
+  "https://threats.wiz.io/all-incidents/apt31-rekoobe-campaign": {
+    "ts": "2026-12-10T06:38:06.088570+00:00",
+    "title": "APT31 Rekoobe campaign (Campaign)"
+  },
+  "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net": {
+    "ts": "2026-12-10T06:38:06.107528+00:00",
+    "title": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework"
+  },
+  "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/": {
+    "ts": "2026-12-10T06:39:56.932050+00:00",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services"
+  },
+  "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": {
+    "ts": "2026-12-10T06:39:56.932070+00:00",
+    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)"
+  },
+  "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/": {
+    "ts": "2026-12-10T06:39:56.932074+00:00",
+    "title": "The Rise of ARTEX: How Security Leaders Must Respond"
+  },
+  "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls/": {
+    "ts": "2026-12-10T06:39:56.932077+00:00",
+    "title": "Palo Alto Networks Warns of Active PAN-OS Exploit Attempts That Could Crash Firewalls"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation": {
+    "ts": "2026-12-10T06:39:56.932080+00:00",
+    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+  },
+  "https://www.forescout.com/blog/kuwaits-nbcc-oct-2027-deadline-how-forescout-maps-to-the-control/": {
+    "ts": "2026-12-10T06:39:56.932082+00:00",
+    "title": "Kuwait\u2019s NBCC Oct. 2027 Deadline: How Forescout Maps to the Control"
+  },
+  "https://gbhackers.com/caspian-raven-cyberattacks/": {
+    "ts": "2026-12-10T06:39:57.179793+00:00",
+    "title": "Check Point Warns Caspian Raven Hackers Are Targeting Energy and Defense Organizations to Steal Sensitive Emails"
+  },
+  "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/": {
+    "ts": "2026-12-10T06:39:57.179814+00:00",
+    "title": "AI-written CUDA kernels can pass their tests and still be unsafe"
+  },
+  "https://threatresearch.ext.hp.com/securing-ai-agents-with-microvm-containment/": {
+    "ts": "2026-12-10T06:39:57.179818+00:00",
+    "title": "Securing AI agents with micro-VM containment"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities": {
+    "ts": "2026-12-10T06:39:57.179821+00:00",
+    "title": "Chrome update fixes six critical vulnerabilities"
+  },
+  "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/": {
+    "ts": "2026-12-10T06:39:57.401718+00:00",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+  },
+  "https://www.recordedfuture.com/blog/november-2026-cve-landscape": {
+    "ts": "2026-12-10T06:39:57.623382+00:00",
+    "title": "November 2026 CVE Landscape"
+  },
+  "https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html": {
+    "ts": "2026-12-10T06:39:57.844624+00:00",
+    "title": "Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure"
+  },
+  "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/": {
+    "ts": "2026-12-10T06:39:58.066903+00:00",
+    "title": "The Hidden Cost of Bias in Cybersecurity"
+  },
+  "https://socradar.io/blog/nemesiis-iis-aspnet-rce-cve-2026-142748-patched/": {
+    "ts": "2026-12-10T06:39:58.287832+00:00",
+    "title": "NemesIIS RCE (CVE-2026-142748) Exploited in IIS and ASP.NET: Everything You Need to Know"
+  },
+  "https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines": {
+    "ts": "2026-12-10T06:39:58.287850+00:00",
+    "title": "An Inkling that looped transformers change the game for Mini Thinking Machines"
+  },
+  "https://www.security.com/feature-stories/latest-developments-cryptography-enterprise-security-perspective": {
+    "ts": "2026-12-10T06:39:58.287854+00:00",
+    "title": "The Latest Developments in Cryptography: The Enterprise Security Perspective"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": {
+    "ts": "2026-12-10T06:39:58.513541+00:00",
+    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
+  },
+  "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760": {
+    "ts": "2026-12-10T06:39:58.513562+00:00",
+    "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable"
+  },
+  "https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/": {
+    "ts": "2026-12-10T06:39:58.734878+00:00",
+    "title": "NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705): IIS RCE Flaws Explained"
+  },
+  "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": {
+    "ts": "2026-12-10T06:39:58.955282+00:00",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/": {
+    "ts": "2026-12-10T06:39:59.177230+00:00",
+    "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally"
+  },
+  "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/": {
+    "ts": "2026-12-10T06:39:59.397231+00:00",
+    "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack": {
+    "ts": "2026-12-10T06:39:59.619934+00:00",
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
+  },
+  "https://gbhackers.com/palo-alto-networks-pan-os-vulnerabilities/": {
+    "ts": "2026-12-10T06:39:59.840558+00:00",
+    "title": "Palo Alto Networks PAN-OS Vulnerabilities Allow Remote Code Execution and Firewall Disruption"
+  },
+  "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/": {
+    "ts": "2026-12-10T06:39:59.840576+00:00",
+    "title": "Third-party risk doesn\u2019t stand still. Your vendor review process shouldn\u2019t either"
+  },
+  "https://threatresearch.ext.hp.com/hard-copy-soft-target/": {
+    "ts": "2026-12-10T06:39:59.840580+00:00",
+    "title": "Hard Copy, Soft Target"
+  },
+  "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/": {
+    "ts": "2026-12-10T06:40:00.096686+00:00",
+    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape"
   }
 }
