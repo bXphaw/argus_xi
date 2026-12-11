@@ -1,80 +1,4 @@
 {
-  "https://asec.ahnlab.com/en/95769/": {
-    "ts": "2026-10-12T07:05:52.409202+00:00",
-    "title": "September 2026 Dark Web Issue Trend Report"
-  },
-  "https://asec.ahnlab.com/en/95770/": {
-    "ts": "2026-10-12T07:05:55.029577+00:00",
-    "title": "September 2026 Dark Web Threat Actor Trend Report"
-  },
-  "https://gbhackers.com/claude-ai-exploits-sql-and-command-injection-flaws/": {
-    "ts": "2026-10-12T07:06:02.510110+00:00",
-    "title": "Claude AI Exploits SQL and Command Injection Flaws to Execute Commands on Third-Party Servers"
-  },
-  "https://asec.ahnlab.com/en/95764/": {
-    "ts": "2026-10-12T07:07:09.145897+00:00",
-    "title": "September 2026 Dark Web Breach Incident Trend Report"
-  },
-  "https://cybersecuritynews.com/discourse-image-pipeline-exploit/": {
-    "ts": "2026-10-12T07:07:09.214514+00:00",
-    "title": "Discourse Image Pipeline Exploit Chains JPEG Race, GhostScript and ImageMagick for File Read"
-  },
-  "https://gbhackers.com/ai-generated-event-lures/": {
-    "ts": "2026-10-12T07:07:09.256333+00:00",
-    "title": "Hackers Use AI-Generated Event Lures to Steal Google Accounts and Bypass MFA"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/akshay-joshi-wef-cyber-resilience-gap/": {
-    "ts": "2026-10-12T07:07:09.256348+00:00",
-    "title": "Geopolitics and the cyber resilience gap belong in your threat model"
-  },
-  "https://securityaffairs.com/200780/cyber-crime/gta-6-leaker-demands-30m-meme-coin-market-cap-to-release-full-game.html": {
-    "ts": "2026-10-12T07:07:09.256353+00:00",
-    "title": "GTA 6 Leaker Demands $30M Meme Coin Market Cap to Release Full Game"
-  },
-  "https://cybersecuritynews.com/nvidia-dcgm-exporter-bug-exposes/": {
-    "ts": "2026-10-12T07:07:09.297149+00:00",
-    "title": "NVIDIA DCGM Exporter Bug Exposes GPU Servers to Resource Exhaustion Attacks"
-  },
-  "https://gbhackers.com/casbaneiro-banking-trojan-2/": {
-    "ts": "2026-10-12T07:07:09.338785+00:00",
-    "title": "Casbaneiro Banking Trojan Activates Only When Victims Visit Targeted Bank Websites"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/aws-strands-box-open-source-ai-agent-sandbox/": {
-    "ts": "2026-10-12T07:07:09.338801+00:00",
-    "title": "Strands Box: Open-source sandbox for AI agents"
-  },
-  "https://cybersecuritynews.com/admin-password-danish-data-breach/": {
-    "ts": "2026-10-12T07:07:09.338805+00:00",
-    "title": "Admin Password \u201c123456\u201d Led to 8.8 Million Danish CPR Data Breach"
-  },
-  "https://gbhackers.com/microsoft-teams-adds-new-security-feature-to-detect-malicious-qr-codes/": {
-    "ts": "2026-10-12T07:07:09.338809+00:00",
-    "title": "Microsoft Teams Adds New Security Feature to Detect Malicious QR Codes in Messages"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/ai-vulnerability-patching-grading-problem/": {
-    "ts": "2026-10-12T07:07:09.381841+00:00",
-    "title": "AI vulnerability patching has a grading problem"
-  },
-  "https://cybersecuritynews.com/gentlemen-ransomware-kfc-breach/": {
-    "ts": "2026-10-12T07:07:09.423905+00:00",
-    "title": "KFC Named in Gentlemen Ransomware Group\u2019s Latest Breach Claim"
-  },
-  "https://gbhackers.com/rea-new-ai-powered-reverse-engineering-tool/": {
-    "ts": "2026-10-12T07:07:09.466813+00:00",
-    "title": "REA: New AI-Powered Reverse Engineering Tool Supports Ghidra, Hopper, and Claude Code"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/google-open-source-maintenance-costs-report/": {
-    "ts": "2026-10-12T07:07:09.508226+00:00",
-    "title": "What makes some open source updates so difficult?"
-  },
-  "https://gbhackers.com/ransomware-hackers-exploit-palo-alto-networks-globalprotect/": {
-    "ts": "2026-10-12T07:07:09.550522+00:00",
-    "title": "Ransomware Hackers Exploit Palo Alto Networks GlobalProtect VPN Authentication Bypass Vulnerability"
-  },
-  "https://gbhackers.com/power-bi-phishing/": {
-    "ts": "2026-10-12T07:07:09.594178+00:00",
-    "title": "Attackers Use Power BI Phishing to Install Multiple RMMs and Maintain Persistent Access"
-  },
   "https://asec.ahnlab.com/en/95775/": {
     "ts": "2026-10-12T17:36:22.944573+00:00",
     "title": "From Endpoint to Funhouse: Evolution of Ransomware Families and Kimsuky-Linked Distribution Cases"
@@ -20926,5 +20850,125 @@
   "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/": {
     "ts": "2026-12-10T23:53:58.668819+00:00",
     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks"
+  },
+  "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": {
+    "ts": "2026-12-11T14:18:40.565462+00:00",
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident"
+  },
+  "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/": {
+    "ts": "2026-12-11T14:18:40.565482+00:00",
+    "title": "Microsoft Releases Update to Address CVE-2026-105519"
+  },
+  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
+    "ts": "2026-12-11T14:18:40.682516+00:00",
+    "title": "New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign"
+  },
+  "https://cybersecuritynews.com/artex-ai/": {
+    "ts": "2026-12-11T14:18:40.776442+00:00",
+    "title": "CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations"
+  },
+  "https://cyble.com/blog/uk-national-cyber-action-plan/": {
+    "ts": "2026-12-11T14:18:40.776464+00:00",
+    "title": "UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban"
+  },
+  "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage": {
+    "ts": "2026-12-11T14:18:40.776470+00:00",
+    "title": "Who Knew DNA Could Secure Data Storage?"
+  },
+  "https://gbhackers.com/malicious-git-projects/": {
+    "ts": "2026-12-11T14:18:40.868713+00:00",
+    "title": "North Korean Hackers Use Malicious Git Projects to Steal Passwords and Crypto Wallets"
+  },
+  "https://www.group-ib.com/blog/trusted-access-financial-theft/": {
+    "ts": "2026-12-11T14:18:40.948137+00:00",
+    "title": "The Last of Trust: How Attackers Turn Trusted Access Into Stolen Money"
+  },
+  "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/": {
+    "ts": "2026-12-11T14:18:41.026549+00:00",
+    "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks"
+  },
+  "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/": {
+    "ts": "2026-12-11T14:18:41.026571+00:00",
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model"
+  },
+  "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers": {
+    "ts": "2026-12-11T14:18:41.110503+00:00",
+    "title": "Malicious Chrome extension secretly redirects your bank transfer"
+  },
+  "https://moonlock.com/whatsapp-blocks-outdated-iphones": {
+    "ts": "2026-12-11T14:18:41.188172+00:00",
+    "title": "WhatsApp will block outdated iPhones over malware concerns"
+  },
+  "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you": {
+    "ts": "2026-12-11T14:18:41.266504+00:00",
+    "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You"
+  },
+  "https://www.recordedfuture.com/blog/ai-infrastructure-indicator-lists": {
+    "ts": "2026-12-11T14:18:41.363190+00:00",
+    "title": "Recorded Future Introduces AI Infrastructure Indicator Lists, Strengthening AI Governance"
+  },
+  "https://rewterz.com/threat-advisory/microsoft-addresses-critical-asp-net-code-injection-vulnerability": {
+    "ts": "2026-12-11T14:18:41.449984+00:00",
+    "title": "Microsoft Addresses Critical ASP.NET Code Injection Vulnerability"
+  },
+  "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/": {
+    "ts": "2026-12-11T14:18:41.450005+00:00",
+    "title": "How we use ML tools to detect lateral movement"
+  },
+  "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html": {
+    "ts": "2026-12-11T14:18:41.533881+00:00",
+    "title": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls"
+  },
+  "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/": {
+    "ts": "2026-12-11T14:18:41.533902+00:00",
+    "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption"
+  },
+  "https://socradar.io/blog/ciso-ai-bootcamp-february-2027-cohort/": {
+    "ts": "2026-12-11T14:18:41.533907+00:00",
+    "title": "CISO AI Bootcamp: Applications Open for the February 2027 Cohort"
+  },
+  "https://www.security.com/product-insights/securing-agentic-ai-enterprise-without-slowing-down-production": {
+    "ts": "2026-12-11T14:18:41.533911+00:00",
+    "title": "Securing the Agentic AI Enterprise Without Slowing Down Production"
+  },
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": {
+    "ts": "2026-12-11T14:18:41.617069+00:00",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers"
+  },
+  "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083": {
+    "ts": "2026-12-11T14:18:41.696118+00:00",
+    "title": "VIP passports exposed by Swiss cheese border security"
+  },
+  "https://threatmon.io/stormcheck-hijacking-ai-assisted-carding-attack/": {
+    "ts": "2026-12-11T14:18:41.777290+00:00",
+    "title": "Inside the AI-Assisted Operator That Hijacked Stormcheck"
+  },
+  "https://threats.wiz.io/all-incidents/scarleteel20": {
+    "ts": "2026-12-11T14:18:41.870589+00:00",
+    "title": "scarleteel20 (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": {
+    "ts": "2026-12-11T14:18:41.955501+00:00",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks"
+  },
+  "https://cybersecuritynews.com/pgadmin-4/": {
+    "ts": "2026-12-11T14:18:41.955521+00:00",
+    "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks"
+  },
+  "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk": {
+    "ts": "2026-12-11T14:18:41.955526+00:00",
+    "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry"
+  },
+  "https://gbhackers.com/god-mode-api-flaws-exposed-millions-of-passport/": {
+    "ts": "2026-12-11T14:18:41.955529+00:00",
+    "title": "\u2018God Mode\u2019 API Flaws Exposed Millions of Passport and Visa Records Across Six Countries"
+  },
+  "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/": {
+    "ts": "2026-12-11T14:18:42.048776+00:00",
+    "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)"
+  },
+  "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday": {
+    "ts": "2026-12-11T14:18:42.048800+00:00",
+    "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday"
   }
 }
