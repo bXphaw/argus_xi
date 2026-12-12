@@ -1,276 +1,4 @@
 {
-  "https://asec.ahnlab.com/en/95775/": {
-    "ts": "2026-10-12T17:36:22.944573+00:00",
-    "title": "From Endpoint to Funhouse: Evolution of Ransomware Families and Kimsuky-Linked Distribution Cases"
-  },
-  "https://www.bleepingcomputer.com/news/security/ledger-confirms-hardware-wallet-spy-implant-behind-crypto-thefts/": {
-    "ts": "2026-10-12T17:36:22.944627+00:00",
-    "title": "Ledger confirms spy chip implant behind wallet crypto thefts"
-  },
-  "https://research.checkpoint.com/2026/12th-october-threat-intelligence-report/": {
-    "ts": "2026-10-12T17:36:23.149137+00:00",
-    "title": "12th October \u2013 Threat Intelligence Report"
-  },
-  "https://cybersecuritynews.com/ahold-delhaize-cyberattack/": {
-    "ts": "2026-10-12T17:36:23.149157+00:00",
-    "title": "Ahold Delhaize Takes Systems Offline Following Cybersecurity Incident"
-  },
-  "https://www.darkreading.com/cyber-risk/passing-baton-dark-reading-new-editor-in-chief": {
-    "ts": "2026-10-12T17:36:23.149161+00:00",
-    "title": "Passing the Baton: Dark Reading Names New Editor-in-Chief"
-  },
-  "https://gbhackers.com/critical-google-devsite-flaw/": {
-    "ts": "2026-10-12T17:36:23.349396+00:00",
-    "title": "Critical Google DevSite Flaw Allowed Attackers to Execute Remote Code Without Authentication"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/france-cyberattack-supermarket-freezers/": {
-    "ts": "2026-10-12T17:36:23.548743+00:00",
-    "title": "Cyberattacks hit European grocers: French supermarket freezers hijacked, Dutch and Belgian stores disrupted"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/how-123456-became-the-key-to-almost-9-million-personal-records": {
-    "ts": "2026-10-12T17:36:23.740721+00:00",
-    "title": "How \u201c123456\u201d became the key to almost 9 million personal records"
-  },
-  "https://rewterz.com/threat-advisory/muddywater-apt-active-iocs-11": {
-    "ts": "2026-10-12T17:36:23.940289+00:00",
-    "title": "MuddyWater APT \u2013 Active IOCs"
-  },
-  "https://securityaffairs.com/200816/hacking/sonicwall-patches-cvss-10-0-ssrf-flaw-as-attacks-begin.html": {
-    "ts": "2026-10-12T17:36:24.139673+00:00",
-    "title": "SonicWall Patches CVSS 10.0 SSRF Flaw as Attacks Begin"
-  },
-  "https://www.securityweek.com/ionq-to-acquire-zero-trust-firm-elisity-for-up-to-1-3-billion/": {
-    "ts": "2026-10-12T17:36:24.139691+00:00",
-    "title": "IonQ to Acquire Zero Trust Firm Elisity for Up to $1.3 Billion"
-  },
-  "https://www.sekoia.com/blog/with-sekoia-intelligence-we-gave-you-half-the-picture-heres-the-other-half": {
-    "ts": "2026-10-12T17:36:24.339046+00:00",
-    "title": "Introducing Sekoia Digital Risk: Track Identity-Led Breaches"
-  },
-  "https://thehackernews.com/2026/10/weekly-recap-helpdesk-0-days-rogue.html": {
-    "ts": "2026-10-12T17:36:24.542098+00:00",
-    "title": "\u26a1 Weekly Recap: Helpdesk 0-Days, Rogue Certs, ShinyHunters Arrest, AI-Fooling Malware and More"
-  },
-  "https://www.theregister.com/ai-and-ml/2026/10/12/chatbot-refuseniks-edge-out-users-in-the-us-and-theyre-not-for-turning/5302690": {
-    "ts": "2026-10-12T17:36:24.542117+00:00",
-    "title": "Chatbot refuseniks edge out users in the US, and they\u2019re not for turning"
-  },
-  "https://www.bleepingcomputer.com/news/security/cyberattack-shuts-down-refrigerators-at-french-supermarkets/": {
-    "ts": "2026-10-12T17:36:24.743039+00:00",
-    "title": "Cyberattack shuts down refrigerators at French supermarkets"
-  },
-  "https://cybersecuritynews.com/critical-google-devsite-flaw/": {
-    "ts": "2026-10-12T17:36:24.941996+00:00",
-    "title": "Google DevSite Flaw Let Attackers Execute Remote Code Through Forged Flask Sessions"
-  },
-  "https://gbhackers.com/critical-wordpress-bricksforge-flaw/": {
-    "ts": "2026-10-12T17:36:25.134943+00:00",
-    "title": "Critical WordPress Bricksforge Flaw Lets Unauthenticated Attackers Execute Remote Code"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/microsoft-decision-1-model/": {
-    "ts": "2026-10-12T17:36:25.332641+00:00",
-    "title": "Microsoft\u2019s new model helps AI agents judge their next move"
-  },
-  "https://www.malwarebytes.com/blog/ai/2026/10/phishing-emails-are-baiting-your-ai-assistant": {
-    "ts": "2026-10-12T17:36:25.526725+00:00",
-    "title": "Phishing emails are baiting your AI assistant"
-  },
-  "https://rewterz.com/threat-advisory/fakegit-campaign-revives-to-spread-smartloader-malware-active-iocs": {
-    "ts": "2026-10-12T17:36:25.724927+00:00",
-    "title": "FakeGit Campaign Revives to Spread SmartLoader Malware \u2013 Active IOCs"
-  },
-  "https://securityaffairs.com/200803/cyber-crime/cyberxero-used-51-ai-agents-to-steal-628000-ukrainian-records.html": {
-    "ts": "2026-10-12T17:36:25.917975+00:00",
-    "title": "CyberXero Used 51 AI Agents to Steal 628,000 Ukrainian Records"
-  },
-  "https://www.securityweek.com/bricksforge-wordpress-plugin-vulnerability-exploited-in-the-wild/": {
-    "ts": "2026-10-12T17:36:26.124218+00:00",
-    "title": "Bricksforge WordPress Plugin Vulnerability Exploited in the Wild"
-  },
-  "https://thehackernews.com/2026/10/bring-your-own-agent-your-employees.html": {
-    "ts": "2026-10-12T17:36:26.124237+00:00",
-    "title": "Bring Your Own Agent: Your Employees' Assistants Are Already Logged In"
-  },
-  "https://www.theregister.com/security/2026/10/12/ukrainian-drone-strikes-on-yandex-datacenters-knock-cloud-and-payments-offline/5302577": {
-    "ts": "2026-10-12T17:36:26.124240+00:00",
-    "title": "Ukrainian drone strikes on Yandex datacenters knock cloud and payments offline"
-  },
-  "https://www.bleepingcomputer.com/news/security/inside-avisloader-a-windows-malware-loader-built-to-resist-disruption/": {
-    "ts": "2026-10-12T17:36:26.316779+00:00",
-    "title": "Inside AvisLoader: A Windows Malware Loader Built to Resist Disruption"
-  },
-  "https://cybersecuritynews.com/gitlab-vulnerability-code-execution/": {
-    "ts": "2026-10-12T17:36:26.509710+00:00",
-    "title": "Critical GitLab Vulnerability Enables Arbitrary Code Execution Attacks on Servers"
-  },
-  "https://gbhackers.com/researchers-discover-new-domain-spoofing-techniques/": {
-    "ts": "2026-10-12T17:36:26.704201+00:00",
-    "title": "Researchers Discover New Domain Spoofing Techniques That Bypass Chrome\u2019s Phishing Protections"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/midnight-mimosa-malware-cheap-android-phones/": {
-    "ts": "2026-10-12T17:36:26.897955+00:00",
-    "title": "Low-cost Android phones are arriving with malware that owners can\u2019t uninstall"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/a-week-in-security-october-5-october-11": {
-    "ts": "2026-10-12T17:36:27.090654+00:00",
-    "title": "A week in security (October 5 \u2013 October 11)"
-  },
-  "https://rewterz.com/threat-advisory/sonicwall-patches-critical-ssrf-flaw-in-sma1000-appliances": {
-    "ts": "2026-10-12T17:36:27.284222+00:00",
-    "title": "SonicWall Patches Critical SSRF Flaw in SMA1000 Appliances"
-  },
-  "https://www.bleepingcomputer.com/news/security/norway-fines-microsoft-ad-firm-96-million-over-grindr-data-sharing/": {
-    "ts": "2026-10-13T00:23:22.364447+00:00",
-    "title": "Norway fines Microsoft ad firm $9.6 million over Grindr data sharing"
-  },
-  "https://www.darkreading.com/vulnerabilities-threats/max-severity-ssrf-flaw-sonicwall-sma-devices-under-attack": {
-    "ts": "2026-10-13T00:23:26.285988+00:00",
-    "title": "Maximum-Severity SSRF Flaw in SonicWall SMA Devices Under Attack"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/ledger-wallets-compromised-via-hardware-implant/": {
-    "ts": "2026-10-13T00:23:26.432270+00:00",
-    "title": "Hidden implant in Ledger hardware wallets linked to $93M theft"
-  },
-  "https://rewterz.com/threat-advisory/midnight-blizzard-targets-wi-fi-networks-in-captivecrunch-campaign-active-iocs": {
-    "ts": "2026-10-13T00:23:26.575848+00:00",
-    "title": "Midnight Blizzard Targets Wi-Fi Networks in CaptiveCrunch Campaign \u2013 Active IOCs"
-  },
-  "https://securityaffairs.com/200847/cyber-crime/shinyhunters-arrest-number-three-a-canadian-ransomware-negotiator.html": {
-    "ts": "2026-10-13T00:23:26.714738+00:00",
-    "title": "ShinyHunters arrest number three: a Canadian ransomware negotiator"
-  },
-  "https://www.securityweek.com/canonical-websites-disrupted-in-second-ddos-attack-this-year/": {
-    "ts": "2026-10-13T00:23:26.855185+00:00",
-    "title": "Canonical Websites Disrupted in Second DDoS Attack This Year"
-  },
-  "https://thehackernews.com/2026/10/ledger-finds-unauthorized-hardware.html": {
-    "ts": "2026-10-13T00:23:27.001181+00:00",
-    "title": "Ledger Finds Unauthorized Hardware Implant in CryptoBilis-Sold Wallet Amid Fund Theft Reports"
-  },
-  "https://www.theregister.com/security/2026/10/12/imagine-theres-no-shiny-hunters-ai-could-make-human-hacking-crews-obsolete/5302430": {
-    "ts": "2026-10-13T00:23:27.141931+00:00",
-    "title": "Imagine there's no Shiny Hunters \u2013 AI could make human hacking crews obsolete"
-  },
-  "https://www.bleepingcomputer.com/news/security/yandex-confirms-service-outage-as-users-lose-access-to-cloud-files/": {
-    "ts": "2026-10-13T00:23:27.281473+00:00",
-    "title": "Yandex confirms service outage as users lose access to cloud files"
-  },
-  "https://www.darkreading.com/insider-threats/prominent-ransomware-negotiator-extortion-charges": {
-    "ts": "2026-10-13T00:23:27.420253+00:00",
-    "title": "Prominent Ransomware Negotiator Faces Extortion Charges"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/microsoft-windows-update-certificate-rotation/": {
-    "ts": "2026-10-13T00:23:27.420276+00:00",
-    "title": "Windows PCs missing key updates could lose security fixes in 2027"
-  },
-  "https://rewterz.com/threat-advisory/cve-2026-88779-citrix-netscaler-adc-and-netscaler-gateway-vulnerability-exploit-in-the-wild": {
-    "ts": "2026-10-13T00:23:27.420283+00:00",
-    "title": "CVE-2026-88779 \u2013 Citrix NetScaler ADC and NetScaler Gateway Vulnerability Exploit in the Wild"
-  },
-  "https://securityaffairs.com/200832/security/canonical-hit-by-second-ddos-attack-in-2026.html": {
-    "ts": "2026-10-13T00:23:27.420289+00:00",
-    "title": "Canonical Hit by Second DDoS Attack in 2026, Public Websites Disrupted"
-  },
-  "https://www.securityweek.com/mastermind-of-15000-mule-cybercrime-laundering-network-pleads-guilty-in-us/": {
-    "ts": "2026-10-13T00:23:27.420294+00:00",
-    "title": "Mastermind of 15,000-Mule Cybercrime Laundering Network Pleads Guilty in US"
-  },
-  "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html": {
-    "ts": "2026-10-13T00:23:27.560896+00:00",
-    "title": "Critical SonicWall SMA 1000 Flaw Targeted in 135 Exploitation Attempts After Patch"
-  },
-  "https://www.bleepingcomputer.com/news/security/anthropic-takes-risky-ai-tests-offline-after-models-breach-govt-sites/": {
-    "ts": "2026-10-13T00:23:27.707905+00:00",
-    "title": "Anthropic takes risky AI tests offline after models breach govt sites"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/cyber-resilience-starts-with-iam": {
-    "ts": "2026-10-13T00:23:27.707924+00:00",
-    "title": "No Identity, No Recovery: Cyber Resilience Starts With IAM"
-  },
-  "https://www.helpnetsecurity.com/2026/10/12/lets-encrypt-64-day-certificate-lifetime/": {
-    "ts": "2026-10-13T00:23:27.707928+00:00",
-    "title": "Let\u2019s Encrypt TLS certificate lifetimes to drop from 90 to 64 days starting February 2027"
-  },
-  "https://www.securityweek.com/irhythm-data-breach-impacts-over-360000-people/": {
-    "ts": "2026-10-13T00:23:27.707931+00:00",
-    "title": "iRhythm Data Breach Impacts at Least 360,000 People"
-  },
-  "https://thehackernews.com/2026/10/attackers-exploit-cvss-100-bricksforge.html": {
-    "ts": "2026-10-13T00:23:27.849340+00:00",
-    "title": "Attackers Exploit CVSS 10.0 Bricksforge WordPress Flaw Enabling Unauthenticated RCE"
-  },
-  "https://www.bleepingcomputer.com/news/security/retail-giant-ahold-delhaize-takes-systems-offline-after-cyberattack/": {
-    "ts": "2026-10-13T00:23:27.997759+00:00",
-    "title": "Retail giant Ahold Delhaize takes systems offline after cyberattack"
-  },
-  "https://www.securityweek.com/ransomware-response-expert-arrested-in-shinyhunters-fbi-hack-probe/": {
-    "ts": "2026-10-13T00:23:28.144194+00:00",
-    "title": "Ransomware Response Expert Arrested in ShinyHunters FBI Hack Probe"
-  },
-  "https://thehackernews.com/2026/10/cyberxero-uses-claude-code-in-campaign.html": {
-    "ts": "2026-10-13T00:23:28.283039+00:00",
-    "title": "CyberXero Uses Claude Code in Campaign That Stole Over 628,000 Ukrainian Records"
-  },
-  "https://www.bleepingcomputer.com/news/security/gitlab-warns-of-max-severity-rce-flaw-in-regex-compiler-engine/": {
-    "ts": "2026-10-13T00:23:28.422485+00:00",
-    "title": "GitLab warns of max severity code execution vulnerability"
-  },
-  "https://www.securityweek.com/critical-sonicwall-vulnerability-exploited-days-after-disclosure/": {
-    "ts": "2026-10-13T00:23:28.561349+00:00",
-    "title": "Critical SonicWall Vulnerability Exploited Days After Disclosure"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-11-23h2-reaches-end-of-support-in-30-days/": {
-    "ts": "2026-10-13T00:23:28.561367+00:00",
-    "title": "Microsoft: Windows 11 23H2 reaches end of support in 30 days"
-  },
-  "https://www.securityweek.com/lets-encrypt-cuts-default-certificate-validity-to-64-days-ahead-of-45-day-switch/": {
-    "ts": "2026-10-13T00:23:28.561371+00:00",
-    "title": "Let\u2019s Encrypt Cuts Default Certificate Validity to 64 Days Ahead of 45-Day Switch"
-  },
-  "https://www.helpnetsecurity.com/2026/10/13/frontier-ai-ot-security-threat/": {
-    "ts": "2026-10-13T07:30:55.327288+00:00",
-    "title": "Frontier AI cleared every OT attack goal Booz Allen set in its lab"
-  },
-  "https://socradar.io/blog/bricksforge-cve-2026-85097-exploited-rce/": {
-    "ts": "2026-10-13T07:30:55.552791+00:00",
-    "title": "CVE-2026-85097: Bricksforge WordPress Plugin Flaw Exploited for Unauthenticated RCE"
-  },
-  "https://thehackernews.com/2026/10/low-cost-android-phones-ship-with.html": {
-    "ts": "2026-10-13T07:30:55.780093+00:00",
-    "title": "Low-Cost Android Phones Ship With Preinstalled Malware That Turns Them Into Residential Proxies"
-  },
-  "https://www.theregister.com/virtualization/2026/10/13/vmware-is-pushing-so-many-patches-it-thinks-users-need-new-tools-to-manage-the-flood-1/5302172": {
-    "ts": "2026-10-13T07:30:55.780108+00:00",
-    "title": "VMware is pushing so many patches, it thinks users need new tools to manage the flood"
-  },
-  "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/": {
-    "ts": "2026-10-13T07:30:55.780114+00:00",
-    "title": "What to do when a data breach notice doesn't say much"
-  },
-  "https://www.helpnetsecurity.com/2026/10/13/cloud-security-findings-severity-ai-agent/": {
-    "ts": "2026-10-13T07:30:56.007118+00:00",
-    "title": "Most high-severity cloud security findings are downgraded once an AI agent checks the environment"
-  },
-  "https://socradar.io/blog/socradar-torq-integration/": {
-    "ts": "2026-10-13T07:30:56.235670+00:00",
-    "title": "Turn External Threat Intelligence into Machine-Speed Response with SOCRadar and Torq"
-  },
-  "https://www.helpnetsecurity.com/2026/10/13/cybersecurity-jobs-available-right-now-october-13-2026/": {
-    "ts": "2026-10-13T07:30:56.464337+00:00",
-    "title": "Cybersecurity jobs available right now: October 13, 2026"
-  },
-  "https://socradar.io/blog/cve-2026-102255-sonicwall-sma1000-ssrf/": {
-    "ts": "2026-10-13T07:30:56.702293+00:00",
-    "title": "CVE-2026-102255: Critical SonicWall SMA1000 SSRF"
-  },
-  "https://socradar.io/blog/icmacos-infostealer-rat/": {
-    "ts": "2026-10-13T07:30:56.930805+00:00",
-    "title": "Inside ICMacOS: From an Infostealer to a Persistent RAT"
-  },
-  "https://socradar.io/blog/angi-tour-guy-healthcare-kpn-cafemom-leaks/": {
-    "ts": "2026-10-13T07:30:56.930818+00:00",
-    "title": "Angi Data Sale, The Tour Guy Breach, Healthcare Leads, KPN Leak, and CafeMom Data Resurface"
-  },
   "https://cybersecuritynews.com/criminal-ip-to-showcase-threat-intelligence-and-aitem-at-security-days-fall-2026-tokyo/": {
     "ts": "2026-10-13T15:43:58.576133+00:00",
     "title": "Criminal IP to Showcase Threat Intelligence and AITEM at Security Days Fall 2026 Tokyo"
@@ -20970,5 +20698,125 @@
   "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday": {
     "ts": "2026-12-11T14:18:42.048800+00:00",
     "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday"
+  },
+  "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/": {
+    "ts": "2026-12-12T07:31:14.201930+00:00",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers"
+  },
+  "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4": {
+    "ts": "2026-12-12T07:31:14.201951+00:00",
+    "title": "International Police Take Down Chaos Ransomware, Arrest 4"
+  },
+  "https://www.forescout.com/blog/prepare-for-pqc-architect-for-crypto-agility/": {
+    "ts": "2026-12-12T07:31:14.201955+00:00",
+    "title": "Prepare for PQC, Architect for Crypto Agility"
+  },
+  "https://gbhackers.com/rmm-malware-steal-passwords-windows/": {
+    "ts": "2026-12-12T07:31:14.467391+00:00",
+    "title": "Hackers Deploy RMM Malware to Steal Passwords and Bypass MFA on Windows Systems"
+  },
+  "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/": {
+    "ts": "2026-12-12T07:31:14.467415+00:00",
+    "title": "Microsoft Entra gives admins a way to block unwanted identity changes"
+  },
+  "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data": {
+    "ts": "2026-12-12T07:31:14.467419+00:00",
+    "title": "Nestl\u00e9 confirms hackers accessed employee, consumer, and partner data"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/": {
+    "ts": "2026-12-12T07:31:14.729594+00:00",
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX"
+  },
+  "https://moonlock.com/malicious-apps-on-the-app-store": {
+    "ts": "2026-12-12T07:31:14.994274+00:00",
+    "title": "Malicious iPhone apps slipped past the App Store\u2019s security checks"
+  },
+  "https://www.morphisec.com/blog/your-ai-infrastructure-could-be-compromised-would-your-monitoring-even-know/": {
+    "ts": "2026-12-12T07:31:15.254457+00:00",
+    "title": "Your AI Infrastructure Could Be Compromised. Would Your Monitoring Even Know?"
+  },
+  "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero": {
+    "ts": "2026-12-12T07:31:15.515950+00:00",
+    "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero"
+  },
+  "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html": {
+    "ts": "2026-12-12T07:31:15.750503+00:00",
+    "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx"
+  },
+  "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/": {
+    "ts": "2026-12-12T07:31:16.013092+00:00",
+    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban"
+  },
+  "https://socradar.io/blog/socradar-halo-integration/": {
+    "ts": "2026-12-12T07:31:16.274511+00:00",
+    "title": "SOCRadar Halo Integration: Turn Alarms Into HaloPSA and HaloITSM Tickets"
+  },
+  "https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities": {
+    "ts": "2026-12-12T07:31:16.538190+00:00",
+    "title": "NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
+    "ts": "2026-12-12T07:31:16.799964+00:00",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228": {
+    "ts": "2026-12-12T07:31:16.799986+00:00",
+    "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models"
+  },
+  "https://threatmon.io/stormcheck-card-checker-breach/": {
+    "ts": "2026-12-12T07:31:16.799989+00:00",
+    "title": "Stolen Twice: Inside the Attack on the Stormcheck Card Checker"
+  },
+  "https://threats.wiz.io/all-incidents/romcom-exploiting-word-vulnerability-in-campaign-targeting-government-entities": {
+    "ts": "2026-12-12T07:31:17.059496+00:00",
+    "title": "RomCom exploiting Word vulnerability in campaign targeting government entities (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/": {
+    "ts": "2026-12-12T07:31:17.059518+00:00",
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys": {
+    "ts": "2026-12-12T07:31:17.059521+00:00",
+    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys"
+  },
+  "https://gbhackers.com/ryanair-data-breach/": {
+    "ts": "2026-12-12T07:31:17.300438+00:00",
+    "title": "Ryanair Data Breach Exposes Personal and Booking Details of 500,000 Passengers"
+  },
+  "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/": {
+    "ts": "2026-12-12T07:31:17.563397+00:00",
+    "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes"
+  },
+  "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks": {
+    "ts": "2026-12-12T07:31:17.828208+00:00",
+    "title": "Hackers reportedly breached two Pentagon networks"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": {
+    "ts": "2026-12-12T07:31:18.091662+00:00",
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
+  },
+  "https://moonlock.com/ai-powered-cyberattack-doordash": {
+    "ts": "2026-12-12T07:31:18.332170+00:00",
+    "title": "Hackers used AI to steal user information from DoorDash"
+  },
+  "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure": {
+    "ts": "2026-12-12T07:31:18.332191+00:00",
+    "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure"
+  },
+  "https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html": {
+    "ts": "2026-12-12T07:31:18.597799+00:00",
+    "title": "Operation Checkmate Disrupts Chaos Ransomware Network Linked to 670 Victims"
+  },
+  "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/": {
+    "ts": "2026-12-12T07:31:18.597818+00:00",
+    "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?"
+  },
+  "https://socradar.io/blog/us-government-exploitation-nemesiis-cve-2026-142748/": {
+    "ts": "2026-12-12T07:31:18.861677+00:00",
+    "title": "U.S. Government Hit by NemesIIS (CVE-2026-142748) Hours After PoC"
+  },
+  "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html": {
+    "ts": "2026-12-12T07:31:18.861699+00:00",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack"
   }
 }
