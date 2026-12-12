@@ -1,4 +1,40 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_windows",
+      "title": "Lattice loader uses Deno to deliver RATs to Windows PCs",
+      "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs"
+    },
+    {
+      "category": "malware_windows",
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Diicot Campaign Targeting Exposed SSH (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/diicot-campaign-targeting-exposed-ssh"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Emperador Ransomware Attack Spills From One Company to Another",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Hackers Weaponize ARTEX AI Framework to Breach Organizations in Under 4 Minutes",
+      "url": "https://gbhackers.com/weaponize-artex-ai-framework/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+    },
+    {
+      "category": "new_technique",
+      "title": "CVE-2026-105519: Microsoft Patches Exploited IIS Zero-Day",
+      "url": "https://socradar.io/blog/cve-2026-105519-iis-zero-day-out-of-band-update/"
+    }
+  ],
   "last_sent_date": "2026-12-12"
 }
