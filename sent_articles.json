@@ -1,160 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/tfg-london-cyberattack-disrupts-systems-at-hobbs-and-whistles-retailers/": {
-    "ts": "2026-10-14T00:59:12.265205+00:00",
-    "title": "TFG London cyberattack disrupts systems at Hobbs and Whistles retailers"
-  },
-  "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-engineer-arrested-for-allegedly-planting-spy-device-in-office/": {
-    "ts": "2026-10-14T01:00:44.600593+00:00",
-    "title": "OpenAI engineer arrested for allegedly planting spy device in office"
-  },
-  "https://www.darkreading.com/vulnerabilities-threats/zero-days-microsoft-october-patch-tuesday": {
-    "ts": "2026-10-14T01:00:44.600609+00:00",
-    "title": "Zero-Days Lurk in Microsoft's Overgrown October Patch Tuesday"
-  },
-  "https://www.helpnetsecurity.com/2026/10/13/cybersecurity-ai-safety-red-lines/": {
-    "ts": "2026-10-14T01:00:44.600613+00:00",
-    "title": "Be a good AI ancestor: Cybersecurity already gave us the playbook"
-  },
-  "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/": {
-    "ts": "2026-10-14T01:00:44.600617+00:00",
-    "title": "Microsoft Patches More Than 1,400 Security Flaws"
-  },
-  "https://unit42.paloaltonetworks.com/noise-inside-network-third-party-risk/": {
-    "ts": "2026-10-14T01:00:44.600620+00:00",
-    "title": "The Noise Inside the Network: How an Unsophisticated Attack Exposed a Third-Party Risk"
-  },
-  "https://www.rapid7.com/blog/post/em-patch-tuesday-october-2026": {
-    "ts": "2026-10-14T01:00:44.600623+00:00",
-    "title": "Patch Tuesday - October 2026"
-  },
-  "https://www.securityweek.com/employee-arrested-after-listening-device-found-in-openai-conference-room-fbi-and-the-company-say/": {
-    "ts": "2026-10-14T01:00:44.600626+00:00",
-    "title": "Employee Arrested After Listening Device Found in OpenAI Conference Room, FBI and the Company Say"
-  },
-  "https://thehackernews.com/2026/10/sap-discloses-critical-cvss-10-flaw-in.html": {
-    "ts": "2026-10-14T01:00:44.600630+00:00",
-    "title": "SAP Discloses Critical CVSS 10 Flaw in Cloud SDK for Python Allowing OAuth2 Credential Theft"
-  },
-  "https://www.theregister.com/cyber-crime/2026/10/13/owner-of-fashion-brands-hobbs-and-whistles-joins-autumn-pwned-collection/5302752": {
-    "ts": "2026-10-14T01:00:44.600632+00:00",
-    "title": "Owner of fashion brands Hobbs and Whistles joins autumn pwned collection"
-  },
-  "https://www.bleepingcomputer.com/news/security/ghostscript-flaw-lets-hackers-hijack-servers-via-pdf-uploads/": {
-    "ts": "2026-10-14T01:00:44.600635+00:00",
-    "title": "Ghostscript flaw lets hackers hijack servers via PDF uploads"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/north-korea-phishes-ukrainians-war-intel": {
-    "ts": "2026-10-14T01:00:44.673558+00:00",
-    "title": "North Korea Phishes Ukrainians for War Intel"
-  },
-  "https://www.securityweek.com/meta-says-hackers-took-code-personal-data-of-1500-in-github-breach/": {
-    "ts": "2026-10-14T01:00:44.716723+00:00",
-    "title": "Meta Says Hackers Took Code, Personal Data of 1,500 in GitHub Breach"
-  },
-  "https://thehackernews.com/2026/10/github-tightens-npm-publishing-after.html": {
-    "ts": "2026-10-14T01:00:44.760103+00:00",
-    "title": "GitHub Tightens npm Publishing After Flaw Left 1,500+ Packages Vulnerable to Hijacking"
-  },
-  "https://www.bleepingcomputer.com/news/security/anthropic-warns-self-replicating-ai-could-spread-to-your-smart-devices/": {
-    "ts": "2026-10-14T01:00:44.803502+00:00",
-    "title": "Anthropic warns self-replicating AI could spread to your smart devices"
-  },
-  "https://www.darkreading.com/perimeter/anthropic-ingredients-future-ai-worms": {
-    "ts": "2026-10-14T01:00:44.846595+00:00",
-    "title": "Anthropic Finds Ingredients for Future AI Worms"
-  },
-  "https://www.securityweek.com/ai-turns-familiar-cyberattacks-into-a-race-against-time/": {
-    "ts": "2026-10-14T01:00:44.846604+00:00",
-    "title": "AI Turns Familiar Cyberattacks Into a Race Against Time"
-  },
-  "https://thehackernews.com/2026/10/lg-smart-tvs-vulnerable-to-pre-auth.html": {
-    "ts": "2026-10-14T01:00:44.888083+00:00",
-    "title": "LG Smart TVs Vulnerable to Pre-Auth Root Takeover From Local Network"
-  },
-  "https://www.bleepingcomputer.com/news/security/uk-housing-ombudsman-service-investigates-security-incident/": {
-    "ts": "2026-10-14T01:00:44.888096+00:00",
-    "title": "UK Housing Ombudsman Service investigates 'security incident'"
-  },
-  "https://www.securityweek.com/86-million-crypto-heist-linked-to-ledger-signer-hardware-implant/": {
-    "ts": "2026-10-14T01:00:44.934722+00:00",
-    "title": "$86 Million Crypto Heist Linked to Ledger Signer Hardware Implant"
-  },
-  "https://thehackernews.com/2026/10/product-walkthrough-bitdefender-ai.html": {
-    "ts": "2026-10-14T01:00:44.934736+00:00",
-    "title": "Product Walkthrough: Bitdefender AI Visibility and Control"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5127648-and-kb5126653-cumulative-updates-released/": {
-    "ts": "2026-10-14T01:00:44.980108+00:00",
-    "title": "Windows 11 KB5127648 & KB5126653 cumulative updates released"
-  },
-  "https://www.securityweek.com/cyberattack-prompts-ahold-delhaize-to-disconnect-systems/": {
-    "ts": "2026-10-14T01:00:45.024118+00:00",
-    "title": "Cyberattack Prompts Grocery Giant Ahold Delhaize to Disconnect Systems"
-  },
-  "https://thehackernews.com/2026/10/attackers-heat-french-supermarket.html": {
-    "ts": "2026-10-14T01:00:45.067299+00:00",
-    "title": "Attackers Heat French Supermarket Fridges Up to 50\u00b0C by Hijacking Danfoss Controllers"
-  },
-  "https://thehackernews.com/2026/10/two-critical-marklogic-flaws-could-give.html": {
-    "ts": "2026-10-14T01:00:45.110979+00:00",
-    "title": "Two Critical MarkLogic Flaws Could Give Delegated Managers Persistent Admin Control"
-  },
-  "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-connect-secure-zero-day-exploited-in-attacks/": {
-    "ts": "2026-10-14T01:00:45.155277+00:00",
-    "title": "Ivanti warns of Connect Secure zero-day exploited in attacks"
-  },
-  "https://thehackernews.com/2026/10/gitlab-patches-cvss-100-flaw-that-could.html": {
-    "ts": "2026-10-14T01:00:45.197809+00:00",
-    "title": "GitLab Patches CVSS 10.0 Flaw That Could Let Unauthenticated Users Run Server Code"
-  },
-  "https://asec.ahnlab.com/en/95812/": {
-    "ts": "2026-10-14T06:02:01.608386+00:00",
-    "title": "Q3 2026 Statistical Report on Malware Targeting Windows Web Servers"
-  },
-  "https://asec.ahnlab.com/en/95808/": {
-    "ts": "2026-10-14T06:02:41.141563+00:00",
-    "title": "Statistical Report on Malware Targeting Linux SSH Servers in the Third Quarter of 2026"
-  },
-  "https://www.darkreading.com/cybersecurity-analytics/ransomware-gangs-physical-threats-family-stalking": {
-    "ts": "2026-10-14T06:02:41.141614+00:00",
-    "title": "Ransomware Gangs Embrace Physical Threats, Family Stalking?"
-  },
-  "https://www.helpnetsecurity.com/2026/10/14/kunal-modasiya-qualys-vulnerability-remediation/": {
-    "ts": "2026-10-14T06:02:41.141619+00:00",
-    "title": "Patching and preventing issues: What are the lessons you can learn?"
-  },
-  "https://securityaffairs.com/200910/malware/how-a-leaked-builder-of-xworm-turned-a-remote-access-trojan-into-a-surveillance-kit.html": {
-    "ts": "2026-10-14T06:02:41.185210+00:00",
-    "title": "How a leaked builder of XWorm turned a remote access trojan into a surveillance kit"
-  },
-  "https://thehackernews.com/2026/10/microsoft-patches-record-1413-flaws.html": {
-    "ts": "2026-10-14T06:02:41.185222+00:00",
-    "title": "Microsoft Patches Record 1,413 Flaws, Including Exploited Windows Shell Bug"
-  },
-  "https://www.theregister.com/cyber-crime/2026/10/14/ransomware-gets-personal-we-know-where-you-are-kind-of-stuff/5302939": {
-    "ts": "2026-10-14T06:02:41.231273+00:00",
-    "title": "Ransomware gets personal: 'We-know-where-you-are kind of stuff'"
-  },
-  "https://asec.ahnlab.com/en/95809/": {
-    "ts": "2026-10-14T06:02:41.275525+00:00",
-    "title": "Q3 2026 Statistical Report on Malware Targeting Windows Database Servers"
-  },
-  "https://www.helpnetsecurity.com/2026/10/14/meshery-open-source-cloud-native-manager-kubernetes/": {
-    "ts": "2026-10-14T06:02:41.318276+00:00",
-    "title": "Meshery: Open-source cloud-native manager for Kubernetes"
-  },
-  "https://thehackernews.com/2026/10/openai-employee-arrested-for-allegedly.html": {
-    "ts": "2026-10-14T06:02:41.361456+00:00",
-    "title": "OpenAI Employee Arrested for Allegedly Planting Hidden Recorder in Executive Conference Room"
-  },
-  "https://www.helpnetsecurity.com/2026/10/14/ciso-ai-agent-insider-risk/": {
-    "ts": "2026-10-14T06:02:41.403056+00:00",
-    "title": "Most companies count AI agents as insiders, and CISOs worry about their own liability"
-  },
-  "https://www.helpnetsecurity.com/2026/10/14/google-chrome-vulnerability-rewards-program-updates/": {
-    "ts": "2026-10-14T06:02:41.403066+00:00",
-    "title": "Google quadruples Chrome bug bounty base pay, offers up to $20,000 for sandbox escapes"
-  },
   "https://asec.ahnlab.com/en/95845/": {
     "ts": "2026-10-14T12:46:53.226928+00:00",
     "title": "The Threat of AI-Driven Autonomous Penetration Testing, as Examined by ARTEX"
@@ -20698,5 +20542,121 @@
   "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
     "ts": "2026-12-12T23:52:23.161827+00:00",
     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
+  },
+  "https://threats.wiz.io/all-incidents/from-wso2-rce-to-ssh-lateral-movement": {
+    "ts": "2026-12-13T12:29:47.459973+00:00",
+    "title": "From WSO2 RCE to SSH lateral movement (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": {
+    "ts": "2026-12-13T12:29:44.641594+00:00",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses": {
+    "ts": "2026-12-13T12:29:44.641612+00:00",
+    "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses"
+  },
+  "https://gbhackers.com/deploy-shadowwraith-and-frostystash-malware/": {
+    "ts": "2026-12-13T12:29:44.907647+00:00",
+    "title": "Russian Hackers Deploy ShadowWraith and FrostyStash Malware to Maintain Covert Access to Windows Systems"
+  },
+  "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/": {
+    "ts": "2026-12-13T12:29:44.907669+00:00",
+    "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached"
+  },
+  "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it": {
+    "ts": "2026-12-13T12:29:45.168896+00:00",
+    "title": "New Mac malware hides your browser from you while hackers use it"
+  },
+  "https://www.recordedfuture.com/blog/september-2026-cve-landscape": {
+    "ts": "2026-12-13T12:29:45.471650+00:00",
+    "title": "September 2026 CVE Landscape"
+  },
+  "https://rewterz.com/threat-advisory/ai-powered-attack-campaign-exploits-react2shell-to-steal-cloud-credentials": {
+    "ts": "2026-12-13T12:29:45.711056+00:00",
+    "title": "AI-Powered Attack Campaign Exploits React2Shell to Steal Cloud Credentials"
+  },
+  "https://securityaffairs.com/205392/security/security-affairs-newsletter-round-608-by-pierluigi-paganini-international-edition.html": {
+    "ts": "2026-12-13T12:29:45.711076+00:00",
+    "title": "Security Affairs newsletter Round 608 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
+  },
+  "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/": {
+    "ts": "2026-12-13T12:29:45.975273+00:00",
+    "title": "Authorities Dismantle Chaos Ransomware Infrastructure"
+  },
+  "https://socradar.io/blog/fortimanager-cve-2026-147577-pan-os-cve-2026-0342-exploited/": {
+    "ts": "2026-12-13T12:29:46.215086+00:00",
+    "title": "FortiManager CVE-2026-147577 and PAN-OS CVE-2026-0342 Under Attack"
+  },
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
+    "ts": "2026-12-13T12:29:46.477024+00:00",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
+  },
+  "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189": {
+    "ts": "2026-12-13T12:29:46.716099+00:00",
+    "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules"
+  },
+  "https://threatmon.io/ransomware-2026-report-november/": {
+    "ts": "2026-12-13T12:29:46.979615+00:00",
+    "title": "Ransomware 2026 Report November"
+  },
+  "https://www.volexity.com/blog/2026/10/13/a-series-of-unauthenticated-events-chained-exploitation-of-ivanti-connect-secure-zero-days/": {
+    "ts": "2026-12-13T12:29:47.220078+00:00",
+    "title": "A Series of Unauthenticated Events: Chained Exploitation of Ivanti Connect Secure Zero-Days"
+  },
+  "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/": {
+    "ts": "2026-12-13T12:29:47.459991+00:00",
+    "title": "Czech government shuts down IT systems to contain cyberattack"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images": {
+    "ts": "2026-12-13T12:29:47.699738+00:00",
+    "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images"
+  },
+  "https://gbhackers.com/coba-malware-microsoft-signed-dlls/": {
+    "ts": "2026-12-13T12:29:47.961199+00:00",
+    "title": "New COBA Malware Hides Inside Microsoft-Signed DLLs to Target Ukrainian Government and Defense Organizations"
+  },
+  "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/": {
+    "ts": "2026-12-13T12:29:47.961220+00:00",
+    "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents"
+  },
+  "https://www.recordedfuture.com/blog/malware-indicators-of-compromise": {
+    "ts": "2026-12-13T12:29:47.961223+00:00",
+    "title": "Malware Indicators of Compromise (IoCs) | Recorded Future"
+  },
+  "https://securityaffairs.com/205379/hacking/czech-interior-ministry-shuts-down-systems-after-serious-cyberattack.html": {
+    "ts": "2026-12-13T12:29:48.222210+00:00",
+    "title": "Czech Interior Ministry shuts down systems after serious cyberattack"
+  },
+  "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/": {
+    "ts": "2026-12-13T12:29:48.463832+00:00",
+    "title": "Avant Data Breach Impacts Close to 11 Million People"
+  },
+  "https://socradar.io/blog/iis2bleed-cve-2026-145705-http-sys-iis-machinekey-leak/": {
+    "ts": "2026-12-13T12:29:48.728022+00:00",
+    "title": "IIS2Bleed (CVE-2026-145705) Leaks IIS machineKeys, Opens Path to RCE"
+  },
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
+    "ts": "2026-12-13T12:29:48.967839+00:00",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
+  },
+  "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143": {
+    "ts": "2026-12-13T12:29:49.231639+00:00",
+    "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals"
+  },
+  "https://threatmon.io/the-karte-breach-exposed-keys-for-754-companies-which-vendors-hold-yours/": {
+    "ts": "2026-12-13T12:29:49.231662+00:00",
+    "title": "The KARTE Breach Exposed Keys for 754 Companies. Which Vendors Hold Yours?"
+  },
+  "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
+    "ts": "2026-12-13T12:29:49.231665+00:00",
+    "title": "Unpatched critical orjson Python library flaws allow code execution"
+  },
+  "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months": {
+    "ts": "2026-12-13T12:29:49.495978+00:00",
+    "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months"
+  },
+  "https://gbhackers.com/deloitte-data-breach/": {
+    "ts": "2026-12-13T12:29:49.496001+00:00",
+    "title": "Deloitte Data Breach Exposes Sensitive US Employee Payroll Information"
   }
 }
