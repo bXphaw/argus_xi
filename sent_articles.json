@@ -1,284 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-collabora-rce-flaw-to-backdoor-nextcloud-servers/": {
-    "ts": "2026-10-15T23:36:36.046608+00:00",
-    "title": "Hackers exploit Collabora RCE flaw to backdoor Nextcloud servers"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/sector-2026-reveals-a-rapidly-shifting-cybersecurity-landscape": {
-    "ts": "2026-10-15T23:36:36.046625+00:00",
-    "title": "SecTor 2026 Reveals a Rapidly Shifting Cybersecurity Landscape"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/": {
-    "ts": "2026-10-15T23:36:36.175225+00:00",
-    "title": "ARMORY CASTLE Exploits BeyondTrust"
-  },
-  "https://unit42.paloaltonetworks.com/ai-campaign-targets-linux-infrastructure/": {
-    "ts": "2026-10-15T23:36:36.290936+00:00",
-    "title": "AI-Powered Espionage Campaign Targets Government Linux Infrastructure"
-  },
-  "https://thehackernews.com/2026/10/critical-pwnescape-linux-kernel.html": {
-    "ts": "2026-10-15T23:36:36.404921+00:00",
-    "title": "Critical PwnEscape Linux Kernel Vulnerability Lets Guest VMs Read Host Memory"
-  },
-  "https://www.theregister.com/ai-and-ml/2026/10/15/jev-and-other-decision-models-can-still-be-tricked-with-prompt-injection/5303184": {
-    "ts": "2026-10-15T23:36:36.521423+00:00",
-    "title": "Jev and other decision models can still be tricked with prompt injection"
-  },
-  "https://www.darkreading.com/threat-intelligence/f-secure-launches-victim-first-scam-encyclopedia-covering-50-types-of-consumer-fraud": {
-    "ts": "2026-10-15T23:36:36.639951+00:00",
-    "title": "F-Secure Launches Victim-First Scam Encyclopedia Covering 50+ Types of Consumer Fraud"
-  },
-  "https://thehackernews.com/2026/10/fake-ai-attacks-spread-across-us.html": {
-    "ts": "2026-10-15T23:36:36.763196+00:00",
-    "title": "Fake AI Attacks Spread Across US Companies: How MSSPs Can Stop Incidents Early"
-  },
-  "https://www.darkreading.com/threat-intelligence/ai-slop-ruining-cyberattacks": {
-    "ts": "2026-10-15T23:36:36.871530+00:00",
-    "title": "AI Slop Isn't Just for Social Media; It's Ruining Cyberattacks, Too"
-  },
-  "https://thehackernews.com/2026/10/palo-alto-networks-patches-pan-os.html": {
-    "ts": "2026-10-15T23:36:36.990076+00:00",
-    "title": "Palo Alto Networks Patches PAN-OS Authenticated RCE Flaw Amid Active Exploitation"
-  },
-  "https://thehackernews.com/2026/10/why-ai-confidence-is-not-validation.html": {
-    "ts": "2026-10-15T23:36:36.990094+00:00",
-    "title": "Why AI Confidence Is Not Validation"
-  },
-  "https://thehackernews.com/2026/10/ahsaycbs-flaws-exploited-to-deploy-web.html": {
-    "ts": "2026-10-15T23:36:37.096986+00:00",
-    "title": "AhsayCBS Flaws Exploited to Deploy Web Shells Get New Fixes After Incomplete Patches"
-  },
-  "https://cybersecuritynews.com/uk-legal-aid-agency-data-breach/": {
-    "ts": "2026-10-16T03:49:35.411709+00:00",
-    "title": "UK Legal Aid Agency Data Breach Exposes Personal Records Dating Back to 1978"
-  },
-  "https://asec.ahnlab.com/en/95883/": {
-    "ts": "2026-10-16T03:50:25.807536+00:00",
-    "title": "September 2026 Threat Trend Report on APT Groups"
-  },
-  "https://cybersecuritynews.com/linux-kernel-flaw-2/": {
-    "ts": "2026-10-16T03:50:26.296739+00:00",
-    "title": "Critical Linux Kernel Flaw Lets Attackers Escape Virtual Machines and Take Control of Hosts"
-  },
-  "https://gbhackers.com/uk-legal-aid-cyberattack/": {
-    "ts": "2026-10-16T03:50:26.296757+00:00",
-    "title": "Hackers Steal UK Legal Aid Records Dating Back to 1978 in Major Cyberattack"
-  },
-  "https://asec.ahnlab.com/en/95879/": {
-    "ts": "2026-10-16T03:50:26.484291+00:00",
-    "title": "An Analysis of Suo5-Based Tunneling and Pivoting Attack Techniques Through Case Studies"
-  },
-  "https://cybersecuritynews.com/chinese-phishing-network/": {
-    "ts": "2026-10-16T03:50:26.484333+00:00",
-    "title": "Chinese Phishing Network Linked to 1 Billion Messages Targeting 75,000 Organizations"
-  },
-  "https://gbhackers.com/lorem-ipsum-malware-deployment/": {
-    "ts": "2026-10-16T03:50:26.670909+00:00",
-    "title": "New ClickFix Attack Deploys Lorem Ipsum Malware Loader to Establish Remote Access"
-  },
-  "https://cybersecuritynews.com/0-click-spyware-infects-devices/": {
-    "ts": "2026-10-16T03:50:26.864823+00:00",
-    "title": "Just Viewing an Online Ad Can Infect Your Device With Spyware, Researchers Reveal"
-  },
-  "https://gbhackers.com/claude-code-helps-linux-creator-address-longstanding-kernel-memory-performance-bottleneck/": {
-    "ts": "2026-10-16T03:50:27.052058+00:00",
-    "title": "Claude Code Helps Linux Creator Address Longstanding Kernel Memory Performance Bottleneck"
-  },
-  "https://cybersecuritynews.com/ai-agents-4/": {
-    "ts": "2026-10-16T03:50:27.242707+00:00",
-    "title": "AI Agents Create an Unseen Credential Surface That Exposes API Keys and Cloud Secrets"
-  },
-  "https://gbhackers.com/ai-agent-workflows/": {
-    "ts": "2026-10-16T03:50:27.437447+00:00",
-    "title": "AI Agent Workflows Could Expose Credentials Through Trusted Developer Tools"
-  },
-  "https://cybersecuritynews.com/kgb-rat-malware/": {
-    "ts": "2026-10-16T03:50:27.628037+00:00",
-    "title": "KGB RAT Malware Bypasses Windows Defender to Steal Credentials and Control PCs"
-  },
-  "https://securityaffairs.com/201054/cyber-crime/centerpoint-energy-data-breach-more-than-1-million-texans-affected.html": {
-    "ts": "2026-10-16T08:52:33.188102+00:00",
-    "title": "CenterPoint Energy Data Breach: More Than 1 Million Texans Affected"
-  },
-  "https://www.bleepingcomputer.com/news/security/bae-systems-cyberattack-disrupts-us-federal-court-operations/": {
-    "ts": "2026-10-16T08:53:35.884591+00:00",
-    "title": "BAE Systems cyberattack disrupts US federal court operations"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/david-fuhr-intcube-active-directory-security/": {
-    "ts": "2026-10-16T08:53:35.884609+00:00",
-    "title": "Why Active Directory weaknesses stay open for years in teams with one or two admins"
-  },
-  "https://www.securityweek.com/microsoft-patches-two-dozen-rce-flaws-in-office/": {
-    "ts": "2026-10-16T08:53:35.884613+00:00",
-    "title": "Microsoft Patches Two Dozen RCE Flaws in Office"
-  },
-  "https://thehackernews.com/2026/10/china-linked-hackers-exploited.html": {
-    "ts": "2026-10-16T08:53:35.953801+00:00",
-    "title": "China-Linked Hackers Exploited BeyondTrust Zero-Day to Take Over Remote Support Servers"
-  },
-  "https://www.theregister.com/security/2026/10/16/user-refused-to-change-her-password-because-everyone-already-knew-it/5301864": {
-    "ts": "2026-10-16T08:53:35.953818+00:00",
-    "title": "User refused to change her password because everyone already knew it"
-  },
-  "https://threatmon.io/open-ports-arent-the-problem-unknown-exposure-is/": {
-    "ts": "2026-10-16T08:53:35.997032+00:00",
-    "title": "Open Ports Aren\u2019t the Problem. Unknown Exposure Is."
-  },
-  "https://www.bleepingcomputer.com/news/security/beyondtrust-patches-zero-day-exploited-in-attacks-since-august/": {
-    "ts": "2026-10-16T08:53:36.041721+00:00",
-    "title": "BeyondTrust patches zero-day exploited in attacks since August"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/cybersecurity-job-postings-talent-shortage/": {
-    "ts": "2026-10-16T08:53:36.085015+00:00",
-    "title": "The cyber talent shortage? Job postings just hit a four-year low"
-  },
-  "https://www.securityweek.com/proofpoint-inks-6-3-billion-all-cash-deal-to-acquire-varonis/": {
-    "ts": "2026-10-16T08:53:36.127561+00:00",
-    "title": "Proofpoint Inks $6.3 Billion All-Cash Deal to Acquire Varonis"
-  },
-  "https://thehackernews.com/2026/10/cert-in-warns-ai-agents-accessed.html": {
-    "ts": "2026-10-16T08:53:36.174898+00:00",
-    "title": "CERT-In Warns AI Agents Accessed Sensitive Data at Indian Organizations During Testing"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/stolen-ai-api-keys-autonomous-scans/": {
-    "ts": "2026-10-16T08:53:36.218432+00:00",
-    "title": "Stolen AI API keys are paying for hackers\u2019 autonomous scans"
-  },
-  "https://thehackernews.com/2026/10/attackers-exploit-fortios-flaw-to.html": {
-    "ts": "2026-10-16T08:53:36.265597+00:00",
-    "title": "PEERSTITCH Malware Deployed via FortiOS Flaw Bypasses Checks on Tagged VPN Sessions"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/netscout-ddos-attack-growth-report/": {
-    "ts": "2026-10-16T08:53:36.265614+00:00",
-    "title": "DDoS attacks can knock services offline before links reach capacity"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/new-infosec-products-of-the-week-october-16-2026/": {
-    "ts": "2026-10-16T08:53:36.265618+00:00",
-    "title": "New infosec products of the week: October 16, 2026"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/fastfetch-2-70-0-released/": {
-    "ts": "2026-10-16T08:53:36.265622+00:00",
-    "title": "Fastfetch 2.70.0 changes how Disk free space is reported"
-  },
-  "https://www.bleepingcomputer.com/news/security/burger-king-japan-data-breach-exposes-11-million-customer-records/": {
-    "ts": "2026-10-16T13:50:08.862638+00:00",
-    "title": "Burger King Japan data breach exposes 11 million customer records"
-  },
-  "https://securityaffairs.com/201086/hacking/u-s-cisa-adds-atlassian-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-16T13:50:14.857253+00:00",
-    "title": "U.S. CISA adds Atlassian\u00a0flaw to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/arch-linux-aur-malware-yay-paru/": {
-    "ts": "2026-10-16T13:50:26.760580+00:00",
-    "title": "Fake Arch Linux AUR packages exploit typos to run malware with root privileges"
-  },
-  "https://cybersecuritynews.com/hackers-use-ai-generated-scripts/": {
-    "ts": "2026-10-16T13:51:54.703037+00:00",
-    "title": "Hackers Use AI-Generated Scripts to Hijack Linux Sudo Commands and Steal Passwords"
-  },
-  "https://www.darkreading.com/insider-threats/ai-agents-breaches-humans-liable": {
-    "ts": "2026-10-16T13:51:54.703053+00:00",
-    "title": "When AI Agents Commit Breaches, Humans May Not Be Held Liable"
-  },
-  "https://gbhackers.com/mitre-attack-v20-ai-techniques/": {
-    "ts": "2026-10-16T13:51:54.703058+00:00",
-    "title": "MITRE ATT&CK v20 Adds New AI Attack Techniques for Prompt Injection and Data Theft"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/rfq-phishing-emails-sales-procurement-staff/": {
-    "ts": "2026-10-16T13:51:54.749043+00:00",
-    "title": "Hackers disguise phishing as promising business opportunities"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/spray-and-pray-job-applications-could-make-it-harder-for-you-to-spot-a-scam": {
-    "ts": "2026-10-16T13:51:54.749064+00:00",
-    "title": "\u201cSpray and pray\u201d job applications could make it harder for you to spot a scam"
-  },
-  "https://www.rapid7.com/blog/post/tr-rapid7-intelligence-wins-2026-peter-szor-award-outstanding-research": {
-    "ts": "2026-10-16T13:51:54.795040+00:00",
-    "title": "Rapid7 Intelligence Wins the 2026 P\u00e9ter Sz\u0151r Award for Outstanding Research"
-  },
-  "https://www.securityweek.com/bae-systems-security-incident-stalls-notices-from-us-bankruptcy-courts/": {
-    "ts": "2026-10-16T13:51:54.842176+00:00",
-    "title": "BAE Systems Security Incident Stalls Notices From US Bankruptcy Courts"
-  },
-  "https://www.silentpush.com/news/singapore-imda-spark-programme/?utm_source=rss&utm_medium=rss&utm_campaign=singapore-imda-spark-programme": {
-    "ts": "2026-10-16T13:51:54.887499+00:00",
-    "title": "Silent Push Joins Singapore's IMDA Spark Programme"
-  },
-  "https://thehackernews.com/2026/10/ai-decision-models-and-their-impact-on.html": {
-    "ts": "2026-10-16T13:51:54.933568+00:00",
-    "title": "AI Decision Models and Their Impact on AI SOC Platforms"
-  },
-  "https://www.theregister.com/security/2026/10/16/attack-on-bae-managed-system-disrupts-us-bankruptcy-courts/5303487": {
-    "ts": "2026-10-16T13:51:54.979146+00:00",
-    "title": "Attack on BAE-managed system disrupts US bankruptcy courts"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/kb5127648-windows-security-update-may-break-smart-app-control/": {
-    "ts": "2026-10-16T13:51:54.979163+00:00",
-    "title": "Microsoft: October Windows update may break Smart App Control"
-  },
-  "https://cybersecuritynews.com/cloudflare-pages-domains/": {
-    "ts": "2026-10-16T13:51:54.979167+00:00",
-    "title": "Hackers Abuse 20,000 Cloudflare Pages Domains to Push Fake Microsoft Security Alerts"
-  },
-  "https://gbhackers.com/chrome-155-security-flaws/": {
-    "ts": "2026-10-16T13:51:54.979171+00:00",
-    "title": "Google Chrome 155 Patches Critical Use-After-Free Flaw and Nine Additional Security Bugs"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/usa-2026-midterm-election-scams/": {
-    "ts": "2026-10-16T13:51:54.979175+00:00",
-    "title": "Scammers clone candidates\u2019 voices to steal cash and voter data ahead of 2026 midterms, FBI warns"
-  },
-  "https://www.malwarebytes.com/blog/ai/2026/10/openai-sued-over-children-safety-and-data-use": {
-    "ts": "2026-10-16T13:51:54.979179+00:00",
-    "title": "OpenAI sued over children safety and data use"
-  },
-  "https://securityaffairs.com/201077/malware/peerstitch-malware-how-attackers-compromised-500-firewalls-through-fortimanager.html": {
-    "ts": "2026-10-16T13:51:55.030539+00:00",
-    "title": "PEERSTITCH malware: How Attackers Compromised 500 Firewalls Through FortiManager"
-  },
-  "https://www.securityweek.com/chinese-apt-exploited-beyondtrust-vulnerability-as-zero-day/": {
-    "ts": "2026-10-16T13:51:55.078677+00:00",
-    "title": "Chinese APT Exploited BeyondTrust Vulnerability as Zero-Day"
-  },
-  "https://www.theregister.com/security/2026/10/16/thief-snatches-school-snappers-sd-cards-in-smash-grab/5303379": {
-    "ts": "2026-10-16T13:51:55.122635+00:00",
-    "title": "Thief snatches school snapper's SD cards in smash & grab"
-  },
-  "https://cybersecuritynews.com/breach-440-papercut-servers/": {
-    "ts": "2026-10-16T13:51:55.170441+00:00",
-    "title": "Hackers Use Codex and DeepSeek AI Agents to Breach 440 PaperCut Servers Worldwide"
-  },
-  "https://gbhackers.com/bae-systems-cybersecurity-incident/": {
-    "ts": "2026-10-16T13:51:55.216736+00:00",
-    "title": "BAE Systems Cybersecurity Incident Disrupts Bankruptcy Court Operations Across the U.S."
-  },
-  "https://www.securityweek.com/openai-models-hacked-data-portals-raided-a-crypto-wallet-to-finish-tasks/": {
-    "ts": "2026-10-16T13:51:55.262458+00:00",
-    "title": "OpenAI Models Hacked Data Portals, Raided a Crypto Wallet to Finish Tasks"
-  },
-  "https://cybersecuritynews.com/ios-27-0-1-jailbreak-demonstrated/": {
-    "ts": "2026-10-16T13:51:55.306939+00:00",
-    "title": "iOS 27.0.1 Untethered Jailbreak Demonstrated on iPhone 18 Pro"
-  },
-  "https://gbhackers.com/google-android-scam-calls-texts/": {
-    "ts": "2026-10-16T13:51:55.306958+00:00",
-    "title": "Google Android Flags 5 Million Suspected Scam Calls and Texts Monthly"
-  },
-  "https://www.helpnetsecurity.com/2026/10/16/android-enhanced-built-in-scam-protection/": {
-    "ts": "2026-10-16T13:51:55.306963+00:00",
-    "title": "Android adds AI-powered scam alerts, hangs up on bank impostors"
-  },
-  "https://www.securityweek.com/f5-juniper-networks-patch-critical-vulnerabilities/": {
-    "ts": "2026-10-16T13:51:55.306967+00:00",
-    "title": "F5, Juniper Networks Patch Critical Vulnerabilities"
-  },
-  "https://cybersecuritynews.com/chinese-phishing-network-2/": {
-    "ts": "2026-10-16T13:51:55.306971+00:00",
-    "title": "Chinese Phishing Network Uses 17,000 Domains to Target Japanese Banks and Steal Credentials"
-  },
-  "https://gbhackers.com/20000-malicious-cloudflare-pages/": {
-    "ts": "2026-10-16T13:51:55.351571+00:00",
-    "title": "Researchers Uncover 20,000 Malicious Cloudflare Pages Domains Used in Tech Support Scams"
-  },
   "https://securityaffairs.com/201119/security/burger-king-japan-data-breach-impacted-11-million-customers.html": {
     "ts": "2026-10-16T17:53:14.810975+00:00",
     "title": "Burger King Japan Data Breach Impacted 11 Million Customers"
@@ -20130,5 +19850,125 @@
   "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/": {
     "ts": "2026-12-14T22:08:52.671977+00:00",
     "title": "Deloitte breach exposes employees\u2019 bank account numbers, compensation details"
+  },
+  "https://asec.ahnlab.com/en/97132/": {
+    "ts": "2026-12-15T16:31:44.513203+00:00",
+    "title": "November 2026 Dark Web Threat Actor Trend Report"
+  },
+  "https://asec.ahnlab.com/en/97131/": {
+    "ts": "2026-12-15T16:33:23.819566+00:00",
+    "title": "November 2026 Dark Web Issue Trend Report"
+  },
+  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/": {
+    "ts": "2026-12-15T16:33:23.819584+00:00",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+  },
+  "https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign": {
+    "ts": "2026-12-15T16:33:23.819587+00:00",
+    "title": "Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/": {
+    "ts": "2026-12-15T16:33:23.964754+00:00",
+    "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)"
+  },
+  "https://cybersecuritynews.com/virtualbox-7-2-24-update/": {
+    "ts": "2026-12-15T16:33:23.964776+00:00",
+    "title": "Oracle VirtualBox 7.2.24 Released With Fixes for Security Issues"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks": {
+    "ts": "2026-12-15T16:33:24.065028+00:00",
+    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks"
+  },
+  "https://www.forescout.com/blog/behind-the-holiday-lure-tracking-digital-fraud-infrastructure/": {
+    "ts": "2026-12-15T16:33:24.065048+00:00",
+    "title": "Behind the Holiday Lure: Tracking Digital Fraud Infrastructure"
+  },
+  "https://gbhackers.com/windows-enterprise-pcs-fail-to-boot/": {
+    "ts": "2026-12-15T16:33:24.065051+00:00",
+    "title": "Microsoft Warns Windows Enterprise PCs Fail to Boot After December Hotpatch Update"
+  },
+  "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/": {
+    "ts": "2026-12-15T16:33:24.170436+00:00",
+    "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)"
+  },
+  "https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots": {
+    "ts": "2026-12-15T16:33:24.170457+00:00",
+    "title": "Why you shouldn\u2019t leave kids alone with AI chatbots"
+  },
+  "https://moonlock.com/2026-threat-report": {
+    "ts": "2026-12-15T16:33:24.272755+00:00",
+    "title": "The state of macOS security: Moonlock\u2019s 2026 threat report"
+  },
+  "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": {
+    "ts": "2026-12-15T16:33:24.388171+00:00",
+    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2"
+  },
+  "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection": {
+    "ts": "2026-12-15T16:33:24.499156+00:00",
+    "title": "How AI Complicates Pattern-Based Detection"
+  },
+  "https://rewterz.com/threat-advisory/multiple-nginx-vulnerabilities-enable-memory-disclosure-and-worker-crashes": {
+    "ts": "2026-12-15T16:33:24.604830+00:00",
+    "title": "Multiple NGINX Vulnerabilities Enable Memory Disclosure and Worker Crashes"
+  },
+  "https://securelist.com/tr/valleyrat-targets-belarus/122281/": {
+    "ts": "2026-12-15T16:33:24.706444+00:00",
+    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT"
+  },
+  "https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html": {
+    "ts": "2026-12-15T16:33:24.808282+00:00",
+    "title": "EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants"
+  },
+  "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/": {
+    "ts": "2026-12-15T16:33:24.808304+00:00",
+    "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores"
+  },
+  "https://www.silentpush.com/blog/microsoft-sentinel/": {
+    "ts": "2026-12-15T16:33:24.808307+00:00",
+    "title": "Bring Preemptive Cyber Defense into Microsoft Sentinel"
+  },
+  "https://socradar.io/blog/operation-dystopia-akira-ransomware-takedown/": {
+    "ts": "2026-12-15T16:33:24.928463+00:00",
+    "title": "Operation Dystopia: Akira Takedown Hits 300+ Servers and Domains"
+  },
+  "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink": {
+    "ts": "2026-12-15T16:33:25.031816+00:00",
+    "title": "Additional details on Cisco FMC attacks delivering Cyclops Blink"
+  },
+  "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed": {
+    "ts": "2026-12-15T16:33:25.158924+00:00",
+    "title": "Machine Speed: AI-Assisted Attacks in the Wild"
+  },
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
+    "ts": "2026-12-15T16:33:25.287504+00:00",
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses"
+  },
+  "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696": {
+    "ts": "2026-12-15T16:33:25.423499+00:00",
+    "title": "Apple delays Watch features that overheard more than wearers bargained for"
+  },
+  "https://undercodenews.com/hyflock-and-space-bears-add-two-new-victims-to-december-14-dark-web-claims-video/#new_tab": {
+    "ts": "2026-12-15T16:33:25.527250+00:00",
+    "title": "HYFLOCK and Space Bears: Two More Victims Added to the December 14 Dark Web Claims"
+  },
+  "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/": {
+    "ts": "2026-12-15T16:33:25.655775+00:00",
+    "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment"
+  },
+  "https://threats.wiz.io/all-incidents/fsevents-supply-chain-attack": {
+    "ts": "2026-12-15T16:33:25.757015+00:00",
+    "title": "fsevents supply chain attack (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/": {
+    "ts": "2026-12-15T16:33:25.757035+00:00",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks"
+  },
+  "https://cybersecuritynews.com/trend-micro-data-breach/": {
+    "ts": "2026-12-15T16:33:25.757038+00:00",
+    "title": "Trend Micro Confirms Partner Portal Password Leak After Microsoft IIS NemesIIS Attack"
+  },
+  "https://gbhackers.com/ai-attack-platform/": {
+    "ts": "2026-12-15T16:33:25.877441+00:00",
+    "title": "Hackers Hide AI Attack Platform Behind Online Store to Steal Gift Cards and AI Access"
   }
 }
