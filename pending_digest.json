@@ -1,4 +1,40 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_windows",
+      "title": "The files are locked, but where did the ransomware go?",
+      "url": "https://asec.ahnlab.com/en/97153/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
+    },
+    {
+      "category": "new_technique",
+      "title": "Unpatched iPhone flaw \u201cHotd0g\u201d lets apps spy on other apps",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps"
+    },
+    {
+      "category": "new_technique",
+      "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+      "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd"
+    },
+    {
+      "category": "malware_windows",
+      "title": "HashWhisker: A New Windows RAT with 22 Commands",
+      "url": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Patchwork APT Expands Cyber Espionage Campaigns Against Pakistani Organizations \u2013 Active IOCs",
+      "url": "https://rewterz.com/threat-advisory/patchwork-apt-expands-cyber-espionage-campaigns-against-pakistani-organizations-active-iocs"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport",
+      "url": "https://asec.ahnlab.com/en/97144/"
+    }
+  ],
   "last_sent_date": "2026-12-16"
 }
