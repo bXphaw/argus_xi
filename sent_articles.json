@@ -20378,5 +20378,125 @@
   "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290": {
     "ts": "2026-12-17T19:39:12.106898+00:00",
     "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree"
+  },
+  "https://threats.wiz.io/all-incidents/unc3886-campaigns": {
+    "ts": "2026-12-17T23:27:25.134873+00:00",
+    "title": "UNC3886 campaigns (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
+    "ts": "2026-12-17T23:29:02.066504+00:00",
+    "title": "Booking.com warns of third-party breach exposing ID verification data"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": {
+    "ts": "2026-12-17T23:29:02.066524+00:00",
+    "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall"
+  },
+  "https://www.forescout.com/blog/nemesiis-how-forescout-helps-you-find-and-protect-exposed-iis-servers/": {
+    "ts": "2026-12-17T23:29:02.306771+00:00",
+    "title": "NemesIIS: How Forescout Helps You Find and Protect Exposed IIS Servers"
+  },
+  "https://gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/": {
+    "ts": "2026-12-17T23:29:02.306795+00:00",
+    "title": "Sandboxes Keep AI Agents Contained. Rein and E2B Add a Check on What They Do Inside."
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/": {
+    "ts": "2026-12-17T23:29:02.306799+00:00",
+    "title": "CVEs have doubled this year, but the Vulnpocalypse hasn\u2019t arrived"
+  },
+  "https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch": {
+    "ts": "2026-12-17T23:29:02.306802+00:00",
+    "title": "Your private conversation could end up on someone else\u2019s Apple Watch"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/": {
+    "ts": "2026-12-17T23:29:02.553136+00:00",
+    "title": "How Project Hyenas found a missing reference in ksmbd"
+  },
+  "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4": {
+    "ts": "2026-12-17T23:29:02.817486+00:00",
+    "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)"
+  },
+  "https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html": {
+    "ts": "2026-12-17T23:29:02.817507+00:00",
+    "title": "EU Fines TikTok a Record \u20ac1.91 Billion Over Addictive Design"
+  },
+  "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/": {
+    "ts": "2026-12-17T23:29:02.817509+00:00",
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People"
+  },
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
+    "ts": "2026-12-17T23:29:03.057500+00:00",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
+  },
+  "https://threatmon.io/vexy-ransomware-raas-victim-analysis/": {
+    "ts": "2026-12-17T23:29:03.296814+00:00",
+    "title": "Vexy Ransomware: RaaS Model and Victim Analysis"
+  },
+  "https://threats.wiz.io/all-incidents/javascript-injection-via-vulnerable-cms": {
+    "ts": "2026-12-17T23:29:03.559952+00:00",
+    "title": "JavaScript injection via vulnerable CMS (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/": {
+    "ts": "2026-12-17T23:29:03.823031+00:00",
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php"
+  },
+  "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one": {
+    "ts": "2026-12-17T23:29:04.084044+00:00",
+    "title": "What We Missed: Chinese Code Found in Air Force's Platform One"
+  },
+  "https://gbhackers.com/16-malicious-open-vsx-extensions/": {
+    "ts": "2026-12-17T23:29:04.725010+00:00",
+    "title": "16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/": {
+    "ts": "2026-12-17T23:29:04.725030+00:00",
+    "title": "Your build pipeline is someone else\u2019s code: What a CI lockfile fixes and what it leaves to you"
+  },
+  "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes": {
+    "ts": "2026-12-17T23:29:04.725033+00:00",
+    "title": "Inside the AI deepfake tool that turns your photos into nudes"
+  },
+  "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/": {
+    "ts": "2026-12-17T23:29:04.963279+00:00",
+    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks"
+  },
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
+    "ts": "2026-12-17T23:29:05.226073+00:00",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
+  },
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": {
+    "ts": "2026-12-17T23:29:05.489074+00:00",
+    "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy"
+  },
+  "https://gbhackers.com/fake-emails-attacks/": {
+    "ts": "2026-12-17T23:29:05.728883+00:00",
+    "title": "Hackers-for-Hire Use Fake Emails to Steal Microsoft 365 Logins and Spy on Signal Chats"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/": {
+    "ts": "2026-12-17T23:29:06.033892+00:00",
+    "title": "Some tools tell AI agents to report on your work without asking you"
+  },
+  "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2": {
+    "ts": "2026-12-17T23:29:06.297937+00:00",
+    "title": "A week in security (December 7 \u2013 December 13)"
+  },
+  "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html": {
+    "ts": "2026-12-17T23:29:06.559746+00:00",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical"
+  },
+  "https://threats.wiz.io/all-incidents/dero-cryptojacking-targeting-k8s": {
+    "ts": "2026-12-17T23:29:06.819477+00:00",
+    "title": "Dero cryptojacking targeting K8s (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": {
+    "ts": "2026-12-17T23:29:07.058620+00:00",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware"
+  },
+  "https://gbhackers.com/critical-drupal-core-vulnerability/": {
+    "ts": "2026-12-17T23:29:07.058654+00:00",
+    "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/": {
+    "ts": "2026-12-17T23:29:07.058658+00:00",
+    "title": "Security advisories aren\u2019t always the starting gun for exploitation"
   }
 }

@@ -49,6 +49,46 @@
       "category": "malware_windows",
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
+    },
+    {
+      "category": "new_technique",
+      "title": "NemesIIS: How Forescout Helps You Find and Protect Exposed IIS Servers",
+      "url": "https://www.forescout.com/blog/nemesiis-how-forescout-helps-you-find-and-protect-exposed-iis-servers/"
+    },
+    {
+      "category": "new_technique",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+      "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4"
+    },
+    {
+      "category": "malware_windows",
+      "title": "16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans",
+      "url": "https://gbhackers.com/16-malicious-open-vsx-extensions/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+    },
+    {
+      "category": "new_technique",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    },
+    {
+      "category": "malware_other",
+      "title": "Dero cryptojacking targeting K8s (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/dero-cryptojacking-targeting-k8s"
+    },
+    {
+      "category": "new_technique",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
   ],
   "last_sent_date": "2026-12-17"
