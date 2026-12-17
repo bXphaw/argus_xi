@@ -1,12 +1,4 @@
 {
-  "https://cybersecuritynews.com/claude-ai-cryptography-mystery/": {
-    "ts": "2026-10-17T19:07:01.383377+00:00",
-    "title": "Claude AI Solves 25-Year NSA Cryptography Mystery in Just 30 Minutes"
-  },
-  "https://securityaffairs.com/201193/intelligence/north-korean-it-workers-used-stolen-us-identities-to-earn-3-million.html": {
-    "ts": "2026-10-17T19:07:01.599564+00:00",
-    "title": "North Korean IT Workers Used Stolen US Identities to Earn $3 Million"
-  },
   "https://cybersecuritynews.com/opencode-security-breach/": {
     "ts": "2026-10-18T05:33:41.207856+00:00",
     "title": "OpenCode Security Breach Exposes Third-Party API Keys of its Console Users"
@@ -19942,5 +19934,125 @@
   "https://asec.ahnlab.com/en/97144/": {
     "ts": "2026-12-16T18:48:04.690388+00:00",
     "title": "Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport"
+  },
+  "https://threatmon.io/2026-cyber-threat-landscape-report/": {
+    "ts": "2026-12-17T00:48:15.631016+00:00",
+    "title": "ThreatMon 2026 Cyber Threat Landscape Report"
+  },
+  "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": {
+    "ts": "2026-12-17T00:49:57.623240+00:00",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers"
+  },
+  "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/": {
+    "ts": "2026-12-17T00:49:57.723826+00:00",
+    "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds"
+  },
+  "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks": {
+    "ts": "2026-12-17T00:49:57.723839+00:00",
+    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks"
+  },
+  "https://gbhackers.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/": {
+    "ts": "2026-12-17T00:49:57.723842+00:00",
+    "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk"
+  },
+  "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/": {
+    "ts": "2026-12-17T00:49:57.759471+00:00",
+    "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)"
+  },
+  "https://lab52.es/blog/gru-military-unit-67606/": {
+    "ts": "2026-12-17T00:49:57.759480+00:00",
+    "title": "GRU: military unit 67606"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical": {
+    "ts": "2026-12-17T00:49:57.759483+00:00",
+    "title": "Chrome update fixes 236 security flaws, 22 of them critical"
+  },
+  "https://unit42.paloaltonetworks.com/future-of-oauth-threats/": {
+    "ts": "2026-12-17T00:49:57.787628+00:00",
+    "title": "The Future of OAuth Threats"
+  },
+  "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak": {
+    "ts": "2026-12-17T00:49:57.787636+00:00",
+    "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak"
+  },
+  "https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks": {
+    "ts": "2026-12-17T00:49:57.819985+00:00",
+    "title": "TAG-217 Targets South Korean Financial Services with ARTEX"
+  },
+  "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html": {
+    "ts": "2026-12-17T00:49:57.853174+00:00",
+    "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw"
+  },
+  "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/": {
+    "ts": "2026-12-17T00:49:57.886862+00:00",
+    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU"
+  },
+  "https://www.sekoia.com/blog/isoc-when-the-soc-stops-being-a-stack-of-tools": {
+    "ts": "2026-12-17T00:49:57.917092+00:00",
+    "title": "Integrated Security Operations Center (ISOC): What It Means"
+  },
+  "https://socradar.io/blog/nspm-19-federal-ciso-guide/": {
+    "ts": "2026-12-17T00:49:57.945398+00:00",
+    "title": "NSPM-19 Requirements and Deadlines: 10 Questions Every Federal CISO Should Be Asking"
+  },
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": {
+    "ts": "2026-12-17T00:49:57.974709+00:00",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions"
+  },
+  "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969": {
+    "ts": "2026-12-17T00:49:57.974718+00:00",
+    "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/": {
+    "ts": "2026-12-17T00:49:57.974721+00:00",
+    "title": "Inbox flooded with sign-up messages? Email bombing explained"
+  },
+  "https://threats.wiz.io/all-incidents/sim-swap-to-data-leak-on-dark-web": {
+    "ts": "2026-12-17T00:49:57.974724+00:00",
+    "title": "SIM-Swap to Data Leak on Dark Web (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
+    "ts": "2026-12-17T00:49:57.974726+00:00",
+    "title": "Hostelworld data breach exposes guest bookings, contact details"
+  },
+  "https://cybersecuritynews.com/hackers-target-russian-arms-makers/": {
+    "ts": "2026-12-17T00:49:58.009273+00:00",
+    "title": "Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem": {
+    "ts": "2026-12-17T00:49:58.044753+00:00",
+    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem"
+  },
+  "https://gbhackers.com/russian-soldiers-under-attack/": {
+    "ts": "2026-12-17T00:49:58.073856+00:00",
+    "title": "Hackers Target Russian Soldiers With Spyware and a Website Built to Reveal Their Locations"
+  },
+  "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/": {
+    "ts": "2026-12-17T00:49:58.106251+00:00",
+    "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks"
+  },
+  "https://lab52.es/blog/from-china-with-tenderness/": {
+    "ts": "2026-12-17T00:49:58.138323+00:00",
+    "title": "From China with tenderness"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type": {
+    "ts": "2026-12-17T00:49:58.168492+00:00",
+    "title": "Apple fixes flaw that could expose passwords as you type"
+  },
+  "https://www.recordedfuture.com/blog/working-in-boston": {
+    "ts": "2026-12-17T00:49:58.168500+00:00",
+    "title": "Working in Boston at the World\u2019s Largest Intelligence Company"
+  },
+  "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html": {
+    "ts": "2026-12-17T00:49:58.203494+00:00",
+    "title": "Germany warns Android users of Keenadu malware infections through device pop-ups"
+  },
+  "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/": {
+    "ts": "2026-12-17T00:49:58.203503+00:00",
+    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion"
+  },
+  "https://socradar.io/blog/oracle24shell-cve-2026-127507/": {
+    "ts": "2026-12-17T00:49:58.233192+00:00",
+    "title": "Oracle24Shell (CVE-2026-127507): What You Need to Know"
   }
 }
