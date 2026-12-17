@@ -1,8 +1,4 @@
 {
-  "https://cybersecuritynews.com/opencode-security-breach/": {
-    "ts": "2026-10-18T05:33:41.207856+00:00",
-    "title": "OpenCode Security Breach Exposes Third-Party API Keys of its Console Users"
-  },
   "https://www.helpnetsecurity.com/2026/10/18/week-in-review-hidden-implant-in-ledger-wallets-linked-to-93m-theft-1500-npm-packages-exposed/": {
     "ts": "2026-10-18T10:39:04.849124+00:00",
     "title": "Week in review: Hidden implant in Ledger wallets linked to $93M theft, 1,500+ npm packages exposed"
@@ -20054,5 +20050,125 @@
   "https://socradar.io/blog/oracle24shell-cve-2026-127507/": {
     "ts": "2026-12-17T00:49:58.233192+00:00",
     "title": "Oracle24Shell (CVE-2026-127507): What You Need to Know"
+  },
+  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": {
+    "ts": "2026-12-17T06:59:57.837812+00:00",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave"
+  },
+  "https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/": {
+    "ts": "2026-12-17T06:59:57.966983+00:00",
+    "title": "Cisco Confirms Hackers Actively Exploiting ASA and FTD 0-Day Flaw to Gain Root Access"
+  },
+  "https://cyble.com/blog/france-national-assembly-cybersecurity-bill/": {
+    "ts": "2026-12-17T06:59:57.967004+00:00",
+    "title": "France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire": {
+    "ts": "2026-12-17T06:59:58.094450+00:00",
+    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire"
+  },
+  "https://gbhackers.com/emperador-ransomware-gang/": {
+    "ts": "2026-12-17T06:59:58.222349+00:00",
+    "title": "Emperador Ransomware Gang Demands $10 Million and Threatens to Leak Stolen Corporate Data."
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/": {
+    "ts": "2026-12-17T06:59:58.358102+00:00",
+    "title": "What you type can leak when AI agents train on your device"
+  },
+  "https://lab52.es/blog/trends-in-radio-frequency-spectrum-activity-and-its-impact-on-the-geopolitical-landscape/": {
+    "ts": "2026-12-17T06:59:58.489504+00:00",
+    "title": "Trends in Radio Frequency Spectrum Activity and Its Impact on the Geopolitical Landscape"
+  },
+  "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names": {
+    "ts": "2026-12-17T06:59:58.618164+00:00",
+    "title": "EVE Online breach exposes players\u2019 real names"
+  },
+  "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix": {
+    "ts": "2026-12-17T06:59:58.746666+00:00",
+    "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability"
+  },
+  "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html": {
+    "ts": "2026-12-17T06:59:58.876597+00:00",
+    "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks"
+  },
+  "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/": {
+    "ts": "2026-12-17T06:59:58.876617+00:00",
+    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation"
+  },
+  "https://socradar.io/blog/adobe-ihg-israeli-air-defense-vexy-raas/": {
+    "ts": "2026-12-17T06:59:59.006275+00:00",
+    "title": "Adobe, IHG, Israeli Air Defense, Vexy RaaS, Houston ISD, Taiwan SCADA, and Drone Spoofing Tool"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+    "ts": "2026-12-17T06:59:59.133926+00:00",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
+  },
+  "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186": {
+    "ts": "2026-12-17T06:59:59.133952+00:00",
+    "title": "Redis recovering after attackers creamed creds, boosted backups"
+  },
+  "https://threats.wiz.io/all-incidents/trigona-targeting-mssql-servers": {
+    "ts": "2026-12-17T06:59:59.266852+00:00",
+    "title": "Trigona targeting MSSQL servers (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/": {
+    "ts": "2026-12-17T06:59:59.266872+00:00",
+    "title": "Resy dining reservation service taken offline after security incident"
+  },
+  "https://cybersecuritynews.com/dirty-wrap-linux-kernel-flaw/": {
+    "ts": "2026-12-17T06:59:59.396231+00:00",
+    "title": "8-Year-Old Dirty Wrap Linux Kernel Flaw Let Users Gain Root Access in Seconds"
+  },
+  "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help": {
+    "ts": "2026-12-17T06:59:59.396253+00:00",
+    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier"
+  },
+  "https://gbhackers.com/linux-dirty-wrap-vulnerability-cve-2026-145930/": {
+    "ts": "2026-12-17T06:59:59.532311+00:00",
+    "title": "Linux Dirty Wrap Vulnerability (CVE-2026-145930) Allows Local Users to Gain Root Access"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/": {
+    "ts": "2026-12-17T06:59:59.532332+00:00",
+    "title": "The real challenge isn\u2019t the deadline, it\u2019s knowing your exposure"
+  },
+  "https://lab52.es/blog/easterbunny/": {
+    "ts": "2026-12-17T06:59:59.661412+00:00",
+    "title": "EasterBunny: advanced espionage artifacts attributed to APT29"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely": {
+    "ts": "2026-12-17T06:59:59.790276+00:00",
+    "title": "Ledger flaw could let attackers spend your bitcoin remotely"
+  },
+  "https://www.recordedfuture.com/research/russia-restrictive-info-environment": {
+    "ts": "2026-12-17T06:59:59.929100+00:00",
+    "title": "Russia Is Tightening Internet Controls, Leading to Operational Risks"
+  },
+  "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-17T07:00:00.063651+00:00",
+    "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/": {
+    "ts": "2026-12-17T07:00:00.198181+00:00",
+    "title": "Trend Micro Hacked via NemesIIS Vulnerability"
+  },
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
+    "ts": "2026-12-17T07:00:00.326685+00:00",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
+  },
+  "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656": {
+    "ts": "2026-12-17T07:00:00.326707+00:00",
+    "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining"
+  },
+  "https://threats.wiz.io/all-incidents/mexals-cryptojacking-campaign": {
+    "ts": "2026-12-17T07:00:00.464448+00:00",
+    "title": "Mexals cryptojacking campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": {
+    "ts": "2026-12-17T07:00:00.593359+00:00",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts"
+  },
+  "https://cybersecuritynews.com/critical-php-security-vulnerabilities/": {
+    "ts": "2026-12-17T07:00:00.593379+00:00",
+    "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions"
   }
 }
