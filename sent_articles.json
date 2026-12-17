@@ -1,20 +1,4 @@
 {
-  "https://www.helpnetsecurity.com/2026/10/18/week-in-review-hidden-implant-in-ledger-wallets-linked-to-93m-theft-1500-npm-packages-exposed/": {
-    "ts": "2026-10-18T10:39:04.849124+00:00",
-    "title": "Week in review: Hidden implant in Ledger wallets linked to $93M theft, 1,500+ npm packages exposed"
-  },
-  "https://securityaffairs.com/201230/malware/security-affairs-malware-newsletter-round-119.html": {
-    "ts": "2026-10-18T10:39:04.905186+00:00",
-    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 119"
-  },
-  "https://thehackernews.com/2026/10/connectwise-suspends-cloud-backup-after.html": {
-    "ts": "2026-10-18T10:39:04.905200+00:00",
-    "title": "ConnectWise Suspends Cloud Backup After Attackers Compromise Microsoft 365 Tenants"
-  },
-  "https://securityaffairs.com/201218/breaking-news/security-affairs-newsletter-round-600-by-pierluigi-paganini-international-edition.html": {
-    "ts": "2026-10-18T10:39:04.964882+00:00",
-    "title": "Security Affairs newsletter Round 600 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
-  },
   "https://securityaffairs.com/201251/ai/security-affairs-ai-cybersecurity-newsletter-round-4.html": {
     "ts": "2026-10-18T14:22:40.769166+00:00",
     "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 4"
@@ -20170,5 +20154,125 @@
   "https://cybersecuritynews.com/critical-php-security-vulnerabilities/": {
     "ts": "2026-12-17T07:00:00.593379+00:00",
     "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions"
+  },
+  "https://asec.ahnlab.com/en/97175/": {
+    "ts": "2026-12-17T14:11:00.633345+00:00",
+    "title": "Analysis of the NemesIIS (CVE-2026-142748) Vulnerability"
+  },
+  "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/": {
+    "ts": "2026-12-17T14:11:00.633368+00:00",
+    "title": "TikTok fined $2 bilion in Europe over addictive design"
+  },
+  "https://cybersecuritynews.com/booking-com-third-party-data-breach/": {
+    "ts": "2026-12-17T14:11:00.633373+00:00",
+    "title": "Booking.com Data Breach Exposes Travelers\u2019 Passports and ID Card Details"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses": {
+    "ts": "2026-12-17T14:11:00.633377+00:00",
+    "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny"
+  },
+  "https://gbhackers.com/microsoft-iis2bleed-vulnerability/": {
+    "ts": "2026-12-17T14:11:00.793918+00:00",
+    "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/": {
+    "ts": "2026-12-17T14:11:00.793939+00:00",
+    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)"
+  },
+  "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun": {
+    "ts": "2026-12-17T14:11:00.793943+00:00",
+    "title": "Holiday shopping? Don\u2019t let scammers spoil the fun"
+  },
+  "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-17T14:11:00.793946+00:00",
+    "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/": {
+    "ts": "2026-12-17T14:11:00.793950+00:00",
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability"
+  },
+  "https://www.silentpush.com/podcasts/the-ai-cyber-security-arms-race/": {
+    "ts": "2026-12-17T14:11:00.793953+00:00",
+    "title": "The AI Cybersecurity Arms Race: Agentic Frameworks Explained"
+  },
+  "https://socradar.io/blog/top-free-ai-vulnerability-scanning-tools/": {
+    "ts": "2026-12-17T14:11:00.967865+00:00",
+    "title": "Top 10 Free AI Vulnerability Scanning Tools"
+  },
+  "https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft": {
+    "ts": "2026-12-17T14:11:01.129189+00:00",
+    "title": "Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft"
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": {
+    "ts": "2026-12-17T14:11:01.291505+00:00",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers"
+  },
+  "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143": {
+    "ts": "2026-12-17T14:11:01.453809+00:00",
+    "title": "MySQL database dump left online for anyone to download"
+  },
+  "https://threats.wiz.io/all-incidents/muddywater-cloud-destruction-operation": {
+    "ts": "2026-12-17T14:11:01.613689+00:00",
+    "title": "MuddyWater cloud destruction operation (Incident)"
+  },
+  "https://www.zscaler.com/blogs/security-research/threatlabz-2026-mobile-report-how-ai-reshaping-android-malware": {
+    "ts": "2026-12-17T14:11:01.778379+00:00",
+    "title": "ThreatLabz 2026 Mobile Report: How AI Is Reshaping Android Malware"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": {
+    "ts": "2026-12-17T14:11:01.778426+00:00",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures"
+  },
+  "https://cybersecuritynews.com/ai-hacking-tools/": {
+    "ts": "2026-12-17T14:11:01.778432+00:00",
+    "title": "AI Hacking Tools Found Exposed Online, Leaking Secret Keys and Attack Logs"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots": {
+    "ts": "2026-12-17T14:11:01.778436+00:00",
+    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up"
+  },
+  "https://gbhackers.com/microsoft-365-outage-triggers-repeated-login-prompts-and-http-503-errors/": {
+    "ts": "2026-12-17T14:11:01.778441+00:00",
+    "title": "Microsoft 365 Outage Triggers Repeated Login Prompts and HTTP 503 Errors"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/": {
+    "ts": "2026-12-17T14:11:01.938604+00:00",
+    "title": "Google opens its new zero-day hunting AI to vetted defenders only"
+  },
+  "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas": {
+    "ts": "2026-12-17T14:11:02.098957+00:00",
+    "title": "Scammers are planning a wave of fake bank calls this Christmas"
+  },
+  "https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html": {
+    "ts": "2026-12-17T14:11:02.261811+00:00",
+    "title": "ESET identified a self-spreading worm that exploits the NemesIIS vulnerability"
+  },
+  "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/": {
+    "ts": "2026-12-17T14:11:02.425713+00:00",
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability"
+  },
+  "https://www.silentpush.com/blog/pointe-fisher/": {
+    "ts": "2026-12-17T14:11:02.587144+00:00",
+    "title": "Silent Push Uncovers a Ballet Voting Scheme that Steals Your WhatsApp"
+  },
+  "https://socradar.io/blog/redis-github-breach-ci-secrets/": {
+    "ts": "2026-12-17T14:11:02.587162+00:00",
+    "title": "Redis GitHub Breach: Hijacked Accounts Dump CI Secrets"
+  },
+  "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html": {
+    "ts": "2026-12-17T14:11:02.587167+00:00",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027"
+  },
+  "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253": {
+    "ts": "2026-12-17T14:11:02.587170+00:00",
+    "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in"
+  },
+  "https://threats.wiz.io/all-incidents/alienfox-campaign": {
+    "ts": "2026-12-17T14:11:02.748594+00:00",
+    "title": "AlienFox campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": {
+    "ts": "2026-12-17T14:11:02.910505+00:00",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks"
   }
 }

@@ -1,4 +1,30 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "new_technique",
+      "title": "Analysis of the NemesIIS (CVE-2026-142748) Vulnerability",
+      "url": "https://asec.ahnlab.com/en/97175/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory",
+      "url": "https://gbhackers.com/microsoft-iis2bleed-vulnerability/"
+    },
+    {
+      "category": "malware_android",
+      "title": "ThreatLabz 2026 Mobile Report: How AI Is Reshaping Android Malware",
+      "url": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-mobile-report-how-ai-reshaping-android-malware"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "AlienFox campaign (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/alienfox-campaign"
+    },
+    {
+      "category": "new_technique",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    }
+  ],
   "last_sent_date": "2026-12-17"
 }
