@@ -24,6 +24,31 @@
       "category": "new_technique",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
+      "url": "https://cybersecuritynews.com/16-coding-extensions/"
+    },
+    {
+      "category": "new_technique",
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365"
+    },
+    {
+      "category": "poland",
+      "title": "Poland\u2019s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+      "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html"
+    },
+    {
+      "category": "malware_android",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
     }
   ],
   "last_sent_date": "2026-12-17"
