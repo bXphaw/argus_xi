@@ -1,8 +1,4 @@
 {
-  "https://www.theregister.com/virtualization/2026/10/19/linux-kvm-guest-host-escape-rated-critical-may-represent-a-new-way-to-attack-penguin-powered-networking/5303744": {
-    "ts": "2026-10-19T00:57:05.271733+00:00",
-    "title": "Linux KVM guest-host escape rated critical, may represent a new way to attack penguin-powered networking"
-  },
   "https://cybersecuritynews.com/plex-vulnerabilities-exploited-in-wild/": {
     "ts": "2026-10-19T05:57:29.509242+00:00",
     "title": "Hackers Exploiting Plex Vulnerabilities in the Wild to Deploy Cryptominer Malware"
@@ -20498,5 +20494,125 @@
   "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/": {
     "ts": "2026-12-17T23:29:07.058658+00:00",
     "title": "Security advisories aren\u2019t always the starting gun for exploitation"
+  },
+  "https://threats.wiz.io/all-incidents/gobruteforcer-campaign": {
+    "ts": "2026-12-18T04:38:25.633399+00:00",
+    "title": "GoBruteforcer campaign (Campaign)"
+  },
+  "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/": {
+    "ts": "2026-12-18T04:38:40.103664+00:00",
+    "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027"
+  },
+  "https://asec.ahnlab.com/en/97207/": {
+    "ts": "2026-12-18T04:40:05.330349+00:00",
+    "title": "November 2026: Major APT Group Trends"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": {
+    "ts": "2026-12-18T04:40:05.442528+00:00",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks"
+  },
+  "https://cybersecuritynews.com/critical-drupal-flaw-expose/": {
+    "ts": "2026-12-18T04:40:05.474781+00:00",
+    "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login"
+  },
+  "https://gbhackers.com/hashwhisker-malware-attack/": {
+    "ts": "2026-12-18T04:40:05.509705+00:00",
+    "title": "New HashWhisker Malware Gives Hackers 22 Commands to Spy on Windows PCs and Steal Files"
+  },
+  "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-18T04:40:05.509719+00:00",
+    "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": {
+    "ts": "2026-12-18T04:40:05.542980+00:00",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests"
+  },
+  "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061": {
+    "ts": "2026-12-18T04:40:05.542993+00:00",
+    "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": {
+    "ts": "2026-12-18T04:40:05.575634+00:00",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices"
+  },
+  "https://cybersecuritynews.com/vmware-kubernetes-flaw/": {
+    "ts": "2026-12-18T04:40:05.607687+00:00",
+    "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters"
+  },
+  "https://gbhackers.com/critical-fortinet-fortiweb-flaw/": {
+    "ts": "2026-12-18T04:40:05.640138+00:00",
+    "title": "Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys"
+  },
+  "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html": {
+    "ts": "2026-12-18T04:40:05.674049+00:00",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations"
+  },
+  "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072": {
+    "ts": "2026-12-18T04:40:05.708036+00:00",
+    "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls"
+  },
+  "https://threats.wiz.io/all-incidents/icefire-aspera-faspex-campaign": {
+    "ts": "2026-12-18T04:40:05.739843+00:00",
+    "title": "IceFire Aspera Faspex campaign (Campaign)"
+  },
+  "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/": {
+    "ts": "2026-12-18T04:40:05.773139+00:00",
+    "title": "Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks"
+  },
+  "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
+    "ts": "2026-12-18T04:40:05.805395+00:00",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17"
+  },
+  "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544": {
+    "ts": "2026-12-18T04:40:05.840883+00:00",
+    "title": "Cisco inferno: 10.0-rated firewall flaw already under attack"
+  },
+  "https://threats.wiz.io/all-incidents/stealing-the-lightshow": {
+    "ts": "2026-12-18T04:40:05.873174+00:00",
+    "title": "Stealing the LIGHTSHOW (Campaign)"
+  },
+  "https://cybersecuritynews.com/candiru-android-zero-click-exploit/": {
+    "ts": "2026-12-18T04:40:05.905776+00:00",
+    "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
+    "ts": "2026-12-18T04:40:05.941047+00:00",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534": {
+    "ts": "2026-12-18T04:40:05.973733+00:00",
+    "title": "Inception joins the ARTEX hacking party"
+  },
+  "https://threats.wiz.io/all-incidents/scarleteel": {
+    "ts": "2026-12-18T04:40:06.007276+00:00",
+    "title": "scarleteel (Campaign)"
+  },
+  "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/": {
+    "ts": "2026-12-18T04:40:06.039973+00:00",
+    "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords"
+  },
+  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": {
+    "ts": "2026-12-18T04:40:06.075260+00:00",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing"
+  },
+  "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501": {
+    "ts": "2026-12-18T04:40:06.107195+00:00",
+    "title": "Spyware maker vibe coded a zero-click exploit in WeChat"
+  },
+  "https://threats.wiz.io/all-incidents/fayvo-exposed-database": {
+    "ts": "2026-12-18T04:40:06.138556+00:00",
+    "title": "Fayvo exposed database (Research)"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": {
+    "ts": "2026-12-18T04:40:06.171589+00:00",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools"
+  },
+  "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387": {
+    "ts": "2026-12-18T04:40:06.171603+00:00",
+    "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements"
+  },
+  "https://threats.wiz.io/all-incidents/us-military-email-server-exposure": {
+    "ts": "2026-12-18T04:40:06.171607+00:00",
+    "title": "US military email server exposure (Research)"
   }
 }

@@ -89,6 +89,71 @@
       "category": "new_technique",
       "title": "NemesIIS exploitation: From reconnaissance to ransomware",
       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
+      "url": "https://cybersecuritynews.com/critical-drupal-flaw-expose/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "New HashWhisker Malware Gives Hackers 22 Commands to Spy on Windows PCs and Steal Files",
+      "url": "https://gbhackers.com/hashwhisker-malware-attack/"
+    },
+    {
+      "category": "malware_android",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    },
+    {
+      "category": "malware_android",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+      "url": "https://cybersecuritynews.com/vmware-kubernetes-flaw/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys",
+      "url": "https://gbhackers.com/critical-fortinet-fortiweb-flaw/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+      "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Stealing the LIGHTSHOW (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/stealing-the-lightshow"
+    },
+    {
+      "category": "malware_android",
+      "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
+      "url": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Inception joins the ARTEX hacking party",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534"
+    },
+    {
+      "category": "new_technique",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
     }
   ],
   "last_sent_date": "2026-12-17"
