@@ -1,124 +1,4 @@
 {
-  "https://www.helpnetsecurity.com/2026/10/19/connectwise-cloud-backup-suspended-security-incident/": {
-    "ts": "2026-10-19T19:10:05.186146+00:00",
-    "title": "ConnectWise suspends Cloud Backup service after attackers abuse its Microsoft 365 access"
-  },
-  "https://cybersecuritynews.com/bright-security-introduces-star-fuzzer-agentic-fuzzing-that-writes-its-own-harnesses-and-proves-every-finding/": {
-    "ts": "2026-10-19T19:10:23.713055+00:00",
-    "title": "Bright Security Introduces STAR Fuzzer, Agentic Fuzzing That Writes Its Own Harnesses and Proves Every Finding"
-  },
-  "https://www.bleepingcomputer.com/news/security/bullhorn-takes-staffing-platform-offline-to-contain-cyberattack/": {
-    "ts": "2026-10-19T19:12:17.015716+00:00",
-    "title": "Bullhorn takes staffing platform offline to contain cyberattack"
-  },
-  "https://research.checkpoint.com/2026/19th-october-threat-intelligence-report/": {
-    "ts": "2026-10-19T19:12:17.226487+00:00",
-    "title": "19th October \u2013 Threat Intelligence Report"
-  },
-  "https://cybersecuritynews.com/drupal-rce-vulnerability/": {
-    "ts": "2026-10-19T19:12:17.226510+00:00",
-    "title": "Critical Drupal RCE Vulnerability Could Let Attackers Take Over Websites Without Authentication"
-  },
-  "https://www.darkreading.com/vulnerabilities-threats/onlyfans-copyright-takedowns-expose-compromised-websites": {
-    "ts": "2026-10-19T19:12:17.226514+00:00",
-    "title": "OnlyFans Copyright Takedowns Expose Compromised Websites"
-  },
-  "https://www.forescout.com/blog/secure-remote-access-the-data-center-risk-not-on-the-uptime-slide/": {
-    "ts": "2026-10-19T19:12:17.226517+00:00",
-    "title": "Secure Remote Access: The Data Center Risk Not on the Uptime Slide"
-  },
-  "https://gbhackers.com/bright-security-introduces-star-fuzzer-agentic-fuzzing-that-writes-its-own-harnesses-and-proves-every-finding/": {
-    "ts": "2026-10-19T19:12:17.421377+00:00",
-    "title": "Bright Security Introduces STAR Fuzzer, Agentic Fuzzing That Writes Its Own Harnesses and Proves Every Finding"
-  },
-  "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/": {
-    "ts": "2026-10-19T19:12:17.614544+00:00",
-    "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/aomei-backupper-update-servers-hijacked-to-push-malware-check-your-pc": {
-    "ts": "2026-10-19T19:12:17.813640+00:00",
-    "title": "AOMEI Backupper update servers hijacked to push malware: Check your PC"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/19/agents-are-your-newest-insiders-security-must-move-at-their-speed/": {
-    "ts": "2026-10-19T19:12:18.019932+00:00",
-    "title": "Agents are your newest insiders.\u00a0Security must move at their speed."
-  },
-  "https://www.rapid7.com/blog/post/ai-inhuman-insider-threats-securing-agents": {
-    "ts": "2026-10-19T19:12:18.213673+00:00",
-    "title": "Your Next Insider Threat Won\u2019t be Human: Securing AI Agents From the Outside in"
-  },
-  "https://rewterz.com/threat-advisory/unc6783-targets-organizations-through-social-engineering-and-data-extortion-active-iocs": {
-    "ts": "2026-10-19T19:12:18.405057+00:00",
-    "title": "UNC6783 Targets Organizations Through Social Engineering and Data Extortion \u2013 Active IOCs"
-  },
-  "https://securityaffairs.com/201300/ai/meta-wants-to-scrape-your-website-to-train-its-ai-and-you-cant-say-no.html": {
-    "ts": "2026-10-19T19:12:18.405076+00:00",
-    "title": "Meta wants to scrape your website to train its AI, and you can\u2019t say no"
-  },
-  "https://www.securityweek.com/siemens-software-center-vulnerability-exploited-in-clickfix-malware-attacks/": {
-    "ts": "2026-10-19T19:12:18.599527+00:00",
-    "title": "Siemens Software Center Vulnerability Exploited in ClickFix Malware Attacks"
-  },
-  "https://socradar.io/blog/drupal-patches-critical-rces-cve-2026-108097-108099/": {
-    "ts": "2026-10-19T19:12:18.599547+00:00",
-    "title": "Drupal Patches Critical RCEs: CVE-2026-108097 & 108099"
-  },
-  "https://thehackernews.com/2026/10/hackers-exploit-plex2shell-flaws-to.html": {
-    "ts": "2026-10-19T19:12:18.794953+00:00",
-    "title": "Hackers Exploit Plex2Shell Flaws to Install Crypto Miners and Linux Proxy Backdoor"
-  },
-  "https://www.theregister.com/patches/2026/10/19/security-patches-need-patches-now-that-attackers-have-ai/5303927": {
-    "ts": "2026-10-19T19:12:18.988132+00:00",
-    "title": "Security patches need patches now that attackers have AI"
-  },
-  "https://www.bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks/": {
-    "ts": "2026-10-19T19:12:19.181521+00:00",
-    "title": "OpenCode hack exposes API keys amid AI distillation attacks"
-  },
-  "https://cybersecuritynews.com/ai-models-as-insider-threats/": {
-    "ts": "2026-10-19T19:12:19.389810+00:00",
-    "title": "Microsoft Says AI Agents Cannot Be Trusted and Could Become Insider Security Threats"
-  },
-  "https://www.darkreading.com/vulnerabilities-threats/cybersecurity-lexicon-vulnerability-discovery-resilience": {
-    "ts": "2026-10-19T19:12:19.589700+00:00",
-    "title": "The Evolving Cybersecurity Lexicon: Vulnerability Discovery to Resilience"
-  },
-  "https://gbhackers.com/researchers-hack-snowflake/": {
-    "ts": "2026-10-19T19:12:19.782273+00:00",
-    "title": "Researchers Hack Snowflake PostgreSQL Database to Gain Full Server-Level Code Execution"
-  },
-  "https://www.rapid7.com/blog/post/ve-authentication-bypass-remote-code-execution-and-database-read-in-eptura-archibus-fixed": {
-    "ts": "2026-10-19T19:12:19.980643+00:00",
-    "title": "Authentication Bypass, Remote Code Execution, and Database Read in Eptura Archibus (FIXED)"
-  },
-  "https://securityaffairs.com/201258/security/japans-siteguard-waf-flaw-cve-2026-106931-is-already-being-exploited.html": {
-    "ts": "2026-10-19T19:12:19.980661+00:00",
-    "title": "Japan\u2019s SiteGuard WAF flaw CVE-2026-106931 is already being exploited"
-  },
-  "https://www.securityweek.com/drupal-warns-of-fast-exploitation-risk-for-critical-core-rce-flaw/": {
-    "ts": "2026-10-19T19:12:19.980665+00:00",
-    "title": "Drupal Warns of Fast Exploitation Risk for Critical Core RCE Flaw"
-  },
-  "https://socradar.io/blog/connectwise-cloud-backup-breach/": {
-    "ts": "2026-10-19T19:12:19.980669+00:00",
-    "title": "ConnectWise Cloud Backup Breach: What We Know"
-  },
-  "https://thehackernews.com/2026/10/popular-wordpress-seo-plugin-rank-math.html": {
-    "ts": "2026-10-19T19:12:20.175434+00:00",
-    "title": "Popular WordPress SEO Plugin Rank Math PRO Hijacked to Deliver Self-Restoring Backdoor"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-game-app-crashes-caused-by-windows-kb5124010-preview-update/": {
-    "ts": "2026-10-19T19:12:20.376468+00:00",
-    "title": "Microsoft fixes game, app crashes caused by recent Windows update"
-  },
-  "https://gbhackers.com/siteguard-warns-patching/": {
-    "ts": "2026-10-19T19:12:20.569549+00:00",
-    "title": "SiteGuard Warns Patching Actively Exploited Security Flaw Could Erase Evidence of Attacks"
-  },
-  "https://www.rapid7.com/blog/post/ra-netscaler-intrusions-chaining-cve-2026-88771-and-cve-2026-88779": {
-    "ts": "2026-10-19T19:12:20.764853+00:00",
-    "title": "Rapid7 Analysis: NetScaler intrusions chaining CVE-2026-88771 and CVE-2026-88779"
-  },
   "https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/": {
     "ts": "2026-10-19T23:29:41.881398+00:00",
     "title": "Nikkei discloses third data breach in a month, 1.8M records exposed"
@@ -20698,5 +20578,125 @@
   "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean": {
     "ts": "2026-12-18T16:45:18.064670+00:00",
     "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean": {
+    "ts": "2026-12-18T21:00:18.042642+00:00",
+    "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4"
+  },
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+    "ts": "2026-12-18T21:01:35.828895+00:00",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales"
+  },
+  "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack": {
+    "ts": "2026-12-18T21:01:36.092800+00:00",
+    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack"
+  },
+  "https://gbhackers.com/acronis-warns-of-two-actively-exploited-vulnerabilities/": {
+    "ts": "2026-12-18T21:01:36.361428+00:00",
+    "title": "Acronis Warns of Two Actively Exploited Vulnerabilities in cPanel and WHM Backup Plugin"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/": {
+    "ts": "2026-12-18T21:01:36.361449+00:00",
+    "title": "Three controls to consider for third-party vendor risk"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet": {
+    "ts": "2026-12-18T21:01:36.622572+00:00",
+    "title": "A not-so-secret key exposed every Govee smart device on the planet"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/": {
+    "ts": "2026-12-18T21:01:36.622593+00:00",
+    "title": "Accelerating the transition to stronger cryptography"
+  },
+  "https://moonlock.com/lawfulrat-malware-controls-macs": {
+    "ts": "2026-12-18T21:01:36.887854+00:00",
+    "title": "LawfulRAT malware allows hackers to secretly control your Mac"
+  },
+  "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/": {
+    "ts": "2026-12-18T21:01:36.887874+00:00",
+    "title": "Microsoft Security Scan Triggered Major Azure Outage"
+  },
+  "https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves": {
+    "ts": "2026-12-18T21:01:36.887877+00:00",
+    "title": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense"
+  },
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": {
+    "ts": "2026-12-18T21:01:37.126497+00:00",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks"
+  },
+  "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773": {
+    "ts": "2026-12-18T21:01:37.126518+00:00",
+    "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop"
+  },
+  "https://threats.wiz.io/all-incidents/pytorch-nightly-torchtriton-dependency-compromise": {
+    "ts": "2026-12-18T21:01:37.388264+00:00",
+    "title": "PyTorch-nightly torchtriton dependency compromise (Incident)"
+  },
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": {
+    "ts": "2026-12-18T21:01:37.650244+00:00",
+    "title": "Side-channel attack could leak 1Password vault data to any site"
+  },
+  "https://gbhackers.com/windows-11-security-update-fails-at-99-installation/": {
+    "ts": "2026-12-18T21:01:37.650258+00:00",
+    "title": "Microsoft Confirms Windows 11 December Security Update Fails at 99% Installation"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/": {
+    "ts": "2026-12-18T21:01:37.650261+00:00",
+    "title": "Old OT vulnerabilities can stay dangerous for years"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/": {
+    "ts": "2026-12-18T21:01:37.911919+00:00",
+    "title": "MDASH helps teams strengthen cryptography in source code"
+  },
+  "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/": {
+    "ts": "2026-12-18T21:01:38.152082+00:00",
+    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks"
+  },
+  "https://www.sekoia.com/blog/a-honeypots-tale-deconstructing-an-attack-on-genai-infrastructure": {
+    "ts": "2026-12-18T21:01:38.414197+00:00",
+    "title": "Sekoia Honeypot Captures an Attack on GenAI Infrastructure"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
+    "ts": "2026-12-18T21:01:38.678748+00:00",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs"
+  },
+  "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049": {
+    "ts": "2026-12-18T21:01:38.915421+00:00",
+    "title": "Kids' card details caught up in HyperJar payment processor breach"
+  },
+  "https://threats.wiz.io/all-incidents/jupyter-notebook-cred-harvesting-campaign": {
+    "ts": "2026-12-18T21:01:39.178893+00:00",
+    "title": "Jupyter Notebook cred harvesting campaign (Campaign)"
+  },
+  "https://gbhackers.com/google-chrome-warns-of-16-security-vulnerabilities/": {
+    "ts": "2026-12-18T21:01:39.178915+00:00",
+    "title": "Google Chrome Warns of 16 Security Vulnerabilities Affecting Windows, Mac and Linux Users"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/": {
+    "ts": "2026-12-18T21:01:39.178918+00:00",
+    "title": "Steal a session and many ZTNA setups won\u2019t ask who you are again"
+  },
+  "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/": {
+    "ts": "2026-12-18T21:01:39.440207+00:00",
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks"
+  },
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html": {
+    "ts": "2026-12-18T21:01:39.440225+00:00",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379": {
+    "ts": "2026-12-18T21:01:39.440228+00:00",
+    "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive"
+  },
+  "https://threats.wiz.io/all-incidents/okta-source-code-theft": {
+    "ts": "2026-12-18T21:01:39.440231+00:00",
+    "title": "Okta source code theft (Incident)"
+  },
+  "https://gbhackers.com/critical-sonicwall-vulnerability/": {
+    "ts": "2026-12-18T21:01:39.440234+00:00",
+    "title": "Critical SonicWall Vulnerability Lets Attackers Gain Unauthorized Access to Appliances"
+  },
+  "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/": {
+    "ts": "2026-12-18T21:01:39.702448+00:00",
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack"
   }
 }

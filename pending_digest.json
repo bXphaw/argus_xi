@@ -34,6 +34,61 @@
       "category": "malware_windows",
       "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
       "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/"
+    },
+    {
+      "category": "poland",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+    },
+    {
+      "category": "new_technique",
+      "title": "Acronis Warns of Two Actively Exploited Vulnerabilities in cPanel and WHM Backup Plugin",
+      "url": "https://gbhackers.com/acronis-warns-of-two-actively-exploited-vulnerabilities/"
+    },
+    {
+      "category": "new_technique",
+      "title": "A not-so-secret key exposed every Govee smart device on the planet",
+      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet"
+    },
+    {
+      "category": "malware_macos",
+      "title": "LawfulRAT malware allows hackers to secretly control your Mac",
+      "url": "https://moonlock.com/lawfulrat-malware-controls-macs"
+    },
+    {
+      "category": "malware_windows",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "category": "malware_linux",
+      "title": "PyTorch-nightly torchtriton dependency compromise (Incident)",
+      "url": "https://threats.wiz.io/all-incidents/pytorch-nightly-torchtriton-dependency-compromise"
+    },
+    {
+      "category": "new_technique",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Jupyter Notebook cred harvesting campaign (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/jupyter-notebook-cred-harvesting-campaign"
+    },
+    {
+      "category": "new_technique",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
     }
   ],
   "last_sent_date": "2026-12-18"
