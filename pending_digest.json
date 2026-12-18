@@ -1,4 +1,40 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "new_technique",
+      "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+      "url": "https://cybersecuritynews.com/ai-gateways/"
+    },
+    {
+      "category": "malware_android",
+      "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
+      "url": "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "ServiceNow AI Platform Sandbox Escape Exploited for Code Execution",
+      "url": "https://socradar.io/blog/servicenow-ai-platform-sandbox-escape-cve-2026-138442/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
+      "url": "https://cybersecuritynews.com/self-spreading-xred-malware/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
+      "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/"
+    }
+  ],
   "last_sent_date": "2026-12-18"
 }
