@@ -1,40 +1,4 @@
 {
-  "https://cybersecuritynews.com/plex-vulnerabilities-exploited-in-wild/": {
-    "ts": "2026-10-19T05:57:29.509242+00:00",
-    "title": "Hackers Exploiting Plex Vulnerabilities in the Wild to Deploy Cryptominer Malware"
-  },
-  "https://gbhackers.com/your-docking-station-has-a-patching-problem/": {
-    "ts": "2026-10-19T05:57:29.509272+00:00",
-    "title": "Your Docking Station Has a Patching Problem"
-  },
-  "https://www.helpnetsecurity.com/2026/10/19/bearer-cli-free-code-security-scanning-tool-sast/": {
-    "ts": "2026-10-19T05:57:29.509277+00:00",
-    "title": "Bearer CLI: Free, source-available code security scanning tool (SAST)"
-  },
-  "https://securityaffairs.com/201268/iot/16-year-old-broadcom-wi-fi-bug-lets-attackers-take-over-routers-without-a-password.html": {
-    "ts": "2026-10-19T05:57:29.632366+00:00",
-    "title": "16-Year-Old Broadcom Wi-Fi Bug Lets Attackers Take Over Routers Without a Password"
-  },
-  "https://www.theregister.com/security/2026/10/19/connectwise-turns-off-its-saas-y-backup-security-and-management-services-to-probe-security-snafu/5303758": {
-    "ts": "2026-10-19T05:57:29.632388+00:00",
-    "title": "ConnectWise turns off its SaaS-y backup, security, and management services to probe security SNAFU"
-  },
-  "https://cybersecuritynews.com/october-updates-break-exchange-server/": {
-    "ts": "2026-10-19T05:57:29.632392+00:00",
-    "title": "Microsoft Confirms October Windows Updates Can Break Exchange Server Email Services"
-  },
-  "https://www.helpnetsecurity.com/2026/10/19/rpo-rto-video/": {
-    "ts": "2026-10-19T05:57:29.632395+00:00",
-    "title": "RPO and RTO explained with a real disaster recovery example"
-  },
-  "https://www.helpnetsecurity.com/2026/10/19/datadome-ai-agent-traffic-report/": {
-    "ts": "2026-10-19T05:57:29.632398+00:00",
-    "title": "Half the AI bot traffic hammering your website comes from Meta"
-  },
-  "https://www.helpnetsecurity.com/2026/10/19/semperis-ransomware-employee-safety-report/": {
-    "ts": "2026-10-19T05:57:29.632400+00:00",
-    "title": "Ransomware pressure now reaches employees\u2019 homes and families"
-  },
   "https://cybersecuritynews.com/16-year-old-broadcom-wi-fi-flaw/": {
     "ts": "2026-10-19T12:49:48.286292+00:00",
     "title": "16-Year-Old Broadcom Wi-Fi Flaw Lets Attackers Hack Routers Without Knowing Passwords"
@@ -20614,5 +20578,125 @@
   "https://threats.wiz.io/all-incidents/us-military-email-server-exposure": {
     "ts": "2026-12-18T04:40:06.171607+00:00",
     "title": "US military email server exposure (Research)"
+  },
+  "https://threats.wiz.io/all-incidents/headcrab-campaign": {
+    "ts": "2026-12-18T11:00:42.915610+00:00",
+    "title": "HeadCrab campaign (Campaign)"
+  },
+  "https://gbhackers.com/best-firewall-solutions-for-enterprises-top-10-ranked-compared-2027/": {
+    "ts": "2026-12-18T11:00:57.310432+00:00",
+    "title": "Best Firewall Solutions for Enterprises: Top 10 Ranked & Compared (2027)"
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+    "ts": "2026-12-18T11:02:40.091981+00:00",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees"
+  },
+  "https://cybersecuritynews.com/windows-11-update-fails/": {
+    "ts": "2026-12-18T11:02:40.092000+00:00",
+    "title": "Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall"
+  },
+  "https://gbhackers.com/best-firewall-solutions-for-the-healthcare-sector-top-10-2027/": {
+    "ts": "2026-12-18T11:02:40.092004+00:00",
+    "title": "Best Firewall Solutions for the Healthcare Sector: Top 10 (2027)"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/": {
+    "ts": "2026-12-18T11:02:40.285786+00:00",
+    "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars"
+  },
+  "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/": {
+    "ts": "2026-12-18T11:02:40.399951+00:00",
+    "title": "A new Rekoobe variant seen in the wild"
+  },
+  "https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html": {
+    "ts": "2026-12-18T11:02:40.399972+00:00",
+    "title": "Google Faces Record $1 Billion Penalty Over Gemini and Children\u2019s Privacy"
+  },
+  "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/": {
+    "ts": "2026-12-18T11:02:40.523478+00:00",
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
+    "ts": "2026-12-18T11:02:40.636156+00:00",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+  },
+  "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266": {
+    "ts": "2026-12-18T11:02:40.636175+00:00",
+    "title": "Blue Badge holders' personal details exposed in parking supplier breach"
+  },
+  "https://threats.wiz.io/all-incidents/esxiargs-attack": {
+    "ts": "2026-12-18T11:02:40.751079+00:00",
+    "title": "esxiargs-attack (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": {
+    "ts": "2026-12-18T11:02:40.860600+00:00",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
+  },
+  "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/": {
+    "ts": "2026-12-18T11:02:40.978898+00:00",
+    "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal"
+  },
+  "https://gbhackers.com/best-firewall-solutions-for-startups-top-10-ranked-compared-2027/": {
+    "ts": "2026-12-18T11:02:41.091561+00:00",
+    "title": "Best Firewall Solutions for Startups: Top 10 Ranked & Compared (2027)"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/": {
+    "ts": "2026-12-18T11:02:41.208856+00:00",
+    "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks"
+  },
+  "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/": {
+    "ts": "2026-12-18T11:02:41.321126+00:00",
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks"
+  },
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
+    "ts": "2026-12-18T11:02:41.432704+00:00",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft"
+  },
+  "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592": {
+    "ts": "2026-12-18T11:02:41.432735+00:00",
+    "title": "Three critical VMware vulns allow attackers to execute code on the host"
+  },
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
+    "ts": "2026-12-18T11:02:41.432744+00:00",
+    "title": "1Password links November security breach to fake job interview"
+  },
+  "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/": {
+    "ts": "2026-12-18T11:02:41.432750+00:00",
+    "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code"
+  },
+  "https://gbhackers.com/self-spreading-malware/": {
+    "ts": "2026-12-18T11:02:41.554995+00:00",
+    "title": "Self-Spreading Malware Drives Surge in Cyber Threats Against Industrial and Power Systems"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/": {
+    "ts": "2026-12-18T11:02:41.665676+00:00",
+    "title": "NIST wants forensic labs\u2019 deepfake findings to stand up in court"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
+    "ts": "2026-12-18T11:02:41.784714+00:00",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks"
+  },
+  "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494": {
+    "ts": "2026-12-18T11:02:41.894457+00:00",
+    "title": "Imagine a social network without the surveillance"
+  },
+  "https://threats.wiz.io/all-incidents/github-certificate-theft-incident": {
+    "ts": "2026-12-18T11:02:42.010766+00:00",
+    "title": "GitHub certificate theft incident (Incident)"
+  },
+  "https://cybersecuritynews.com/fake-job-interviews-2/": {
+    "ts": "2026-12-18T11:02:42.124177+00:00",
+    "title": "North Korean Hackers Use Fake Job Interviews to Steal Crypto Companies\u2019 Credentials and Funds"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/": {
+    "ts": "2026-12-18T11:02:42.124194+00:00",
+    "title": "Booking.com discloses second breach this year, customers\u2019 ID verification data exposed"
+  },
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
+    "ts": "2026-12-18T11:02:42.124198+00:00",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+  },
+  "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272": {
+    "ts": "2026-12-18T11:02:42.124201+00:00",
+    "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January"
   }
 }
