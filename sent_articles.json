@@ -1,104 +1,4 @@
 {
-  "https://gbhackers.com/hacker-uses-ai-agents-to-breach-over-100-company-websites/": {
-    "ts": "2026-10-20T09:53:21.604941+00:00",
-    "title": "Hacker Uses AI Agents to Breach Over 100 Company Websites With Minimal Human Effort"
-  },
-  "https://www.bleepingcomputer.com/news/security/revolut-outage-disrupts-online-banking-operations-worldwide/": {
-    "ts": "2026-10-20T09:54:46.291028+00:00",
-    "title": "Revolut outage disrupts online banking operations worldwide"
-  },
-  "https://cybersecuritynews.com/ovhcloud-supply-chain-attack/": {
-    "ts": "2026-10-20T09:54:46.486484+00:00",
-    "title": "Hackers Hijack OVHcloud GitHub Releases to Distribute Secret-Stealing Malware"
-  },
-  "https://gbhackers.com/hackers-exploit-zimbra-zero-click-flaw/": {
-    "ts": "2026-10-20T09:54:46.678721+00:00",
-    "title": "Hackers Exploit Zimbra Zero-Click Flaw to Take Control of Email Servers"
-  },
-  "https://www.group-ib.com/blog/spend-management-abuse-fraud-classiscam/": {
-    "ts": "2026-10-20T09:54:46.678737+00:00",
-    "title": "The Checker You Pay For"
-  },
-  "https://www.helpnetsecurity.com/2026/10/20/frontline-worker-authentication-passwordless/": {
-    "ts": "2026-10-20T09:54:46.678741+00:00",
-    "title": "Your frontline workers have a workaround for that MFA prompt"
-  },
-  "https://securelist.com/paper-unicorn-warehouse-security/121537/": {
-    "ts": "2026-10-20T09:54:46.873959+00:00",
-    "title": "The journey of a paper unicorn: adventures inside a modern warehouse"
-  },
-  "https://securityaffairs.com/201336/ai/microsoft-treats-ai-agents-as-insider-threats-in-new-security-framework.html": {
-    "ts": "2026-10-20T09:54:47.064785+00:00",
-    "title": "Microsoft Treats AI Agents as Insider Threats in New Security Framework"
-  },
-  "https://www.securityweek.com/970000-medi-cal-members-affected-by-paradigm-healthcare-data-breach/": {
-    "ts": "2026-10-20T09:54:47.255838+00:00",
-    "title": "970,000 Medi-Cal Members Affected by Paradigm Healthcare Data Breach"
-  },
-  "https://thehackernews.com/2026/10/clickfix-attackers-exploit-siemens.html": {
-    "ts": "2026-10-20T09:54:47.451639+00:00",
-    "title": "ClickFix Attackers Exploit Siemens Software Center Flaw to Deploy Remote Access Trojan"
-  },
-  "https://www.theregister.com/security/2026/10/20/partner-content-why-cyber-resilience-is-now-a-boardroom-priority-for-uk-public-services/5301601": {
-    "ts": "2026-10-20T09:54:47.643565+00:00",
-    "title": "Why cyber resilience is now a boardroom priority for UK public services"
-  },
-  "https://cybersecuritynews.com/hackers-hijack-aomei-software-updates/": {
-    "ts": "2026-10-20T09:54:47.845668+00:00",
-    "title": "Hackers Hijack AOMEI Software Updates for Just 5 Minutes to Secretly Install Backdoors"
-  },
-  "https://gbhackers.com/android-malware-campaign-2/": {
-    "ts": "2026-10-20T09:54:48.043943+00:00",
-    "title": "Hackers Turn Low-Cost Android Phones Into Hidden Proxy Botnets Through Preinstalled Malware"
-  },
-  "https://thehackernews.com/2026/10/ex-openai-engineer-detained-in-spy.html": {
-    "ts": "2026-10-20T09:54:48.043956+00:00",
-    "title": "Ex-OpenAI Engineer Detained in Spy Device Case as Saudi Royal Contacts Emerge"
-  },
-  "https://cybersecuritynews.com/rank-math-pro-plugin-compromised/": {
-    "ts": "2026-10-20T09:54:48.236721+00:00",
-    "title": "Hackers Compromise Rank Math PRO WordPress Plugin to Install Self-Rebuilding Backdoors"
-  },
-  "https://gbhackers.com/ghostaction-campaign/": {
-    "ts": "2026-10-20T09:54:48.436819+00:00",
-    "title": "GhostAction Hackers Inject Malicious Security Workflows Into 790 GitHub Repositories"
-  },
-  "https://thehackernews.com/2026/10/romulus-clickfix-platform-tricks-users.html": {
-    "ts": "2026-10-20T09:54:48.629937+00:00",
-    "title": "Hackers Use New ROMULUS ClickFix Platform to Deliver LegionLoader and Other Malware"
-  },
-  "https://cybersecuritynews.com/fake-google-meet-pages/": {
-    "ts": "2026-10-20T09:54:48.823991+00:00",
-    "title": "Hackers Using Fake Google Meet Pages to Steal Google Credentials"
-  },
-  "https://cybersecuritynews.com/sbi-data-breach-claim/": {
-    "ts": "2026-10-20T09:54:49.018580+00:00",
-    "title": "SBI Data Breach Claim \u2013 Hackers Allegedly Claim Access to 3.75 Lakh Users\u2019 Database"
-  },
-  "https://gbhackers.com/redagents-ai-platform/": {
-    "ts": "2026-10-20T09:54:49.210465+00:00",
-    "title": "New RedAgents AI Platform Deploys Multiple Hacking Agents to Find and Exploit Vulnerabilities"
-  },
-  "https://gbhackers.com/claude-code-detects-hidden-xmrig-cryptominer/": {
-    "ts": "2026-10-20T09:54:49.401393+00:00",
-    "title": "Claude Code Detects Hidden XMRig Cryptominer Consuming 1175% CPU on Mac"
-  },
-  "https://gbhackers.com/opencode-data-breach-exposes-api-keys/": {
-    "ts": "2026-10-20T09:54:49.401410+00:00",
-    "title": "OpenCode Data Breach Exposes API Keys Linked to Third-Party Services"
-  },
-  "https://gbhackers.com/fbi-uncovers-suspected-links-between-ransomware-negotiators-and-shinyhunters-hackers/": {
-    "ts": "2026-10-20T09:54:49.595237+00:00",
-    "title": "FBI Uncovers Suspected Links Between Ransomware Negotiators and ShinyHunters Hackers"
-  },
-  "https://gbhackers.com/microsoft-warns-ai-agents-can-be-hijacked/": {
-    "ts": "2026-10-20T09:54:49.595255+00:00",
-    "title": "Microsoft Warns AI Agents Can Be Hijacked Through Prompt Injection Attacks"
-  },
-  "https://gbhackers.com/software-updates-hijacked/": {
-    "ts": "2026-10-20T09:54:49.798162+00:00",
-    "title": "Google Uncovers Hackers Hijacking Legitimate Software Updates to Deploy Hidden Backdoors"
-  },
   "https://www.bleepingcomputer.com/news/security/dhs-bans-deepseek-products-across-us-federal-civilian-agencies/": {
     "ts": "2026-10-20T14:53:00.843007+00:00",
     "title": "DHS bans DeepSeek products across US federal civilian agencies"
@@ -20814,5 +20714,125 @@
   "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": {
     "ts": "2026-12-19T06:01:41.415002+00:00",
     "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+  },
+  "https://threats.wiz.io/all-incidents/twilio-breach": {
+    "ts": "2026-12-19T11:52:48.992932+00:00",
+    "title": "twilio-breach (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/unc2903-campaigns": {
+    "ts": "2026-12-19T11:52:57.000695+00:00",
+    "title": "UNC2903 campaigns (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/lemonduck-docker-campaign": {
+    "ts": "2026-12-19T11:52:57.018818+00:00",
+    "title": "LemonDuck Docker campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/github-npm-breach": {
+    "ts": "2026-12-19T11:52:57.040996+00:00",
+    "title": "github-npm-breach (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/denonia-campaign": {
+    "ts": "2026-12-19T11:52:57.049664+00:00",
+    "title": "Denonia campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/incident-report-from-cli-to-console-chasing-an-attacker-in-aws": {
+    "ts": "2026-12-19T11:52:57.107123+00:00",
+    "title": "incident-report-from-cli-to-console-chasing-an-attacker-in-aws (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/muhstick-redis-campaign": {
+    "ts": "2026-12-19T11:52:57.132479+00:00",
+    "title": "Muhstick Redis campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/lapsus-campaigns": {
+    "ts": "2026-12-19T11:52:57.141028+00:00",
+    "title": "LAPSUS$ campaigns (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/coinstomp-campaign": {
+    "ts": "2026-12-19T11:52:57.149893+00:00",
+    "title": "CoinStomp campaign (Campaign)"
+  },
+  "https://gbhackers.com/apache-traffic-server-hit/": {
+    "ts": "2026-12-19T11:53:51.100691+00:00",
+    "title": "Apache Traffic Server Hit by 39 Vulnerabilities Enabling Request Smuggling and Access Control Bypass"
+  },
+  "https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html": {
+    "ts": "2026-12-19T11:53:51.100708+00:00",
+    "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks"
+  },
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
+    "ts": "2026-12-19T11:53:51.100713+00:00",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
+  },
+  "https://threats.wiz.io/all-incidents/apt29-targeting-microsoft-365": {
+    "ts": "2026-12-19T11:53:51.391263+00:00",
+    "title": "APT29 targeting Microsoft 365 (Campaign)"
+  },
+  "https://gbhackers.com/iran-linked-fake-cbs-news-websites/": {
+    "ts": "2026-12-19T11:53:51.615695+00:00",
+    "title": "Iran-Linked Hackers Use Fake CBS News Websites to Spread Windows and macOS Backdoors"
+  },
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": {
+    "ts": "2026-12-19T11:53:51.838768+00:00",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
+  },
+  "https://threats.wiz.io/all-incidents/microsoft-credential-exposure-on-github": {
+    "ts": "2026-12-19T11:53:51.838788+00:00",
+    "title": "Microsoft credential exposure on GitHub (Research)"
+  },
+  "https://gbhackers.com/critical-litellm-proxy-vulnerability/": {
+    "ts": "2026-12-19T11:53:52.063017+00:00",
+    "title": "Critical LiteLLM Proxy Vulnerability Lets Hackers Steal AI API Keys and Cloud Credentials"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": {
+    "ts": "2026-12-19T11:53:52.063033+00:00",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
+  },
+  "https://gbhackers.com/new-suomirat-rust-based-backdoor/": {
+    "ts": "2026-12-19T11:53:52.285841+00:00",
+    "title": "New SUOMIRAT Rust-Based Backdoor Uses ClickFix Attacks to Infiltrate Windows Networks"
+  },
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": {
+    "ts": "2026-12-19T11:53:52.510411+00:00",
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
+  },
+  "https://threats.wiz.io/all-incidents/premint-hack": {
+    "ts": "2026-12-19T11:53:52.510430+00:00",
+    "title": "PREMINT hack (Incident)"
+  },
+  "https://gbhackers.com/macos-security-flaw/": {
+    "ts": "2026-12-19T11:53:52.733945+00:00",
+    "title": "macOS Security Flaw Lets Attackers Steal Wi-Fi Passwords, VPN Credentials, and Private Keys"
+  },
+  "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": {
+    "ts": "2026-12-19T11:53:52.733961+00:00",
+    "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands"
+  },
+  "https://threats.wiz.io/all-incidents/bondnet-campaign-2022": {
+    "ts": "2026-12-19T11:53:52.964675+00:00",
+    "title": "Bondnet campaign (2022) (Campaign)"
+  },
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": {
+    "ts": "2026-12-19T11:53:53.190053+00:00",
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers"
+  },
+  "https://threats.wiz.io/all-incidents/8220-gang-targeting-confluence": {
+    "ts": "2026-12-19T11:53:53.414653+00:00",
+    "title": "8220 Gang targeting Confluence (Campaign)"
+  },
+  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": {
+    "ts": "2026-12-19T11:53:53.638243+00:00",
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes"
+  },
+  "https://threats.wiz.io/all-incidents/darkradiation-container-ransomwarewiper": {
+    "ts": "2026-12-19T11:53:53.859895+00:00",
+    "title": "darkradiation-container-ransomwarewiper (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/incident-report-spotting-an-attacker-in-gcp": {
+    "ts": "2026-12-19T11:53:54.090950+00:00",
+    "title": "incident-report-spotting-an-attacker-in-gcp (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/javascript-injection-via-wordpress-exploitation": {
+    "ts": "2026-12-19T11:53:54.316319+00:00",
+    "title": "JavaScript injection via WordPress exploitation (Campaign)"
   }
 }
