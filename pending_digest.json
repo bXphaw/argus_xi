@@ -104,6 +104,46 @@
       "category": "apt_campaign",
       "title": "WatchDog East-Asian CSP campaign (Campaign)",
       "url": "https://threats.wiz.io/all-incidents/watchdog-east-asian-csp-campaign"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Same Vulkan Host, Different Payload: Inside VulcanRAT207.B",
+      "url": "https://www.morphisec.com/blog/same-vulkan-host-different-payload-inside-vulcanrat207-b/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850"
+    },
+    {
+      "category": "malware_windows",
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807"
+    },
+    {
+      "category": "new_technique",
+      "title": "Backdooring self-hosted GitHub Runner (Research)",
+      "url": "https://threats.wiz.io/all-incidents/backdooring-self-hosted-github-runner"
+    },
+    {
+      "category": "malware_windows",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
     }
   ],
   "last_sent_date": "2026-12-18"
