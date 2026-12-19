@@ -1,96 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/": {
-    "ts": "2026-10-19T23:29:41.881398+00:00",
-    "title": "Nikkei discloses third data breach in a month, 1.8M records exposed"
-  },
-  "https://www.darkreading.com/threat-intelligence/microsoft-tech-support-scam-operation": {
-    "ts": "2026-10-19T23:29:41.881415+00:00",
-    "title": "Researchers Infiltrate Microsoft Tech Support Scam Operation"
-  },
-  "https://www.morphisec.com/blog/same-vulkan-host-different-payload-inside-vulcanrat207-b/": {
-    "ts": "2026-10-19T23:29:42.106964+00:00",
-    "title": "Same Vulkan Host, Different Payload: Inside VulcanRAT207.B"
-  },
-  "https://unit42.paloaltonetworks.com/active-exploitation-of-pan-os-cve-2026-0257/": {
-    "ts": "2026-10-19T23:29:42.106983+00:00",
-    "title": "Threat Brief: Active Exploitation of PAN-OS CVE-2026-0257 (Updated October 19)"
-  },
-  "https://www.rapid7.com/blog/post/etr-cve-2026-102764-critical-beyondtrust-remote-support-authentication-bypass-exploited-in-the-wild": {
-    "ts": "2026-10-19T23:29:42.106986+00:00",
-    "title": "CVE-2026-102764: Critical BeyondTrust Remote Support Authentication Bypass Exploited in the Wild"
-  },
-  "https://securityaffairs.com/201324/hacking/plex2shell-exploit-used-to-turn-vulnerable-plex-servers-into-crypto-miners.html": {
-    "ts": "2026-10-19T23:29:42.327159+00:00",
-    "title": "Plex2Shell Exploit Used to Turn Vulnerable Plex Servers Into Crypto Miners"
-  },
-  "https://www.securityweek.com/rank-math-pro-wordpress-plugin-compromised-in-supply-chain-attack/": {
-    "ts": "2026-10-19T23:29:42.548456+00:00",
-    "title": "Rank Math PRO WordPress Plugin Compromised in Supply Chain Attack"
-  },
-  "https://socradar.io/blog/zoominfo-trycircle-vicente-lopez-hdb-x-dark-web/": {
-    "ts": "2026-10-19T23:29:42.779173+00:00",
-    "title": "ZoomInfo Sale, TryCircle, Vicente L\u00f3pez, HDB, and X Leaks"
-  },
-  "https://www.sophos.com/en-us/blog/graph-reconnaissance-and-servicenow-user-enumeration-in-a-modern-identity-intrusion": {
-    "ts": "2026-10-19T23:29:43.007191+00:00",
-    "title": "Graph reconnaissance and ServiceNow user enumeration in a modern identity intrusion"
-  },
-  "https://thehackernews.com/2026/10/weekly-recap-98-zero-days-rogue-ai.html": {
-    "ts": "2026-10-19T23:29:43.234482+00:00",
-    "title": "\u26a1 Weekly Recap: 98 Zero-Days, Rogue AI Agents, $100M Crypto Theft, 700 Supermarkets Hit and More"
-  },
-  "https://www.theregister.com/security/2026/10/19/grocery-giant-ahold-delhaize-confirms-cyberattack-forced-us-and-european-systems-offline/5303970": {
-    "ts": "2026-10-19T23:29:43.234498+00:00",
-    "title": "Grocery giant Ahold Delhaize confirms cyberattack forced US and European systems offline"
-  },
-  "https://www.bleepingcomputer.com/news/security/wordpress-seo-plugin-rank-math-compromised-to-backdoor-websites/": {
-    "ts": "2026-10-19T23:29:43.457866+00:00",
-    "title": "WordPress SEO plugin Rank Math compromised to backdoor websites"
-  },
-  "https://www.darkreading.com/data-privacy/adfection-online-ads-spyware-delivery": {
-    "ts": "2026-10-19T23:29:43.683442+00:00",
-    "title": "'AdFection' Turns Ad Impressions Into Zero-Click Spyware Delivery"
-  },
-  "https://www.securityweek.com/connectwise-suspends-cloud-services-in-response-to-cyberattack/": {
-    "ts": "2026-10-19T23:29:43.907848+00:00",
-    "title": "ConnectWise Suspends Cloud Services in Response to Cyberattack"
-  },
-  "https://www.sophos.com/en-us/blog/connectwise-cloud-backup-application-abused-in-token-sweep": {
-    "ts": "2026-10-19T23:29:44.135420+00:00",
-    "title": "ConnectWise Cloud Backup application abused in cross-tenant token sweep"
-  },
-  "https://thehackernews.com/2026/10/ghostaction-attackers-plant-credential.html": {
-    "ts": "2026-10-19T23:29:44.357668+00:00",
-    "title": "GhostAction Attackers Plant Credential Stealer Disguised as Font in 94 GitHub Repositories"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-hijack-aomei-update-servers-to-secretly-spread-malware/": {
-    "ts": "2026-10-19T23:29:44.581728+00:00",
-    "title": "Hackers hijack AOMEI update servers to secretly spread malware"
-  },
-  "https://www.darkreading.com/identity-access-management-security/connectwise-disables-cloud-backups-downstream-msps": {
-    "ts": "2026-10-19T23:29:44.810193+00:00",
-    "title": "ConnectWise Disables Cloud Backups Amid Concerns for Downstream MSPs"
-  },
-  "https://www.securityweek.com/mitre-attck-v20-catalogs-ai-abuse-mfa-bypass-water-utility-attacks/": {
-    "ts": "2026-10-19T23:29:45.052998+00:00",
-    "title": "MITRE ATT&CK v20 Catalogs AI Abuse, MFA Bypass, Water Utility Attacks"
-  },
-  "https://thehackernews.com/2026/10/from-email-to-case-to-boardroom-how.html": {
-    "ts": "2026-10-19T23:29:45.280113+00:00",
-    "title": "From Email-to-Case to the Boardroom: How Inherited Agents Break Governance Built for Software"
-  },
-  "https://www.bleepingcomputer.com/news/security/inside-the-underground-market-for-know-your-client-services/": {
-    "ts": "2026-10-19T23:29:45.280130+00:00",
-    "title": "Inside the Underground Market for Know Your Client Services"
-  },
-  "https://www.securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems/": {
-    "ts": "2026-10-19T23:29:45.280133+00:00",
-    "title": "Anthropic Acquires Confidential AI Startup Opaque Systems"
-  },
-  "https://www.bleepingcomputer.com/news/security/f5-releases-out-of-band-patches-for-critical-nginx-vulnerabilities/": {
-    "ts": "2026-10-19T23:29:45.280135+00:00",
-    "title": "F5 releases out-of-band patches for critical NGINX vulnerabilities"
-  },
   "https://cybersecuritynews.com/chinese-hacker-use-ai-agent-to-hack/": {
     "ts": "2026-10-20T04:08:22.398193+00:00",
     "title": "One Hacker Uses AI Agents to Breach Over 100 Company Websites for Just $5,000"
@@ -20698,5 +20606,125 @@
   "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/": {
     "ts": "2026-12-18T21:01:39.702448+00:00",
     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack"
+  },
+  "https://forescoutstage.wpengine.com/blog/nemesiis-how-forescout-helps-you-find-and-protect-exposed-iis-servers/": {
+    "ts": "2026-12-19T00:19:22.877739+00:00",
+    "title": "NemesIIS: How Forescout Helps You Find and Protect Exposed IIS Servers"
+  },
+  "https://threats.wiz.io/all-incidents/redigo-campaign": {
+    "ts": "2026-12-19T00:19:26.830761+00:00",
+    "title": "Redigo campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
+    "ts": "2026-12-19T00:21:09.919146+00:00",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+  },
+  "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/": {
+    "ts": "2026-12-19T00:21:09.919164+00:00",
+    "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP"
+  },
+  "https://cybersecuritynews.com/deloitte-payroll-data-breach/": {
+    "ts": "2026-12-19T00:21:09.919168+00:00",
+    "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption": {
+    "ts": "2026-12-19T00:21:10.151573+00:00",
+    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption"
+  },
+  "https://gbhackers.com/mooncrack-campaign/": {
+    "ts": "2026-12-19T00:21:10.317097+00:00",
+    "title": "Mooncrack Campaign Targets LiteLLM and MCP Gateways With SSRF, SQL Injection and Code Injection"
+  },
+  "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html": {
+    "ts": "2026-12-19T00:21:10.317116+00:00",
+    "title": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers"
+  },
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
+    "ts": "2026-12-19T00:21:10.317121+00:00",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0"
+  },
+  "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906": {
+    "ts": "2026-12-19T00:21:10.317124+00:00",
+    "title": "Security through obscurity is over: All software must now be open source"
+  },
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
+    "ts": "2026-12-19T00:21:10.317127+00:00",
+    "title": "FreshBooks takes accounting platform offline after security threat"
+  },
+  "https://cybersecuritynews.com/best-dspm-tools/": {
+    "ts": "2026-12-19T00:21:10.317131+00:00",
+    "title": "Top 10 Best Data Security Posture Management (DSPM) Tools in 2027"
+  },
+  "https://forescoutstage.wpengine.com/blog/behind-the-holiday-lure-tracking-digital-fraud-infrastructure/": {
+    "ts": "2026-12-19T00:21:10.317133+00:00",
+    "title": "Behind the Holiday Lure: Tracking Digital Fraud Infrastructure"
+  },
+  "https://gbhackers.com/critical-vmware-vulnerabilities/": {
+    "ts": "2026-12-19T00:21:10.317136+00:00",
+    "title": "Critical VMware Vulnerabilities Allow Hackers to Escape Virtual Machines and Execute Host Code"
+  },
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
+    "ts": "2026-12-19T00:21:10.317139+00:00",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
+  },
+  "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920": {
+    "ts": "2026-12-19T00:21:10.317142+00:00",
+    "title": "Security vendor Trend Micro\u2019s Japanese operation succumbs to NemesIIS attack"
+  },
+  "https://threats.wiz.io/all-incidents/lastpass-goto-breach": {
+    "ts": "2026-12-19T00:21:10.317145+00:00",
+    "title": "lastpass-goto-breach (Incident)"
+  },
+  "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/": {
+    "ts": "2026-12-19T00:21:10.483789+00:00",
+    "title": "AI-Powered Cyberattacks Could Disrupt US Banks and Threaten the Financial System"
+  },
+  "https://forescoutstage.wpengine.com/blog/prepare-for-pqc-architect-for-crypto-agility/": {
+    "ts": "2026-12-19T00:21:10.648877+00:00",
+    "title": "Prepare for PQC, Architect for Crypto Agility"
+  },
+  "https://gbhackers.com/critical-servicenow-flaw/": {
+    "ts": "2026-12-19T00:21:10.809632+00:00",
+    "title": "Critical ServiceNow Flaw Allows Hackers to Escape Sandbox and Execute Malicious Code"
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": {
+    "ts": "2026-12-19T00:21:10.969755+00:00",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880": {
+    "ts": "2026-12-19T00:21:11.132819+00:00",
+    "title": "OpenAI floats a technique that makes exploits become more effective as they run"
+  },
+  "https://threats.wiz.io/all-incidents/watchdog-east-asian-csp-campaign": {
+    "ts": "2026-12-19T00:21:11.302083+00:00",
+    "title": "WatchDog East-Asian CSP campaign (Campaign)"
+  },
+  "https://cybersecuritynews.com/pointe-fisher/": {
+    "ts": "2026-12-19T00:21:11.302103+00:00",
+    "title": "Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages"
+  },
+  "https://forescoutstage.wpengine.com/blog/kuwaits-nbcc-oct-2027-deadline-how-forescout-maps-to-the-control/": {
+    "ts": "2026-12-19T00:21:11.302106+00:00",
+    "title": "Kuwait\u2019s NBCC Oct. 2027 Deadline: How Forescout Maps to the Control"
+  },
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
+    "ts": "2026-12-19T00:21:11.302109+00:00",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data"
+  },
+  "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858": {
+    "ts": "2026-12-19T00:21:11.302112+00:00",
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets"
+  },
+  "https://threats.wiz.io/all-incidents/dropbox-github-breach": {
+    "ts": "2026-12-19T00:21:11.302116+00:00",
+    "title": "Dropbox Github breach (Incident)"
+  },
+  "https://forescoutstage.wpengine.com/blog/our-cybersecurity-predictions-for-2027/": {
+    "ts": "2026-12-19T00:21:11.302119+00:00",
+    "title": "Our Cybersecurity Predictions for 2027"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": {
+    "ts": "2026-12-19T00:21:11.302122+00:00",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens"
   }
 }

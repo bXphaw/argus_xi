@@ -89,6 +89,21 @@
       "category": "new_technique",
       "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
       "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+    },
+    {
+      "category": "poland",
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Mooncrack Campaign Targets LiteLLM and MCP Gateways With SSRF, SQL Injection and Code Injection",
+      "url": "https://gbhackers.com/mooncrack-campaign/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "WatchDog East-Asian CSP campaign (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/watchdog-east-asian-csp-campaign"
     }
   ],
   "last_sent_date": "2026-12-18"
