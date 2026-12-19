@@ -1,124 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/dhs-bans-deepseek-products-across-us-federal-civilian-agencies/": {
-    "ts": "2026-10-20T14:53:00.843007+00:00",
-    "title": "DHS bans DeepSeek products across US federal civilian agencies"
-  },
-  "https://research.checkpoint.com/2026/the-risk-of-ai-powered-antidetect-browsers-in-online-fraud-and-influence-operations/": {
-    "ts": "2026-10-20T14:53:04.626387+00:00",
-    "title": "The Risk of AI-Powered Antidetect Browsers in Online Fraud and Influence Operations"
-  },
-  "https://cybersecuritynews.com/hackers-exploit-open-banking-services/": {
-    "ts": "2026-10-20T14:53:04.779997+00:00",
-    "title": "Hackers Exploit Open Banking Services to Test Stolen Credentials Without Paying a Cent"
-  },
-  "https://gbhackers.com/chatgpt-chrome-extension-expands-browser-access/": {
-    "ts": "2026-10-20T14:53:04.780019+00:00",
-    "title": "ChatGPT Chrome Extension Expands Browser Access to Read Open Tab Content"
-  },
-  "https://www.helpnetsecurity.com/2026/10/20/ncomplete-security-patches-broken-fixes-rise/": {
-    "ts": "2026-10-20T14:53:04.780024+00:00",
-    "title": "Incomplete security patches show hackers where to look next"
-  },
-  "https://www.malwarebytes.com/blog/mobile/2026/10/google-may-add-your-number-to-all-your-accounts-how-to-stop-it": {
-    "ts": "2026-10-20T14:53:04.938248+00:00",
-    "title": "Google may add your number to all your accounts: How to stop it"
-  },
-  "https://securityaffairs.com/201346/data-breach/afd-email-breach-exposes-421000-messages-in-anonymous-online-archive.html": {
-    "ts": "2026-10-20T14:53:05.078622+00:00",
-    "title": "AfD Email Breach Exposes 421,000 Messages in Anonymous Online Archive"
-  },
-  "https://www.securityweek.com/aomei-backupper-compromised-in-short-burst-supply-chain-campaign/": {
-    "ts": "2026-10-20T14:53:05.218199+00:00",
-    "title": "AOMEI Backupper Compromised in Short-Burst Supply Chain Campaign"
-  },
-  "https://socradar.io/blog/ai-pentesting-tool-questions/": {
-    "ts": "2026-10-20T14:53:05.365901+00:00",
-    "title": "30 Questions to Ask Before Buying an AI Pentesting Tool"
-  },
-  "https://www.security.com/threat-intelligence/swallowtail-russia-nato-targets": {
-    "ts": "2026-10-20T14:53:05.506632+00:00",
-    "title": "Swallowtail: Russian Espionage Group Targets Defense Firms in Two NATO Countries"
-  },
-  "https://thehackernews.com/2026/10/pegasus-spyware-infection-confirmed-on.html": {
-    "ts": "2026-10-20T14:53:05.645442+00:00",
-    "title": "Pegasus Spyware Infection Confirmed on Serbian University Rector's iPhone Days Before Election"
-  },
-  "https://www.theregister.com/cyber-crime/2026/10/20/password1-and-a-forgotten-test-account-land-welsh-outfits-in-hot-water/5304139": {
-    "ts": "2026-10-20T14:53:05.645461+00:00",
-    "title": "'Password1' and a forgotten test account land Welsh outfits in hot water"
-  },
-  "https://www.bleepingcomputer.com/news/security/cjis-v61-compliance-5-practical-priorities-for-agencies/": {
-    "ts": "2026-10-20T14:53:05.645466+00:00",
-    "title": "CJIS v6.1 Compliance: 5 Practical Priorities for Agencies"
-  },
-  "https://cybersecuritynews.com/wp2shell-attack/": {
-    "ts": "2026-10-20T14:53:05.783968+00:00",
-    "title": "WP2Shell Attack Lets Hackers Create WordPress Admin Accounts and Install Web Shells Without Login"
-  },
-  "https://gbhackers.com/us-government-bans-deepseek-ai/": {
-    "ts": "2026-10-20T14:53:05.783988+00:00",
-    "title": "US Government Bans DeepSeek AI From Federal Civilian Agency IT Systems"
-  },
-  "https://www.helpnetsecurity.com/2026/10/20/exploitation-siemens-software-center-vulnerability-cve-2026-110936/": {
-    "ts": "2026-10-20T14:53:05.923491+00:00",
-    "title": "Attackers exploit Siemens Software Center flaw in active ClickFix malware campaign"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/meta-says-it-fixed-smart-glasses-unprompted-eavesdropping": {
-    "ts": "2026-10-20T14:53:06.064754+00:00",
-    "title": "Meta glasses caught recording conversations without wake phrase"
-  },
-  "https://www.securityweek.com/the-key-to-ai-software-security-isnt-speed-its-maturity/": {
-    "ts": "2026-10-20T14:53:06.210545+00:00",
-    "title": "The Key to AI Software Security Isn\u2019t Speed, It\u2019s Maturity"
-  },
-  "https://socradar.io/blog/japan-data-breaches-2026-inside-the-october-surge/": {
-    "ts": "2026-10-20T14:53:06.350855+00:00",
-    "title": "Japan Data Breaches 2026: Inside the October Surge"
-  },
-  "https://thehackernews.com/2026/10/whatsapp-hid-instructions-in-help-pages.html": {
-    "ts": "2026-10-20T14:53:06.491027+00:00",
-    "title": "WhatsApp Hid Instructions in Help Pages Telling Its AI Chatbot Not to Recommend Privacy Regulators"
-  },
-  "https://www.theregister.com/security/2026/10/20/bullhorn-sees-red-after-cyberattack-knocks-recruitment-platform-offline/5304114": {
-    "ts": "2026-10-20T14:53:06.491045+00:00",
-    "title": "Bullhorn sees red after cyberattack knocks recruitment platform offline"
-  },
-  "https://www.bleepingcomputer.com/news/security/hacker-gets-8-years-for-stealing-33-million-from-taxpayers/": {
-    "ts": "2026-10-20T14:53:06.491049+00:00",
-    "title": "Hacker gets 8 years for stealing $3.3 million from taxpayers"
-  },
-  "https://cybersecuritynews.com/hackers-use-generative-ai/": {
-    "ts": "2026-10-20T14:53:06.637538+00:00",
-    "title": "Hackers Use Generative AI to Build Custom Malware and Bypass Traditional Security Detection"
-  },
-  "https://gbhackers.com/hackers-exploit-palo-alto-networks-pan-os-flaw/": {
-    "ts": "2026-10-20T14:53:06.776129+00:00",
-    "title": "Hackers Exploit Palo Alto Networks PAN-OS Flaw to Bypass MFA and Deploy Ransomware"
-  },
-  "https://www.helpnetsecurity.com/2026/10/20/malicious-calendar-invites/": {
-    "ts": "2026-10-20T14:53:06.926600+00:00",
-    "title": "Quarantined, but still on your calendar: The explosion of invite-based attacks"
-  },
-  "https://www.malwarebytes.com/blog/scams/2026/10/man-seeking-love-travels-2000-km-to-meet-an-ai-generated-woman": {
-    "ts": "2026-10-20T14:53:07.067134+00:00",
-    "title": "Man seeking love travels 2,000 km to meet an AI-generated woman"
-  },
-  "https://www.securityweek.com/ahold-delhaize-restoring-services-disrupted-by-cyberattack/": {
-    "ts": "2026-10-20T14:53:07.206546+00:00",
-    "title": "Ahold Delhaize Restoring Services Disrupted by Cyberattack"
-  },
-  "https://socradar.io/blog/inc-gentlemen-ransomware-ai-infrastructure/": {
-    "ts": "2026-10-20T14:53:07.349018+00:00",
-    "title": "INC and The Gentlemen Ransomware: Exposed AI Infrastructure"
-  },
-  "https://thehackernews.com/2026/10/what-security-teams-can-do-to-tame-wild.html": {
-    "ts": "2026-10-20T14:53:07.492260+00:00",
-    "title": "What Security Teams Can Do To Tame Wild Code"
-  },
-  "https://www.theregister.com/public-sector/2026/10/20/whitehall-shuts-the-front-door-on-digital-id-but-leaves-the-back-open/5304100": {
-    "ts": "2026-10-20T14:53:07.633501+00:00",
-    "title": "Whitehall shuts the front door on digital ID but leaves the back open"
-  },
   "https://gbhackers.com/hackers-compromise-ovhcloud-github-repository/": {
     "ts": "2026-10-20T19:03:51.470997+00:00",
     "title": "Hackers Compromise OVHcloud GitHub Repository to Distribute Secret-Stealing Malware"
@@ -20834,5 +20714,125 @@
   "https://threats.wiz.io/all-incidents/javascript-injection-via-wordpress-exploitation": {
     "ts": "2026-12-19T11:53:54.316319+00:00",
     "title": "JavaScript injection via WordPress exploitation (Campaign)"
+  },
+  "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-19T16:45:04.444840+00:00",
+    "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://threats.wiz.io/all-incidents/siloscape-campaign": {
+    "ts": "2026-12-19T16:45:15.031528+00:00",
+    "title": "Siloscape campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/gin-docker-cryptojacking-campaign": {
+    "ts": "2026-12-19T16:45:16.771847+00:00",
+    "title": "Gin Docker cryptojacking campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/teamtnt-campaigns": {
+    "ts": "2026-12-19T16:45:16.776602+00:00",
+    "title": "TeamTNT campaigns (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/dreambus-campaign": {
+    "ts": "2026-12-19T16:45:16.784439+00:00",
+    "title": "dreambus-campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/loggerminer-campaign": {
+    "ts": "2026-12-19T16:45:18.670210+00:00",
+    "title": "Loggerminer campaign (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/cetus-campaign": {
+    "ts": "2026-12-19T16:45:19.412714+00:00",
+    "title": "Cetus campaign (Campaign)"
+  },
+  "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/": {
+    "ts": "2026-12-19T16:45:59.186999+00:00",
+    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware"
+  },
+  "https://www.group-ib.com/blog/spend-management-abuse-fraud-classiscam/": {
+    "ts": "2026-12-19T16:45:59.187020+00:00",
+    "title": "The Checker You Pay For"
+  },
+  "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html": {
+    "ts": "2026-12-19T16:45:59.366938+00:00",
+    "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure"
+  },
+  "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/": {
+    "ts": "2026-12-19T16:45:59.544858+00:00",
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks"
+  },
+  "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848": {
+    "ts": "2026-12-19T16:45:59.728514+00:00",
+    "title": "Never-before-seen cyberweapon used in US water system attacks"
+  },
+  "https://threats.wiz.io/all-incidents/from-code-commit-to-production-takeover": {
+    "ts": "2026-12-19T16:45:59.905367+00:00",
+    "title": "From code commit to production takeover (Research)"
+  },
+  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
+    "ts": "2026-12-19T16:45:59.905388+00:00",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+  },
+  "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/": {
+    "ts": "2026-12-19T16:46:00.084216+00:00",
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408": {
+    "ts": "2026-12-19T16:46:00.262648+00:00",
+    "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in"
+  },
+  "https://threats.wiz.io/all-incidents/from-s3-bucket-to-jenkins-credential-dump": {
+    "ts": "2026-12-19T16:46:00.440544+00:00",
+    "title": "From S3 bucket to Jenkins credential dump (Research)"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366": {
+    "ts": "2026-12-19T16:46:00.618647+00:00",
+    "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack"
+  },
+  "https://threats.wiz.io/all-incidents/unc3379-npm-supply-chain-attacks": {
+    "ts": "2026-12-19T16:46:00.797747+00:00",
+    "title": "UNC3379 npm supply chain attacks (Campaign)"
+  },
+  "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351": {
+    "ts": "2026-12-19T16:46:00.977347+00:00",
+    "title": "Remember Gumtree? Time to change that password"
+  },
+  "https://threats.wiz.io/all-incidents/ivanti-supply-chain": {
+    "ts": "2026-12-19T16:46:01.160351+00:00",
+    "title": "ivanti-supply-chain (Incident)"
+  },
+  "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320": {
+    "ts": "2026-12-19T16:46:01.347214+00:00",
+    "title": "Travelodge checks in with customers after booking system breach"
+  },
+  "https://threats.wiz.io/all-incidents/tsunami-targeting-jenkins-and-weblogic": {
+    "ts": "2026-12-19T16:46:01.524281+00:00",
+    "title": "Tsunami targeting Jenkins and Weblogic (Campaign)"
+  },
+  "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010": {
+    "ts": "2026-12-19T16:46:01.524301+00:00",
+    "title": "Consultant replaced flying toasters screensaver with flying password humiliation"
+  },
+  "https://threats.wiz.io/all-incidents/abcbot-huawei-cloud-targeting-campaign": {
+    "ts": "2026-12-19T16:46:01.711274+00:00",
+    "title": "Abcbot Huawei Cloud targeting campaign (Campaign)"
+  },
+  "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291": {
+    "ts": "2026-12-19T16:46:01.711293+00:00",
+    "title": "Australian supermarket Woolworths using \u2018manual procedures\u2019 to get food into stores after cyberattacks"
+  },
+  "https://threats.wiz.io/all-incidents/codecov-incident": {
+    "ts": "2026-12-19T16:46:01.894481+00:00",
+    "title": "Codecov incident (Incident)"
+  },
+  "https://threats.wiz.io/all-incidents/multiple-organizations-vulnerable-to-dependency-confusion": {
+    "ts": "2026-12-19T16:46:02.071139+00:00",
+    "title": "Multiple organizations vulnerable to dependency confusion (Research)"
+  },
+  "https://threats.wiz.io/all-incidents/solarwinds-supply-chain-attack": {
+    "ts": "2026-12-19T16:46:02.254987+00:00",
+    "title": "solarwinds-supply-chain-attack (Campaign)"
+  },
+  "https://threats.wiz.io/all-incidents/apple-cloud-key-exposure": {
+    "ts": "2026-12-19T16:46:02.255009+00:00",
+    "title": "Apple cloud key exposure (Research)"
   }
 }
