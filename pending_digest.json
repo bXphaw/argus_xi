@@ -64,6 +64,56 @@
       "category": "apt_campaign",
       "title": "solarwinds-supply-chain-attack (Campaign)",
       "url": "https://threats.wiz.io/all-incidents/solarwinds-supply-chain-attack"
+    },
+    {
+      "category": "new_technique",
+      "title": "Behind the scenes in the Expel SOC: Alert-to-fix in AWS (Incident)",
+      "url": "https://threats.wiz.io/all-incidents/behind-the-scenes-in-the-expel-soc-alert-to-fix-in-aws"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Meow database server campaign (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/meow-database-server-campaign"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Exim exploitation by Sandworm (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/exim-exploitation-by-sandworm"
+    },
+    {
+      "category": "new_technique",
+      "title": "Large-scale cryptomining attack against K8s clusters detected by Azure (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/large-scale-cryptomining-attack-against-k8s-clusters-detected-by-azure"
+    },
+    {
+      "category": "malware_linux",
+      "title": "kinsing-campaign-2020 (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/kinsing-campaign-2020"
+    },
+    {
+      "category": "new_technique",
+      "title": "Webmin supply chain attack (2018) (Incident)",
+      "url": "https://threats.wiz.io/all-incidents/webmin-supply-chain-attack-2018"
+    },
+    {
+      "category": "new_technique",
+      "title": "US DoD NIPRNet access via Atlassian SSRF (Research)",
+      "url": "https://threats.wiz.io/all-incidents/us-dod-niprnet-access-via-atlassian-ssrf"
+    },
+    {
+      "category": "new_technique",
+      "title": "The Los Angeles Times Cryptomining Attack (Incident)",
+      "url": "https://threats.wiz.io/all-incidents/the-los-angeles-times-cryptomining-attack"
+    },
+    {
+      "category": "malware_linux",
+      "title": "Operation Windigo (Campaign)",
+      "url": "https://threats.wiz.io/all-incidents/operation-windigo"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Operation Aurora (Incident)",
+      "url": "https://threats.wiz.io/all-incidents/operation-aurora"
     }
   ],
   "last_sent_date": "2026-12-19"
