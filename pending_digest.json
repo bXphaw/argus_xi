@@ -1,4 +1,55 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "poland",
+      "title": "21st December\u2013 Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/"
+    },
+    {
+      "category": "malware_android",
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Behind NemesIIS: Analysis of Attacker Arsenal Targeting IIS and Portainer",
+      "url": "https://www.forescout.com/blog/behind-nemesiis-analysis-of-attacker-arsenal-targeting-iis-and-portainer/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Inside SiriusQT: A Seriously Skilled RAT",
+      "url": "https://www.group-ib.com/blog/siriusqt-rat-hvnc-stealer/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/"
+    },
+    {
+      "category": "malware_ios",
+      "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on"
+    },
+    {
+      "category": "new_technique",
+      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+    },
+    {
+      "category": "new_technique",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+    },
+    {
+      "category": "threat_actor",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+    },
+    {
+      "category": "malware_ios",
+      "title": "Hacked Website Targets iPhones With Exploit Code and Windows Users With Fake Cloudflare Checks.",
+      "url": "https://gbhackers.com/iphone-exploit-code/"
+    }
+  ],
   "last_sent_date": "2026-12-21"
 }
