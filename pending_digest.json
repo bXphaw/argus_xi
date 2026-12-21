@@ -1,30 +1,4 @@
 {
-  "items": [
-    {
-      "category": "apt_campaign",
-      "title": "Stray Cat, Open Doors: How k0t Wanders Through the Network Edge",
-      "url": "https://www.group-ib.com/blog/stray-cat-network-edge/"
-    },
-    {
-      "category": "malware_other",
-      "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127",
-      "url": "https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html"
-    },
-    {
-      "category": "new_technique",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
-    },
-    {
-      "category": "new_technique",
-      "title": "CVE-2026-109618 and CVE-2026-109619: PHP Vulnerable to Unauthenticated RCE Attacks",
-      "url": "https://www.zscaler.com/blogs/security-research/cve-2026-109618-and-cve-2026-109619-php-vulnerable-unauthenticated-rce"
-    },
-    {
-      "category": "apt_campaign",
-      "title": "Inside a Global AI-Assisted Hacking Campaign",
-      "url": "https://www.zscaler.com/blogs/security-research/inside-global-ai-assisted-hacking-campaign"
-    }
-  ],
-  "last_sent_date": "2026-12-20"
+  "items": [],
+  "last_sent_date": "2026-12-21"
 }

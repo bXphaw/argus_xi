@@ -1,124 +1,4 @@
 {
-  "https://cybersecuritynews.com/siemens-software-center-flaw-exploited/": {
-    "ts": "2026-10-22T09:18:31.604514+00:00",
-    "title": "Hackers Actively Exploiting Siemens Software Center Flaw in ClickFix Malware Attacks"
-  },
-  "https://cybersecuritynews.com/critical-signal-vulnerability/": {
-    "ts": "2026-10-22T09:18:35.073439+00:00",
-    "title": "Critical Signal Vulnerability Could Keep Your Mic and Camera Live Even After Hang Up"
-  },
-  "https://www.bleepingcomputer.com/news/security/authorities-disrupt-nearly-11-000-cybercrime-networks-in-africa/": {
-    "ts": "2026-10-22T09:20:51.385680+00:00",
-    "title": "Authorities disrupt nearly 11,000 cybercrime networks in Africa"
-  },
-  "https://cybersecuritynews.com/samsung-tv-tracking-after-users-turn-it-off/": {
-    "ts": "2026-10-22T09:20:51.385701+00:00",
-    "title": "Samsung and Vizio Smart TVs Still Send Tracking-Like Traffic After Users Turn It Off"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/uae-transitions-50-government-services-agentic-ai": {
-    "ts": "2026-10-22T09:20:51.385705+00:00",
-    "title": "UAE Transitions 50% of Gov't Services to Agentic AI"
-  },
-  "https://gbhackers.com/hackers-exploit-siemens-software-center-vulnerability/": {
-    "ts": "2026-10-22T09:20:51.633841+00:00",
-    "title": "Hackers Exploit Siemens Software Center Vulnerability to Execute Malicious Code"
-  },
-  "https://www.group-ib.com/blog/siriusqt-rat-hvnc-stealer/": {
-    "ts": "2026-10-22T09:20:51.878483+00:00",
-    "title": "Inside SiriusQT: A Seriously Skilled RAT"
-  },
-  "https://www.helpnetsecurity.com/2026/10/22/anthropic-attack-surface-reduction-open-source/": {
-    "ts": "2026-10-22T09:20:52.105743+00:00",
-    "title": "Anthropic finds 94 cases where open-source projects drop security controls without warning"
-  },
-  "https://securelist.com/uefi-bootkit-blackx/121539/": {
-    "ts": "2026-10-22T09:20:52.347875+00:00",
-    "title": "How APT41 revived the BlackLotus bootkit to attack diplomatic organizations in Central Asia"
-  },
-  "https://securityaffairs.com/201464/cyber-crime/fbi-and-cisa-warn-of-safepay-ransomware-attacks-on-600-organizations.html": {
-    "ts": "2026-10-22T09:20:52.576971+00:00",
-    "title": "FBI and CISA Warn of SafePay Ransomware Attacks on 600 Organizations"
-  },
-  "https://www.securityweek.com/oracle-patches-over-1200-vulnerabilities-with-october-2026-cpu/": {
-    "ts": "2026-10-22T09:20:52.802445+00:00",
-    "title": "Oracle Patches Over 1,200 Vulnerabilities With October 2026 CPU"
-  },
-  "https://www.sekoia.com/blog/isoc-ai-agents-and-the-changing-role-of-the-analyst": {
-    "ts": "2026-10-22T09:20:53.023745+00:00",
-    "title": "ISOC, AI Agents, And The New Shape Of Security Operations"
-  },
-  "https://socradar.io/blog/litellm-supply-chain-attack-pypi-docker/": {
-    "ts": "2026-10-22T09:20:53.254533+00:00",
-    "title": "New LiteLLM Supply Chain Attack Hits PyPI and Docker"
-  },
-  "https://thehackernews.com/2026/10/litellm-suspects-github-token-leak-in.html": {
-    "ts": "2026-10-22T09:20:53.475228+00:00",
-    "title": "LiteLLM Suspects GitHub Token Leak in AI Gateway Logs Behind Malicious Package Release"
-  },
-  "https://www.theregister.com/security/2026/10/22/certification-authority-emudhra-defends-its-laughably-weak-private-keys/5304647": {
-    "ts": "2026-10-22T09:20:53.696496+00:00",
-    "title": "Certification authority eMudhra defends its laughably weak private keys"
-  },
-  "https://gbhackers.com/post-quantum-encryption/": {
-    "ts": "2026-10-22T09:20:53.696514+00:00",
-    "title": "North Korean Hackers Use Post-Quantum Encryption to Conceal Malware in New Cyberespionage Campaign"
-  },
-  "https://www.helpnetsecurity.com/2026/10/22/signal-ringrtc-vulnerability-cve-2026-113380/": {
-    "ts": "2026-10-22T09:20:53.696518+00:00",
-    "title": "Signal flaw could expose audio and video even after users hang up"
-  },
-  "https://www.securityweek.com/meta-ordered-to-pay-new-mexico-25-billion-for-deceiving-users-about-privacy-on-facebook/": {
-    "ts": "2026-10-22T09:20:53.922936+00:00",
-    "title": "Meta Ordered to Pay New Mexico $25 Billion for Deceiving Users About Privacy on Facebook"
-  },
-  "https://thehackernews.com/2026/10/nodejs-brotli-decoder-bug-could-allow.html": {
-    "ts": "2026-10-22T09:20:54.154084+00:00",
-    "title": "Node.js Brotli Decoder Bug Could Allow Remote Code Execution in All Supported Versions"
-  },
-  "https://gbhackers.com/onamae-com-cloud-servers/": {
-    "ts": "2026-10-22T09:20:54.377225+00:00",
-    "title": "Hackers Plant Malware on Onamae.com Cloud Servers, 26,739 Systems Potentially Affected"
-  },
-  "https://www.helpnetsecurity.com/2026/10/22/interpol-africa-cybercrime-crackdown-operation-serengeti-iii/": {
-    "ts": "2026-10-22T09:20:54.598997+00:00",
-    "title": "Africa cybercrime crackdown nets 1,462 arrests and over $105 million"
-  },
-  "https://thehackernews.com/2026/10/new-qpack-flaws-can-crash-http3-servers.html": {
-    "ts": "2026-10-22T09:20:54.821272+00:00",
-    "title": "New QPACK Flaws Can Crash HTTP/3 Servers, Trigger Up to 4,000-Fold Memory Amplification"
-  },
-  "https://cybersecuritynews.com/hackers-are-using-real-dell/": {
-    "ts": "2026-10-22T09:20:54.821290+00:00",
-    "title": "Hackers Are Using Real Dell and Staples Emails to Make Their Scams Look Legitimate"
-  },
-  "https://gbhackers.com/ai-powered-cyberattacks/": {
-    "ts": "2026-10-22T09:20:55.050661+00:00",
-    "title": "Hackers Combine Claude Code, Codex, Grok, and DeepSeek to Automate Attacks Worldwide"
-  },
-  "https://www.helpnetsecurity.com/2026/10/22/openai-vulnerability-disclosure-plan/": {
-    "ts": "2026-10-22T09:20:55.050680+00:00",
-    "title": "AI-found bugs are expected to rise, and OpenAI has a five-stage response plan"
-  },
-  "https://thehackernews.com/2026/10/someone-tried-to-exploit-php2shell-4.html": {
-    "ts": "2026-10-22T09:20:55.276173+00:00",
-    "title": "Someone Tried to Exploit PHP2Shell 4 Days Before the Vulnerabilities Were Publicly Disclosed"
-  },
-  "https://cybersecuritynews.com/hackers-used-claude-and-grok/": {
-    "ts": "2026-10-22T09:20:55.502675+00:00",
-    "title": "Hackers Used Claude and Grok to Automate Cyberattacks on Over 400 Banks and Financial Firms"
-  },
-  "https://gbhackers.com/signal-vulnerability/": {
-    "ts": "2026-10-22T09:20:55.733706+00:00",
-    "title": "Signal Vulnerability Could Keep Microphone Active Even After Users Hang Up"
-  },
-  "https://www.helpnetsecurity.com/2026/10/22/roger-halbheer-microsoft-data-sovereignty/": {
-    "ts": "2026-10-22T09:20:55.963079+00:00",
-    "title": "Sovereignty vs. security: Microsoft\u2019s Roger Halbheer says you\u2019re asking the wrong question"
-  },
-  "https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html": {
-    "ts": "2026-10-22T09:20:56.199349+00:00",
-    "title": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack"
-  },
   "https://rewterz.com/threat-advisory/php-releases-emergency-updates-for-critical-php2shell-vulnerabilities": {
     "ts": "2026-10-22T14:57:47.422064+00:00",
     "title": "PHP Releases Emergency Updates for Critical PHP2Shell Vulnerabilities"
@@ -20262,5 +20142,125 @@
   "https://cybersecuritynews.com/eurostar-hacked/": {
     "ts": "2026-12-21T04:45:01.109178+00:00",
     "title": "Eurostar Hacked: Customer\u2019s Personal Data Exposed in Cyber Attack"
+  },
+  "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/": {
+    "ts": "2026-12-21T12:45:37.085790+00:00",
+    "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003"
+  },
+  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": {
+    "ts": "2026-12-21T12:47:43.351082+00:00",
+    "title": "European railway operator Eurostar discloses data breach"
+  },
+  "https://cybersecuritynews.com/wordpress-admin-accounts/": {
+    "ts": "2026-12-21T12:47:43.351100+00:00",
+    "title": "Hackers Can Hide WordPress Admin Accounts to Regain Control Even After Malware Removal"
+  },
+  "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix": {
+    "ts": "2026-12-21T12:47:43.351104+00:00",
+    "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix"
+  },
+  "https://gbhackers.com/lawfulrat-malware-attack-2/": {
+    "ts": "2026-12-21T12:47:43.573540+00:00",
+    "title": "LawfulRAT Malware Lets Hackers Secretly Control Macs and Hijack Logged-In Accounts"
+  },
+  "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified": {
+    "ts": "2026-12-21T12:47:43.573561+00:00",
+    "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified"
+  },
+  "https://www.recordedfuture.com/blog/php2shell-vulnerability-exploitation": {
+    "ts": "2026-12-21T12:47:43.703196+00:00",
+    "title": "PHP2Shell Exploitation: Two Critical PHP Flaws Explained"
+  },
+  "https://securelist.com/structured-approach-to-siem-operations/122372/": {
+    "ts": "2026-12-21T12:47:43.703217+00:00",
+    "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents"
+  },
+  "https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html": {
+    "ts": "2026-12-21T12:47:43.703222+00:00",
+    "title": "IoT and OT Systems: Europe\u2019s Critical Infrastructure Faces Growing Cyber Threats"
+  },
+  "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/": {
+    "ts": "2026-12-21T12:47:43.703225+00:00",
+    "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities"
+  },
+  "https://socradar.io/blog/major-cyber-attacks-november-2026/": {
+    "ts": "2026-12-21T12:47:43.703228+00:00",
+    "title": "November 2026: DWP Cyber Incident, Nitori Breach, and More"
+  },
+  "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": {
+    "ts": "2026-12-21T12:47:43.835022+00:00",
+    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps"
+  },
+  "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/": {
+    "ts": "2026-12-21T12:47:43.971014+00:00",
+    "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience": {
+    "ts": "2026-12-21T12:47:44.102802+00:00",
+    "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience"
+  },
+  "https://gbhackers.com/github-open-source-vulnerability-reporting/": {
+    "ts": "2026-12-21T12:47:44.242549+00:00",
+    "title": "GitHub Reveals Massive Surge in Open-Source Vulnerability Reporting"
+  },
+  "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/": {
+    "ts": "2026-12-21T12:47:44.373498+00:00",
+    "title": "Native Instruments discloses customer data breach caused by an unrevoked credential"
+  },
+  "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2": {
+    "ts": "2026-12-21T12:47:44.373513+00:00",
+    "title": "A week in security (December 14 \u2013 December 20)"
+  },
+  "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html": {
+    "ts": "2026-12-21T12:47:44.509001+00:00",
+    "title": "DarkSword iPhone Exploit Kit Hid on Lavazza\u2019s Websites. Volvo May Be Next"
+  },
+  "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/": {
+    "ts": "2026-12-21T12:47:44.509018+00:00",
+    "title": "British Tax Agency Data Breach Impacts 8.5 Million"
+  },
+  "https://socradar.io/blog/washington-post-mayo-clinic-pepsico-winrar-zero-day/": {
+    "ts": "2026-12-21T12:47:44.635375+00:00",
+    "title": "Washington Post, Mayo Clinic, PepsiCo, Generali, WinRAR Zero-Day, Police Accounts, and CMS Energy"
+  },
+  "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html": {
+    "ts": "2026-12-21T12:47:44.635394+00:00",
+    "title": "Your Post-Quantum Migration Needs Five Deadlines"
+  },
+  "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/": {
+    "ts": "2026-12-21T12:47:44.768957+00:00",
+    "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks": {
+    "ts": "2026-12-21T12:47:44.894986+00:00",
+    "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks"
+  },
+  "https://gbhackers.com/google-gemini-vulnerability/": {
+    "ts": "2026-12-21T12:47:45.028501+00:00",
+    "title": "Google Gemini Vulnerability Leaked Users\u2019 Private Chat Titles Without Authentication"
+  },
+  "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/": {
+    "ts": "2026-12-21T12:47:45.164814+00:00",
+    "title": "Your compromised AI agent may look like a productive one"
+  },
+  "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html": {
+    "ts": "2026-12-21T12:47:45.294451+00:00",
+    "title": "Fake Christmas invitations used to install remote control software ScreenConnect"
+  },
+  "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
+    "ts": "2026-12-21T12:47:45.294467+00:00",
+    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People"
+  },
+  "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html": {
+    "ts": "2026-12-21T12:47:45.429496+00:00",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist"
+  },
+  "https://cybersecuritynews.com/microsoft-untested-drivers-reaching-windows/": {
+    "ts": "2026-12-21T12:47:45.429511+00:00",
+    "title": "Microsoft Warns Untested Drivers Are Reaching Windows PCs, Tightens Security Rules"
+  },
+  "https://gbhackers.com/wordpress-admin-accounts/": {
+    "ts": "2026-12-21T12:47:45.429515+00:00",
+    "title": "Hidden WordPress Admin Accounts Could Let Hackers Return After Website Cleanup"
   }
 }
