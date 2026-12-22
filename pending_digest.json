@@ -39,6 +39,36 @@
       "category": "new_technique",
       "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
       "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
+    },
+    {
+      "category": "malware_ios",
+      "title": "Five Fake Meta Muse Apps on Apple\u2019s App Store Steal Facebook Sessions Despite 2FA",
+      "url": "https://gbhackers.com/five-fake-meta-muse-apps/"
+    },
+    {
+      "category": "new_technique",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+    },
+    {
+      "category": "malware_other",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
+    {
+      "category": "threat_actor",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+      "category": "malware_ios",
+      "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication",
+      "url": "https://cybersecuritynews.com/fake-muse-apps/"
     }
   ],
   "last_sent_date": "2026-12-22"

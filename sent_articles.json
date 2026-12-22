@@ -1,80 +1,4 @@
 {
-  "https://gbhackers.com/capcom-confirms-data-breach/": {
-    "ts": "2026-10-23T21:57:37.080246+00:00",
-    "title": "Capcom Confirms Data Breach Exposing 11.7 Million CAPCOM ID Records"
-  },
-  "https://www.bleepingcomputer.com/news/security/abandoned-popcorn-time-app-exposed-millions-of-device-to-rce-attacks/": {
-    "ts": "2026-10-23T21:59:01.307031+00:00",
-    "title": "Abandoned Popcorn Time app exposed millions of devices to RCE attacks"
-  },
-  "https://cybersecuritynews.com/whatsapp-stop-working-without-registered-sim/": {
-    "ts": "2026-10-23T21:59:01.307045+00:00",
-    "title": "WhatsApp May Stop Working Without Registered SIM Under New Rules"
-  },
-  "https://www.darkreading.com/cyber-risk/trust-is-not-what-it-seems-and-fraudsters-are-counting-on-it": {
-    "ts": "2026-10-23T21:59:01.307049+00:00",
-    "title": "Trust Is Not What It Seems \u2014 And Fraudsters Are Counting on It"
-  },
-  "https://gbhackers.com/critical-hpe-aruba-aos-8-flaw/": {
-    "ts": "2026-10-23T21:59:01.515621+00:00",
-    "title": "Critical HPE Aruba AOS-8 Flaw Allows Hackers to Bypass SSH Authentication and Take Over Systems"
-  },
-  "https://securityaffairs.com/201595/security/php-warns-of-new-code-execution-flaw-days-after-php2shell-patches.html": {
-    "ts": "2026-10-23T21:59:01.705012+00:00",
-    "title": "PHP Warns of New Code Execution Flaw Days After PHP2Shell Patches"
-  },
-  "https://thehackernews.com/2026/10/blackx-uefi-bootkit-bypasses-secure.html": {
-    "ts": "2026-10-23T21:59:01.896053+00:00",
-    "title": "BlackX UEFI Bootkit Bypasses Secure Boot on Patched Windows Systems Missing Revocations"
-  },
-  "https://www.theregister.com/security/2026/10/23/theres-a-third-php2shell-bug-but-it-wont-get-an-emergency-fix/5305208": {
-    "ts": "2026-10-23T21:59:02.097843+00:00",
-    "title": "There's a third PHP2Shell bug, but it won't get an emergency fix"
-  },
-  "https://cybersecuritynews.com/okta-access-gateway-flaw/": {
-    "ts": "2026-10-23T21:59:02.294836+00:00",
-    "title": "Critical Okta Access Gateway Flaw Lets Attackers With Admin Access Execute System Commands"
-  },
-  "https://www.darkreading.com/application-security/exposed-php2shell-cyber-experts-advice": {
-    "ts": "2026-10-23T21:59:02.492661+00:00",
-    "title": "Exposed to PHP2Shell? Cyber Experts Weigh in With Advice"
-  },
-  "https://www.theregister.com/ai-and-ml/2026/10/23/red-team-report-found-openai-utterly-failed-to-monitor-its-agents-during-hugging-face-attack/5305200": {
-    "ts": "2026-10-23T21:59:02.701822+00:00",
-    "title": "Red-team report found OpenAI utterly failed to monitor its agents during Hugging Face attack"
-  },
-  "https://cybersecuritynews.com/hpe-warns-aruba-networking-flaws/": {
-    "ts": "2026-10-23T21:59:02.701835+00:00",
-    "title": "HPE Warns Critical Aruba Networking Flaws Could Let Hackers Take Complete Control of Devices"
-  },
-  "https://gbhackers.com/quest-diagnostics-confirms-cyberattack/": {
-    "ts": "2026-10-23T21:59:02.701839+00:00",
-    "title": "Quest Diagnostics Confirms Cyberattack Exposing Patient Records in Quanum System"
-  },
-  "https://cybersecuritynews.com/stealc-malware/": {
-    "ts": "2026-10-23T21:59:02.890852+00:00",
-    "title": "StealC Malware Returns as New Stadia RAT to Steal Passwords and Secretly Control Windows PCs"
-  },
-  "https://gbhackers.com/unauthorized-ai-agents-found-accessing-customer-accounts/": {
-    "ts": "2026-10-23T21:59:02.890863+00:00",
-    "title": "Unauthorized AI Agents Found Accessing Customer Accounts at Major U.S. Banks"
-  },
-  "https://cybersecuritynews.com/critical-php2shell-exploit-code/": {
-    "ts": "2026-10-23T21:59:03.093811+00:00",
-    "title": "Critical PHP2Shell Exploit Code Goes Public as Hackers Attempt to Deploy Botnet Malware"
-  },
-  "https://gbhackers.com/sbi-notifies-customers-affected-by-recent-cybersecurity-incident/": {
-    "ts": "2026-10-23T21:59:03.301939+00:00",
-    "title": "SBI Notifies Customers Affected by Recent Cybersecurity Incident"
-  },
-  "https://cybersecuritynews.com/hackers-use-new-blackx-bootkit/": {
-    "ts": "2026-10-23T21:59:03.502984+00:00",
-    "title": "Hackers Use New BlackX Bootkit to Bypass Windows Secure Boot on Fully Patched Systems"
-  },
-  "https://gbhackers.com/php-rce-vulnerabilities/": {
-    "ts": "2026-10-23T21:59:03.693072+00:00",
-    "title": "PoC Exploit Released for Two Critical PHP RCE Vulnerabilities as Hackers Launch Attacks"
-  },
   "https://www.crowdstrike.com/en-us/blog/obstacles-to-weaponizing-php2shell-likely-constrain-exploitation/": {
     "ts": "2026-10-24T00:27:12.449856+00:00",
     "title": "Obstacles to Weaponizing PHP2Shell Likely Constrain Immediate Widespread Exploitation"
@@ -20078,5 +20002,125 @@
   "https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/": {
     "ts": "2026-12-22T18:59:25.954368+00:00",
     "title": "SMBs want expert cybersecurity support without giving up control"
+  },
+  "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html": {
+    "ts": "2026-12-22T23:46:10.542808+00:00",
+    "title": "Yazio Data Breach Impacts 26.5 Million Users"
+  },
+  "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/": {
+    "ts": "2026-12-22T23:46:10.564795+00:00",
+    "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code"
+  },
+  "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": {
+    "ts": "2026-12-22T23:47:55.266792+00:00",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records"
+  },
+  "https://cybersecuritynews.com/att-59-million-settlement/": {
+    "ts": "2026-12-22T23:47:55.266809+00:00",
+    "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers\u2019 Information"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted": {
+    "ts": "2026-12-22T23:47:55.430507+00:00",
+    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted"
+  },
+  "https://gbhackers.com/five-fake-meta-muse-apps/": {
+    "ts": "2026-12-22T23:47:55.513378+00:00",
+    "title": "Five Fake Meta Muse Apps on Apple\u2019s App Store Steal Facebook Sessions Despite 2FA"
+  },
+  "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/": {
+    "ts": "2026-12-22T23:47:55.513400+00:00",
+    "title": "Microsoft CEO warns AI could drive up the price of staying safe"
+  },
+  "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/": {
+    "ts": "2026-12-22T23:47:55.597053+00:00",
+    "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127"
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
+    "ts": "2026-12-22T23:47:55.680697+00:00",
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208": {
+    "ts": "2026-12-22T23:47:55.680716+00:00",
+    "title": "If someone you love is freaking out about AI, have them read this article"
+  },
+  "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/": {
+    "ts": "2026-12-22T23:47:55.680721+00:00",
+    "title": "What is data security? Definition, principles and best practices"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
+    "ts": "2026-12-22T23:47:55.680724+00:00",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data"
+  },
+  "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/": {
+    "ts": "2026-12-22T23:47:55.772022+00:00",
+    "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed"
+  },
+  "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages": {
+    "ts": "2026-12-22T23:47:55.863089+00:00",
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages"
+  },
+  "https://gbhackers.com/indian-government-warning-for-apple-device-users/": {
+    "ts": "2026-12-22T23:47:55.952954+00:00",
+    "title": "Indian Government Issues High-Severity Security Warning for Apple Device Users"
+  },
+  "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/": {
+    "ts": "2026-12-22T23:47:56.044574+00:00",
+    "title": "Anthropic puts limits on Claude Opus 5.6\u2019s hacking skills"
+  },
+  "https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html": {
+    "ts": "2026-12-22T23:47:56.132700+00:00",
+    "title": "ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns"
+  },
+  "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/": {
+    "ts": "2026-12-22T23:47:56.132717+00:00",
+    "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks"
+  },
+  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
+    "ts": "2026-12-22T23:47:56.132721+00:00",
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities"
+  },
+  "https://www.eset.com/blog/en/research/predictions-2027/": {
+    "ts": "2026-12-22T23:47:56.132725+00:00",
+    "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027"
+  },
+  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+    "ts": "2026-12-22T23:47:56.215380+00:00",
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+  },
+  "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/": {
+    "ts": "2026-12-22T23:47:56.215400+00:00",
+    "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure"
+  },
+  "https://gbhackers.com/coruna-and-darksword-malware/": {
+    "ts": "2026-12-22T23:47:56.304867+00:00",
+    "title": "Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts"
+  },
+  "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/": {
+    "ts": "2026-12-22T23:47:56.388387+00:00",
+    "title": "Approving AI requests all day? The fix is fewer approvals, not more attention"
+  },
+  "https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html": {
+    "ts": "2026-12-22T23:47:56.479458+00:00",
+    "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw"
+  },
+  "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
+    "ts": "2026-12-22T23:47:56.558021+00:00",
+    "title": "1 Million Email Addresses Exposed in Nestle Data Breach"
+  },
+  "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html": {
+    "ts": "2026-12-22T23:47:56.639966+00:00",
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/": {
+    "ts": "2026-12-22T23:47:56.639985+00:00",
+    "title": "Shadow AI: When employees become the IT department"
+  },
+  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/": {
+    "ts": "2026-12-22T23:47:56.639989+00:00",
+    "title": "Archetyp dark web marketplace admin gets nine years in prison"
+  },
+  "https://cybersecuritynews.com/fake-muse-apps/": {
+    "ts": "2026-12-22T23:47:56.722149+00:00",
+    "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication"
   }
 }
