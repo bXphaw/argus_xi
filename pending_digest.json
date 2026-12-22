@@ -49,6 +49,46 @@
       "category": "malware_ios",
       "title": "Hacked Website Targets iPhones With Exploit Code and Windows Users With Fake Cloudflare Checks.",
       "url": "https://gbhackers.com/iphone-exploit-code/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+      "url": "https://gbhackers.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Your browser tabs can spy on each other through the GPU",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    },
+    {
+      "category": "malware_windows",
+      "title": "RandReaper: UEFI wiper targets an Israeli company",
+      "url": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
     }
   ],
   "last_sent_date": "2026-12-21"
