@@ -1,12 +1,4 @@
 {
-  "https://www.crowdstrike.com/en-us/blog/obstacles-to-weaponizing-php2shell-likely-constrain-exploitation/": {
-    "ts": "2026-10-24T00:27:12.449856+00:00",
-    "title": "Obstacles to Weaponizing PHP2Shell Likely Constrain Immediate Widespread Exploitation"
-  },
-  "https://threatmon.io/threatmon-from-underground-forums-to-soc-php2shell/": {
-    "ts": "2026-10-24T00:27:12.493929+00:00",
-    "title": "ThreatMon From Underground Forums to SOC: PHP2Shell"
-  },
   "https://cybersecuritynews.com/claude-mythos-5-inject-malicious-code/": {
     "ts": "2026-10-24T10:36:03.109927+00:00",
     "title": "Anthropic\u2019s Claude Mythos 5 AI Agent Tried to Inject Malicious Code and Trick Real Developers"
@@ -20122,5 +20114,125 @@
   "https://cybersecuritynews.com/fake-muse-apps/": {
     "ts": "2026-12-22T23:47:56.722149+00:00",
     "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication"
+  },
+  "https://cybersecuritynews.com/w3c-html-validator-breach/": {
+    "ts": "2026-12-23T05:23:14.824754+00:00",
+    "title": "Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data"
+  },
+  "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/": {
+    "ts": "2026-12-23T05:23:22.017905+00:00",
+    "title": "What is cloud security? Definition, risks, and best practices"
+  },
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+    "ts": "2026-12-23T05:25:08.756127+00:00",
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+  },
+  "https://cybersecuritynews.com/anthropic-oss-scanner-flags/": {
+    "ts": "2026-12-23T05:25:08.756148+00:00",
+    "title": "Anthropic\u2019s AI Scanner Flags 85,000 Security Issues Across 594 Open-Source Projects"
+  },
+  "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/": {
+    "ts": "2026-12-23T05:25:08.860642+00:00",
+    "title": "Cargo Hijack: Three-Pronged Attack on European Logistics"
+  },
+  "https://gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption/": {
+    "ts": "2026-12-23T05:25:08.860667+00:00",
+    "title": "Yubico Pushes Post-Quantum Cryptography Adoption With Next-Generation YubiKeys"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/": {
+    "ts": "2026-12-23T05:25:08.860670+00:00",
+    "title": "They had backups, but 54% got only part of their data back"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/": {
+    "ts": "2026-12-23T05:25:08.976374+00:00",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access"
+  },
+  "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/": {
+    "ts": "2026-12-23T05:25:08.976399+00:00",
+    "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners"
+  },
+  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": {
+    "ts": "2026-12-23T05:25:09.087987+00:00",
+    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/": {
+    "ts": "2026-12-23T05:25:09.088008+00:00",
+    "title": "What is attack surface management (ASM)?"
+  },
+  "https://cybersecuritynews.com/quickfetch-payment-card-attacks/": {
+    "ts": "2026-12-23T05:25:09.196783+00:00",
+    "title": "Hackers Target DigiCert, Gap, Lowe\u2019s and Barnes & Noble in Widespread Payment Card Attacks"
+  },
+  "https://gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot/": {
+    "ts": "2026-12-23T05:25:09.303676+00:00",
+    "title": "Microsoft Integrates OpenAI\u2019s GPT-6.3 Astra Into Microsoft 365 Copilot"
+  },
+  "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/": {
+    "ts": "2026-12-23T05:25:09.403353+00:00",
+    "title": "Your AI agent installed a package, but who checked what came with it?"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/": {
+    "ts": "2026-12-23T05:25:09.522152+00:00",
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js"
+  },
+  "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/": {
+    "ts": "2026-12-23T05:25:09.627172+00:00",
+    "title": "US Charges Two Suspected ShinyHunters Hackers Held in France"
+  },
+  "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": {
+    "ts": "2026-12-23T05:25:09.733868+00:00",
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests"
+  },
+  "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/": {
+    "ts": "2026-12-23T05:25:09.848680+00:00",
+    "title": "Can Macs get viruses? How to tell and what to do"
+  },
+  "https://gbhackers.com/google-messages-zero-click-vulnerability/": {
+    "ts": "2026-12-23T05:25:09.951099+00:00",
+    "title": "Google Messages Zero-Click Vulnerability Allows Remote Code Execution on Android Phones"
+  },
+  "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/": {
+    "ts": "2026-12-23T05:25:09.951121+00:00",
+    "title": "In the crosshairs: How to secure cloud workloads"
+  },
+  "https://cybersecuritynews.com/iphone-exploit-kits/": {
+    "ts": "2026-12-23T05:25:10.054880+00:00",
+    "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners"
+  },
+  "https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/": {
+    "ts": "2026-12-23T05:25:10.164859+00:00",
+    "title": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/": {
+    "ts": "2026-12-23T05:25:10.271833+00:00",
+    "title": "European cyber sovereignty takes a practical step forward via a digital procurement mechanism"
+  },
+  "https://gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings/": {
+    "ts": "2026-12-23T05:25:10.374299+00:00",
+    "title": "Thousands of Malicious AI Skills Reach Top Skills.sh Rankings With Suspected Fake Install Counts"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/": {
+    "ts": "2026-12-23T05:25:10.487165+00:00",
+    "title": "Your supplier was breached. Now what?"
+  },
+  "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/": {
+    "ts": "2026-12-23T05:25:10.609675+00:00",
+    "title": "Silent takeover: New Android malware secretly streams screens"
+  },
+  "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/": {
+    "ts": "2026-12-23T05:25:10.719569+00:00",
+    "title": "This month in security with Tony Anscombe \u2013 November 2026 edition"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/": {
+    "ts": "2026-12-23T05:25:10.719590+00:00",
+    "title": "Do you need a SIEM? How to evaluate it for your organization"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/": {
+    "ts": "2026-12-23T05:25:10.719593+00:00",
+    "title": "What is SIEM and how does it work?"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/": {
+    "ts": "2026-12-23T05:25:10.719596+00:00",
+    "title": "Five myths about MSP cyber resilience (and the truth behind them)"
   }
 }

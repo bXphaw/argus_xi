@@ -69,6 +69,51 @@
       "category": "malware_ios",
       "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication",
       "url": "https://cybersecuritynews.com/fake-muse-apps/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Cargo Hijack: Three-Pronged Attack on European Logistics",
+      "url": "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+      "category": "malware_other",
+      "title": "Hackers Target DigiCert, Gap, Lowe\u2019s and Barnes & Noble in Widespread Payment Card Attacks",
+      "url": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/"
+    },
+    {
+      "category": "malware_macos",
+      "title": "Can Macs get viruses? How to tell and what to do",
+      "url": "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Google Messages Zero-Click Vulnerability Allows Remote Code Execution on Android Phones",
+      "url": "https://gbhackers.com/google-messages-zero-click-vulnerability/"
+    },
+    {
+      "category": "malware_ios",
+      "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners",
+      "url": "https://cybersecuritynews.com/iphone-exploit-kits/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft",
+      "url": "https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/"
     }
   ],
   "last_sent_date": "2026-12-22"
