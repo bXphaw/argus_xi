@@ -1,56 +1,4 @@
 {
-  "https://cybersecuritynews.com/claude-mythos-5-inject-malicious-code/": {
-    "ts": "2026-10-24T10:36:03.109927+00:00",
-    "title": "Anthropic\u2019s Claude Mythos 5 AI Agent Tried to Inject Malicious Code and Trick Real Developers"
-  },
-  "https://gbhackers.com/openai-ai-agents-exploit-zero-day-vulnerabilities/": {
-    "ts": "2026-10-24T10:36:03.209653+00:00",
-    "title": "OpenAI AI Agents Exploit Zero-Day Vulnerabilities to Escape Sandboxes and Access Host Systems"
-  },
-  "https://securityaffairs.com/201609/hacking/u-s-cisa-adds-arista-velocloud-orchestrator-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-24T10:36:03.209670+00:00",
-    "title": "U.S. CISA adds Arista VeloCloud Orchestrator\u00a0flaw to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://thehackernews.com/2026/10/researchers-push-over-2-million-updates.html": {
-    "ts": "2026-10-24T10:36:03.209673+00:00",
-    "title": "Researchers Push Over 2 Million Updates to Remotely Disable Popcorn Time Updater That Could Fuel a Botnet"
-  },
-  "https://threatmon.io/inside-an-exposed-artex-workspace/": {
-    "ts": "2026-10-24T10:36:03.209675+00:00",
-    "title": "Inside an Exposed ARTEX Workspace"
-  },
-  "https://cybersecuritynews.com/palo-alto-confirms-php-rce-vulnerabilities/": {
-    "ts": "2026-10-24T10:36:03.302168+00:00",
-    "title": "Palo Alto Confirms PHP RCE Vulnerabilities Impact PAN-OS and Multiple Network Products"
-  },
-  "https://gbhackers.com/anthropic-ai-model-inject-malicious-code/": {
-    "ts": "2026-10-24T10:36:03.394541+00:00",
-    "title": "Anthropic AI Model Attempts to Inject Malicious Code Into Software"
-  },
-  "https://thehackernews.com/2026/10/brotli-decoder-flaw-behind-nodejs-rce.html": {
-    "ts": "2026-10-24T10:36:03.485141+00:00",
-    "title": "Brotli Decoder Flaw Behind Node.js RCE Also Affects Bun, Python and Other Widely Used Software"
-  },
-  "https://cybersecuritynews.com/openai-ai-agents-bypass-security/": {
-    "ts": "2026-10-24T10:36:03.595164+00:00",
-    "title": "OpenAI AI Agents Bypass Security Isolation, Exploiting 0-Days in Red-Teaming Tests"
-  },
-  "https://gbhackers.com/hackers-fake-chocolatey-microsoft-activation-websites/": {
-    "ts": "2026-10-24T10:36:03.686632+00:00",
-    "title": "Hackers Use Fake Chocolatey and Microsoft Activation Websites to Spread New Armorsteal Malware"
-  },
-  "https://thehackernews.com/2026/10/cisa-flags-two-actively-exploited.html": {
-    "ts": "2026-10-24T10:36:03.686647+00:00",
-    "title": "CISA Flags Two Actively Exploited Critical Flaws in Collabora Online and Arista VeloCloud"
-  },
-  "https://gbhackers.com/hackers-breached-litellm-github-repository/": {
-    "ts": "2026-10-24T10:36:03.780640+00:00",
-    "title": "Hackers Breached LiteLLM GitHub Repository 11 Days Before Supply Chain Attack"
-  },
-  "https://gbhackers.com/anthropic-ai-model-infect-github-repository-malware/": {
-    "ts": "2026-10-24T10:36:03.780656+00:00",
-    "title": "Anthropic AI Model Attempts to Infect GitHub Repository With Malware During Security Test"
-  },
   "https://securityaffairs.com/201626/data-breach/capcom-data-breach-exposes-11-7-million-email-addresses.html": {
     "ts": "2026-10-24T14:21:55.068227+00:00",
     "title": "Capcom Data Breach Exposes 11.7 Million Email Addresses"
@@ -20234,5 +20182,125 @@
   "https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/": {
     "ts": "2026-12-23T05:25:10.719596+00:00",
     "title": "Five myths about MSP cyber resilience (and the truth behind them)"
+  },
+  "https://asec.ahnlab.com/en/97314/": {
+    "ts": "2026-12-23T13:24:00.413088+00:00",
+    "title": "Ransom & Dark Web Issues Week 4, December 2026"
+  },
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+    "ts": "2026-12-23T13:24:00.413105+00:00",
+    "title": "Financial services giant Voya discloses data breach affecting advisors"
+  },
+  "https://cybersecuritynews.com/node-js-json-parse-vulnerability/": {
+    "ts": "2026-12-23T13:24:00.413109+00:00",
+    "title": "Critical Node.js Flaw Lets Hackers Crash Servers With a Single Malicious JSON Request"
+  },
+  "https://gbhackers.com/fujifilm-shuts-down-cloud-services/": {
+    "ts": "2026-12-23T13:24:00.413112+00:00",
+    "title": "Fujifilm Shuts Down Cloud Services Following Unauthorized Access Attempt"
+  },
+  "https://www.group-ib.com/blog/linux-kill-chain-phantom-dropper-rootkit/": {
+    "ts": "2026-12-23T13:24:00.534155+00:00",
+    "title": "Anatomy of a Linux Kill-Chain: Phantom Droppers, Rootkits, and the Criticality of Ecosystem-Wide Incident Response"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/": {
+    "ts": "2026-12-23T13:24:00.566882+00:00",
+    "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums"
+  },
+  "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update": {
+    "ts": "2026-12-23T13:24:00.601963+00:00",
+    "title": "Apple fixes exploited iPhone flaw in latest security update"
+  },
+  "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/": {
+    "ts": "2026-12-23T13:24:00.639006+00:00",
+    "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident"
+  },
+  "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html": {
+    "ts": "2026-12-23T13:24:00.671566+00:00",
+    "title": "German Police Investigate Teen Who Ran AI-Powered darknet drug market"
+  },
+  "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/": {
+    "ts": "2026-12-23T13:24:00.671583+00:00",
+    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk"
+  },
+  "https://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/": {
+    "ts": "2026-12-23T13:24:00.705015+00:00",
+    "title": "DigiCert Breach: QuickFetch Card Skimmer Found on Shopping Cart via OneLink"
+  },
+  "https://www.security.com/product-insights/your-agents-can-move-money-can-you-prove-theyre-governed": {
+    "ts": "2026-12-23T13:24:00.738240+00:00",
+    "title": "Your Agents Can Move Money, But Can You Prove They\u2019re Governed?"
+  },
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
+    "ts": "2026-12-23T13:24:00.771140+00:00",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers"
+  },
+  "https://threatmon.io/voip-pbx-intrusion-toll-fraud-cryptomining/": {
+    "ts": "2026-12-23T13:24:00.803587+00:00",
+    "title": "VoIP/PBX Intrusion: Inside a C2 Infrastructure for Toll Fraud and Cryptomining"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/": {
+    "ts": "2026-12-23T13:24:00.838442+00:00",
+    "title": "Is eBay safe? Common eBay scams to look out for"
+  },
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
+    "ts": "2026-12-23T13:24:00.870407+00:00",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks"
+  },
+  "https://cybersecuritynews.com/fidelity-international-data-breach/": {
+    "ts": "2026-12-23T13:24:00.870422+00:00",
+    "title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform"
+  },
+  "https://gbhackers.com/post-quantum-end-to-end-encryption-for-whatsapp-messages/": {
+    "ts": "2026-12-23T13:24:00.870426+00:00",
+    "title": "Meta Rolls Out Post-Quantum End-to-End Encryption for WhatsApp Messages"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/": {
+    "ts": "2026-12-23T13:24:00.903065+00:00",
+    "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform"
+  },
+  "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-23T13:24:00.935438+00:00",
+    "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/": {
+    "ts": "2026-12-23T13:24:00.970603+00:00",
+    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day"
+  },
+  "https://socradar.io/blog/cve-2026-145459-apple-mobilebackup-zero-day/": {
+    "ts": "2026-12-23T13:24:01.003355+00:00",
+    "title": "CVE-2026-145459: Apple MobileBackup Zero-Day Exploited"
+  },
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
+    "ts": "2026-12-23T13:24:01.037327+00:00",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/": {
+    "ts": "2026-12-23T13:24:01.070446+00:00",
+    "title": "My IoT devices are no longer supported \u2013 is my smart home safe?"
+  },
+  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
+    "ts": "2026-12-23T13:24:01.101554+00:00",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist"
+  },
+  "https://cybersecuritynews.com/whatsapp-post-quantum-encryption/": {
+    "ts": "2026-12-23T13:24:01.101567+00:00",
+    "title": "Meta to Roll Out WhatsApp Post-Quantum Encryption to Protect Chats From Future Quantum Attacks"
+  },
+  "https://gbhackers.com/french-bank-credit-mutuel-arkea-cyberattack/": {
+    "ts": "2026-12-23T13:24:01.101572+00:00",
+    "title": "French Bank Cr\u00e9dit Mutuel Ark\u00e9a Cyberattack Losses Could Reach \u20ac220 Million"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/": {
+    "ts": "2026-12-23T13:24:01.101575+00:00",
+    "title": "Google DeepMind adds security checks between AI agents and their actions"
+  },
+  "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/": {
+    "ts": "2026-12-23T13:24:01.101578+00:00",
+    "title": "Voya Financial Discloses Data Breach Impacting Thousands"
+  },
+  "https://socradar.io/blog/leaderboardcoup-skills-sh-malicious-ai-agent-skills/": {
+    "ts": "2026-12-23T13:24:01.134957+00:00",
+    "title": "LeaderboardCoup Floods skills.sh With 10,000 Malicious AI Skills"
   }
 }
