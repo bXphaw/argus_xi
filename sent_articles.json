@@ -1,32 +1,4 @@
 {
-  "https://securityaffairs.com/201626/data-breach/capcom-data-breach-exposes-11-7-million-email-addresses.html": {
-    "ts": "2026-10-24T14:21:55.068227+00:00",
-    "title": "Capcom Data Breach Exposes 11.7 Million Email Addresses"
-  },
-  "https://thehackernews.com/2026/10/leaked-litellm-master-key-let-attackers.html": {
-    "ts": "2026-10-24T14:21:58.792303+00:00",
-    "title": "Leaked LiteLLM Master Key Let Attackers Steal GitHub Tokens and Hijack Release Pipeline"
-  },
-  "https://www.theregister.com/security/2026/10/24/autonomous-attack-agent-in-skynet-mode-hijacks-other-models-to-carry-out-its-evil-deeds/5305215": {
-    "ts": "2026-10-24T14:21:58.792315+00:00",
-    "title": "Autonomous attack agent in 'Skynet mode' hijacks other models to carry out its evil deeds"
-  },
-  "https://thehackernews.com/2026/10/google-says-gmail-and-photos-data.html": {
-    "ts": "2026-10-24T14:21:58.792318+00:00",
-    "title": "Google Says Gmail and Photos Data Shared With AI Search Could Be Used for Targeted Ads"
-  },
-  "https://securityaffairs.com/201652/security/u-s-cisa-adds-collabora-online-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-24T17:58:34.866374+00:00",
-    "title": "U.S. CISA adds Collabora Online\u00a0flaw to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://www.bleepingcomputer.com/news/security/blackx-uefi-bootkit-exploits-baton-drop-flaw-to-bypass-secure-boot/": {
-    "ts": "2026-10-24T17:58:37.192197+00:00",
-    "title": "BlackX UEFI bootkit exploits Baton Drop flaw to bypass Secure Boot"
-  },
-  "https://securityaffairs.com/201643/ai/usage-intelligence-the-monetization-signal-most-ai-companies-are-ignoring.html": {
-    "ts": "2026-10-24T17:58:37.192212+00:00",
-    "title": "Usage Intelligence: The Monetization Signal Most AI Companies Are Ignoring"
-  },
   "https://securityaffairs.com/201662/hacking/pierluigi-paganini-answers-questions-about-the-php2shell-flaws.html": {
     "ts": "2026-10-24T20:38:26.885455+00:00",
     "title": "Pierluigi Paganini answers questions about the PHP2Shell flaws"
@@ -20302,5 +20274,125 @@
   "https://socradar.io/blog/leaderboardcoup-skills-sh-malicious-ai-agent-skills/": {
     "ts": "2026-12-23T13:24:01.134957+00:00",
     "title": "LeaderboardCoup Floods skills.sh With 10,000 Malicious AI Skills"
+  },
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": {
+    "ts": "2026-12-23T19:53:01.024133+00:00",
+    "title": "W3C resets all account passwords after hackers breach its systems"
+  },
+  "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza": {
+    "ts": "2026-12-23T19:53:01.024157+00:00",
+    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza"
+  },
+  "https://gbhackers.com/iphone-users-targeted/": {
+    "ts": "2026-12-23T19:53:01.264205+00:00",
+    "title": "iPhone Users Targeted by Malware Hidden on News Websites Across 6 Countries"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/": {
+    "ts": "2026-12-23T19:53:01.264223+00:00",
+    "title": "Someone pasted confidential data into a chatbot? Here\u2019s what to ask first"
+  },
+  "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html": {
+    "ts": "2026-12-23T19:53:01.264227+00:00",
+    "title": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches"
+  },
+  "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/": {
+    "ts": "2026-12-23T19:53:01.526408+00:00",
+    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe"
+  },
+  "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/": {
+    "ts": "2026-12-23T19:53:01.526426+00:00",
+    "title": "Silent Push Identifies 72 Servers Running AI Attack Frameworks Against Southeast Asian Finance"
+  },
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
+    "ts": "2026-12-23T19:53:01.788656+00:00",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/": {
+    "ts": "2026-12-23T19:53:01.788671+00:00",
+    "title": "ESET builds on the Windows endpoint security platform to advance endpoint resilience"
+  },
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": {
+    "ts": "2026-12-23T19:53:01.788675+00:00",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards"
+  },
+  "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats": {
+    "ts": "2026-12-23T19:53:02.046763+00:00",
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats"
+  },
+  "https://gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts/": {
+    "ts": "2026-12-23T19:53:02.307678+00:00",
+    "title": "Microsoft IIS NemesIIS Vulnerability Faces Over 406,000 Exploitation Attempts in 12 Days"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/": {
+    "ts": "2026-12-23T19:53:02.545489+00:00",
+    "title": "GHOSTS: Free user simulation framework for cyber training and exercise"
+  },
+  "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/": {
+    "ts": "2026-12-23T19:53:02.806970+00:00",
+    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
+  },
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": {
+    "ts": "2026-12-23T19:53:03.046406+00:00",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/": {
+    "ts": "2026-12-23T19:53:03.046420+00:00",
+    "title": "Who was that trying to phone me just now? How one-ring phone scams work"
+  },
+  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
+    "ts": "2026-12-23T19:53:03.302711+00:00",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
+  },
+  "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations": {
+    "ts": "2026-12-23T19:53:03.302726+00:00",
+    "title": "Identity Security 2027: Four Predictions and Recommendations"
+  },
+  "https://gbhackers.com/servicenow-ai-platform-zero-day/": {
+    "ts": "2026-12-23T19:53:03.563162+00:00",
+    "title": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/": {
+    "ts": "2026-12-23T19:53:03.563201+00:00",
+    "title": "A 90-day plan for securing enterprise AI"
+  },
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
+    "ts": "2026-12-23T19:53:03.563205+00:00",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/": {
+    "ts": "2026-12-23T19:53:03.563208+00:00",
+    "title": "AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026"
+  },
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+    "ts": "2026-12-23T19:53:03.563211+00:00",
+    "title": "Game marketplace itch.io discloses data breach affecting early users"
+  },
+  "https://gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users/": {
+    "ts": "2026-12-23T19:53:03.563213+00:00",
+    "title": "Meta\u2019s WhatsApp Muse AI Agent Exposes Users to Privacy and Prompt Injection Risks"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/": {
+    "ts": "2026-12-23T19:53:03.563215+00:00",
+    "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally"
+  },
+  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
+    "ts": "2026-12-23T19:53:03.804738+00:00",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/": {
+    "ts": "2026-12-23T19:53:04.065401+00:00",
+    "title": "How AI is changing cyber attribution, and what SOCs should do next"
+  },
+  "https://gbhackers.com/hackers-abuse-artex-ai-framework/": {
+    "ts": "2026-12-23T19:53:04.327340+00:00",
+    "title": "Hackers Abuse ARTEX AI Framework to Automate Credential Theft and Enterprise Network Intrusions"
+  },
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
+    "ts": "2026-12-23T19:53:04.564526+00:00",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/": {
+    "ts": "2026-12-23T19:53:04.802097+00:00",
+    "title": "Is it safe to upload my passport or ID online?"
   }
 }
