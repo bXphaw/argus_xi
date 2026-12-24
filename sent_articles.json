@@ -20510,5 +20510,125 @@
   "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/lessons-cybersecurity-black-week/": {
     "ts": "2026-12-24T00:04:52.481571+00:00",
     "title": "Lessons from cybersecurity Black Week"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+    "ts": "2026-12-24T07:11:16.689059+00:00",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+  },
+  "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/": {
+    "ts": "2026-12-24T07:12:59.688465+00:00",
+    "title": "ARTEX Has Called In Your Access Debt"
+  },
+  "https://gbhackers.com/agentic-ai-attack/": {
+    "ts": "2026-12-24T07:12:59.719213+00:00",
+    "title": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes"
+  },
+  "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/": {
+    "ts": "2026-12-24T07:12:59.749189+00:00",
+    "title": "Cybercriminals find new ways to weaponize AI in Android malware"
+  },
+  "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/": {
+    "ts": "2026-12-24T07:12:59.749201+00:00",
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner"
+  },
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
+    "ts": "2026-12-24T07:12:59.749204+00:00",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/ai-aided-scams/": {
+    "ts": "2026-12-24T07:12:59.749206+00:00",
+    "title": "AI-aided scams are here. And ESET comes up with tools to stop them"
+  },
+  "https://gbhackers.com/critical-node-js-json-parse-vulnerability/": {
+    "ts": "2026-12-24T07:12:59.778610+00:00",
+    "title": "Critical Node.js JSON.parse Vulnerability Allows Hackers to Execute Code Remotely"
+  },
+  "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/": {
+    "ts": "2026-12-24T07:12:59.778621+00:00",
+    "title": "Healthcare has the worst record on identity recovery testing"
+  },
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/": {
+    "ts": "2026-12-24T07:12:59.778625+00:00",
+    "title": "ESET APT Activity Report Q2 2026\u2013Q3 2026"
+  },
+  "https://gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports/": {
+    "ts": "2026-12-24T07:12:59.778628+00:00",
+    "title": "Sony Warns PlayStation Users to Secure Their Accounts Amid PS5 Account Hijacking Reports"
+  },
+  "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/": {
+    "ts": "2026-12-24T07:12:59.807319+00:00",
+    "title": "Mobile phishing on employee devices is up 380%"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-temu-legit/": {
+    "ts": "2026-12-24T07:12:59.837188+00:00",
+    "title": "Is Temu legit? How to shop safely and avoid scams"
+  },
+  "https://gbhackers.com/github-actions-secrets/": {
+    "ts": "2026-12-24T07:12:59.866927+00:00",
+    "title": "Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases"
+  },
+  "https://www.eset.com/blog/en/videos/php2shell-what-know-two-critical-php-flaws/": {
+    "ts": "2026-12-24T07:12:59.895997+00:00",
+    "title": "PHP2Shell: What to know about two critical PHP flaws"
+  },
+  "https://gbhackers.com/linux-kernel-discloses-548-security-vulnerabilities/": {
+    "ts": "2026-12-24T07:12:59.925372+00:00",
+    "title": "Linux Kernel Discloses 548 Security Vulnerabilities Affecting Networking, Drivers and File Systems"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/air-gapped-systems-critical-infrastructure-security/": {
+    "ts": "2026-12-24T07:12:59.925383+00:00",
+    "title": "What is air-gapping, and why is it important for critical infrastructure?"
+  },
+  "https://gbhackers.com/casio-warns-1-35-million-customer-records-exposed/": {
+    "ts": "2026-12-24T07:12:59.925386+00:00",
+    "title": "Casio Warns 1.35 Million Customer Records May Have Been Exposed in Yotpo Data Breach"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-neocortex/": {
+    "ts": "2026-12-24T07:12:59.925388+00:00",
+    "title": "Beyond the alert: How ESET is teaching AI to understand security incidents"
+  },
+  "https://gbhackers.com/six-malicious-chrome-extensions/": {
+    "ts": "2026-12-24T07:12:59.955778+00:00",
+    "title": "Six Malicious Chrome Extensions Hijack Steam Sessions and Manipulate Players Into Fraudulent Trades"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/what-is-cyber-warranty/": {
+    "ts": "2026-12-24T07:12:59.955790+00:00",
+    "title": "What is a cyber warranty and why are security vendors offering them?"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/cyber-insurance-vs-cyber-warranty/": {
+    "ts": "2026-12-24T07:12:59.996465+00:00",
+    "title": "Cyber insurance vs. cyber warranty: What\u2019s the difference?"
+  },
+  "https://www.eset.com/blog/en/research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/": {
+    "ts": "2026-12-24T07:13:00.027404+00:00",
+    "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-two/": {
+    "ts": "2026-12-24T07:13:00.055996+00:00",
+    "title": "Meet the team: Inside ESET MDR with security analyst Mitsuyuki Soto, part two"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ad-scam-how-tell-before-click/": {
+    "ts": "2026-12-24T07:13:00.085191+00:00",
+    "title": "Is the ad a scam? How to tell before you click"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/fake-captcha-scam-clickfix/": {
+    "ts": "2026-12-24T07:13:00.116763+00:00",
+    "title": "Fake CAPTCHA scam: How to spot ClickFix and what to do next"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-threat-detection-and-response-tdr/": {
+    "ts": "2026-12-24T07:13:00.116774+00:00",
+    "title": "What is threat detection and response? The wide world of TDR"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/inbox-flooded-signup-messages-email-bombing/": {
+    "ts": "2026-12-24T07:13:00.116776+00:00",
+    "title": "Inbox flooded with sign-up messages? Email bombing explained"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-protect-av-comparatives-epr-2026/": {
+    "ts": "2026-12-24T07:13:00.116778+00:00",
+    "title": "AV-Comparatives names ESET PROTECT Enterprise Cloud a certified leader for a seventh time, highlighting increased ROI"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/medicare-open-enrollment-season-scams/": {
+    "ts": "2026-12-24T07:13:00.116780+00:00",
+    "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment"
   }
 }
