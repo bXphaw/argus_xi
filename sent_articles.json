@@ -1,28 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder/": {
-    "ts": "2026-10-25T17:30:40.913018+00:00",
-    "title": "AI coding agents hijacked using AGENTS.md file in Downloads folder"
-  },
-  "https://cybersecuritynews.com/tailscale-ssh-flaws/": {
-    "ts": "2026-10-25T17:30:41.061476+00:00",
-    "title": "Tailscale SSH Flaws Could Let Hackers Gain Root Access Across Servers From One Compromised Device"
-  },
-  "https://securityaffairs.com/201709/security/security-affairs-malware-newsletter-round-120.html": {
-    "ts": "2026-10-25T17:30:41.061494+00:00",
-    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 120"
-  },
-  "https://securityaffairs.com/201718/ai/security-affairs-ai-cybersecurity-newsletter-round-5.html": {
-    "ts": "2026-10-25T20:36:02.926785+00:00",
-    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 5"
-  },
-  "https://thehackernews.com/2026/10/unpatched-tailscale-ssh-flaws-could-let.html": {
-    "ts": "2026-10-25T20:36:05.951619+00:00",
-    "title": "Unpatched Tailscale SSH Flaws Could Let a Hacked Device Reach Root on Other Servers"
-  },
-  "https://thehackernews.com/2026/10/php2shell-exploitation-hits-government.html": {
-    "ts": "2026-10-25T20:36:06.140471+00:00",
-    "title": "PHP2Shell Exploitation Hits Government Entity Amid Global Scanning and Signs of AI-Assisted Hacking"
-  },
   "https://cybersecuritynews.com/php2shell-flaws-exploited/": {
     "ts": "2026-10-26T03:58:04.694817+00:00",
     "title": "Hacker Exploits Critical PHP2Shell Flaws to Win $2,000 Bitcoin Challenge, Releases PoC"
@@ -20726,5 +20702,125 @@
   "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
     "ts": "2026-12-24T15:33:25.661364+00:00",
     "title": "MongoDB warns of critical flaw enabling admin password resets"
+  },
+  "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html": {
+    "ts": "2026-12-24T21:09:29.606883+00:00",
+    "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users"
+  },
+  "https://cybersecuritynews.com/microsoft-finds-artex-hackers/": {
+    "ts": "2026-12-24T21:09:37.462881+00:00",
+    "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents"
+  },
+  "https://gbhackers.com/wa-sync-and-wa-extractor-malware/": {
+    "ts": "2026-12-24T21:09:42.512762+00:00",
+    "title": "WA Sync and WA Extractor Malware Steal WhatsApp Sessions, Browser Cookies and Saved Passwords"
+  },
+  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
+    "ts": "2026-12-24T21:11:32.382434+00:00",
+    "title": "Singapore healthcare data breach impacts 1.1 million people"
+  },
+  "https://cybersecuritynews.com/csb-bank-cyber-incident/": {
+    "ts": "2026-12-24T21:11:32.382452+00:00",
+    "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks": {
+    "ts": "2026-12-24T21:11:32.382456+00:00",
+    "title": "Healthcare Gets New AI-Focused Playbooks"
+  },
+  "https://gbhackers.com/palo-alto-networks-to-acquire-terra-security/": {
+    "ts": "2026-12-24T21:11:32.382458+00:00",
+    "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Agentic Offensive Security"
+  },
+  "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/": {
+    "ts": "2026-12-24T21:11:32.382461+00:00",
+    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal"
+  },
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+    "ts": "2026-12-24T21:11:32.639600+00:00",
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
+  },
+  "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429": {
+    "ts": "2026-12-24T21:11:32.868844+00:00",
+    "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-business-continuity/": {
+    "ts": "2026-12-24T21:11:32.868863+00:00",
+    "title": "Digital sovereignty and why trust matters for business continuity"
+  },
+  "https://cybersecuritynews.com/hackers-target-trucking-firms/": {
+    "ts": "2026-12-24T21:11:33.091179+00:00",
+    "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes"
+  },
+  "https://gbhackers.com/firewall-pricing-comparison/": {
+    "ts": "2026-12-24T21:11:33.091199+00:00",
+    "title": "Firewalls by Price in 2027: 10 Compared on Value"
+  },
+  "https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html": {
+    "ts": "2026-12-24T21:11:33.312771+00:00",
+    "title": "Meta Ray-Ban Glasses Face Sales Ban in the Netherlands"
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
+    "ts": "2026-12-24T21:11:33.542364+00:00",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+  },
+  "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418": {
+    "ts": "2026-12-24T21:11:33.766693+00:00",
+    "title": "Apply mitigations now for this unpatched Windows SMB bug"
+  },
+  "https://www.eset.com/blog/en/research/matchboil-new-tricks-same-old-evil-intentions/": {
+    "ts": "2026-12-24T21:11:33.989540+00:00",
+    "title": "MATCHBOIL: New tricks, same old evil intentions"
+  },
+  "https://gbhackers.com/fortinet-alternatives/": {
+    "ts": "2026-12-24T21:11:34.212171+00:00",
+    "title": "Beyond Fortinet: 10 Firewall Alternatives Compared for 2027"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/smart-toys-ai-safety/": {
+    "ts": "2026-12-24T21:11:34.212189+00:00",
+    "title": "Smart toys and AI assistants: Are they safe for your child?"
+  },
+  "https://cybersecuritynews.com/new-sourcekit/": {
+    "ts": "2026-12-24T21:11:34.434564+00:00",
+    "title": "New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts"
+  },
+  "https://gbhackers.com/open-source-firewall/": {
+    "ts": "2026-12-24T21:11:34.434584+00:00",
+    "title": "Open-Source Firewalls for 2027: Our 10 Top Picks"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/brand-deal-scam-targeting-youtube-creators/": {
+    "ts": "2026-12-24T21:11:34.434588+00:00",
+    "title": "Inside a brand deal scam targeting YouTube creators"
+  },
+  "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/": {
+    "ts": "2026-12-24T21:11:34.658295+00:00",
+    "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/": {
+    "ts": "2026-12-24T21:11:34.880004+00:00",
+    "title": "The quest for simplicity: Why SMBs want advanced protection without the complexity"
+  },
+  "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/": {
+    "ts": "2026-12-24T21:11:35.102883+00:00",
+    "title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-never-share-ai-chatbot/": {
+    "ts": "2026-12-24T21:11:35.324518+00:00",
+    "title": "What you should never share with an AI chatbot"
+  },
+  "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/": {
+    "ts": "2026-12-24T21:11:35.556113+00:00",
+    "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/mdr-guided-onboarding/": {
+    "ts": "2026-12-24T21:11:35.785955+00:00",
+    "title": "MDR onboarding: Why building a secure foundation for security service(s) matters"
+  },
+  "https://cybersecuritynews.com/best-enterprise-business-vpn/": {
+    "ts": "2026-12-24T21:11:35.785972+00:00",
+    "title": "Enterprise Business VPN in 2027: 10 Ranked"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security-how-to-protect-your-business/": {
+    "ts": "2026-12-24T21:11:35.785976+00:00",
+    "title": "AI is changing security: Here\u2019s how to keep up"
   }
 }

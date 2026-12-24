@@ -34,6 +34,31 @@
       "category": "new_technique",
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "category": "threat_actor",
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+    },
+    {
+      "category": "malware_android",
+      "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
+      "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/"
+    },
+    {
+      "category": "new_technique",
+      "title": "New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts",
+      "url": "https://cybersecuritynews.com/new-sourcekit/"
+    },
+    {
+      "category": "malware_linux",
+      "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+      "url": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/"
     }
   ],
   "last_sent_date": "2026-12-24"
