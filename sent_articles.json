@@ -1,8 +1,4 @@
 {
-  "https://securityaffairs.com/201662/hacking/pierluigi-paganini-answers-questions-about-the-php2shell-flaws.html": {
-    "ts": "2026-10-24T20:38:26.885455+00:00",
-    "title": "Pierluigi Paganini answers questions about the PHP2Shell flaws"
-  },
   "https://cybersecuritynews.com/microsoft-teams-ai-detection/": {
     "ts": "2026-10-25T13:03:54.894770+00:00",
     "title": "Microsoft Teams to Use AI for Detecting Phishing Attacks Using Teams Conversations"
@@ -20394,5 +20390,125 @@
   "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/": {
     "ts": "2026-12-23T19:53:04.802097+00:00",
     "title": "Is it safe to upload my passport or ID online?"
+  },
+  "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-october-2026/": {
+    "ts": "2026-12-24T00:03:01.263188+00:00",
+    "title": "This month in security with Tony Anscombe \u2013 October 2026 edition"
+  },
+  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
+    "ts": "2026-12-24T00:04:51.970272+00:00",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks": {
+    "ts": "2026-12-24T00:04:51.970291+00:00",
+    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
+  },
+  "https://gbhackers.com/manageengine-software-abuse/": {
+    "ts": "2026-12-24T00:04:52.001096+00:00",
+    "title": "Hackers Abuse ManageEngine Software to Harvest Chrome and Edge Browser Data"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/": {
+    "ts": "2026-12-24T00:04:52.033135+00:00",
+    "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal"
+  },
+  "https://unit42.paloaltonetworks.com/2026-insights-wrapped/": {
+    "ts": "2026-12-24T00:04:52.033155+00:00",
+    "title": "2026 Wrapped: Unit 42 Insights Edition"
+  },
+  "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html": {
+    "ts": "2026-12-24T00:04:52.033158+00:00",
+    "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities"
+  },
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+    "ts": "2026-12-24T00:04:52.033161+00:00",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
+  },
+  "https://threatmon.io/italy-in-2026-suppliers-stolen-logins-and-a-lot-of-noise/": {
+    "ts": "2026-12-24T00:04:52.062974+00:00",
+    "title": "Italy in 2026: Suppliers, Stolen Logins and a Lot of Noise"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/": {
+    "ts": "2026-12-24T00:04:52.062994+00:00",
+    "title": "GTA VI isn\u2019t out yet \u2013 and the scammers are already out in full force"
+  },
+  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": {
+    "ts": "2026-12-24T00:04:52.062997+00:00",
+    "title": "Australian agencies pause online services over holidays to thwart hackers"
+  },
+  "https://gbhackers.com/dns-trust-exploitation/": {
+    "ts": "2026-12-24T00:04:52.093035+00:00",
+    "title": "Hackers Can Trick DNS Servers Into Trusting Fake Internet Addresses"
+  },
+  "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html": {
+    "ts": "2026-12-24T00:04:52.124144+00:00",
+    "title": "Why Helpdesk Verification Has to Work Both Ways"
+  },
+  "https://www.eset.com/blog/en/home-topics/device-protection/old-iphone/": {
+    "ts": "2026-12-24T00:04:52.153941+00:00",
+    "title": "Old iPhone, new tricks: How to pass it on safely"
+  },
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
+    "ts": "2026-12-24T00:04:52.184952+00:00",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets"
+  },
+  "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/": {
+    "ts": "2026-12-24T00:04:52.216192+00:00",
+    "title": "Exchange for breakfast: Turla\u2019s Cereal tricks are not for kids"
+  },
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
+    "ts": "2026-12-24T00:04:52.247935+00:00",
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/": {
+    "ts": "2026-12-24T00:04:52.247955+00:00",
+    "title": "What is wiper malware and why is it so dangerous?"
+  },
+  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
+    "ts": "2026-12-24T00:04:52.247958+00:00",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats"
+  },
+  "https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/": {
+    "ts": "2026-12-24T00:04:52.247960+00:00",
+    "title": "Can iPhones get viruses? What\u2019s real, what\u2019s malware, what\u2019s a scam, and what actually protects you?"
+  },
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+    "ts": "2026-12-24T00:04:52.283753+00:00",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/": {
+    "ts": "2026-12-24T00:04:52.318499+00:00",
+    "title": "Is ChatGPT safe for kids and teens? What ChatGPT for Teens changes"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-supply-chain-security-risks/": {
+    "ts": "2026-12-24T00:04:52.348985+00:00",
+    "title": "The hidden dependencies of AI adoption"
+  },
+  "https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/": {
+    "ts": "2026-12-24T00:04:52.385058+00:00",
+    "title": "SlippyNunchucks hijacks Sogou Input Method\u2019s brand promotion mechanism to distribute malware"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/email-spoofing/": {
+    "ts": "2026-12-24T00:04:52.418385+00:00",
+    "title": "What is email spoofing? How it works and how to prevent it"
+  },
+  "https://www.eset.com/blog/en/research/gorbag-orcs-border-harvesting-intelligence-ukraine/": {
+    "ts": "2026-12-24T00:04:52.450090+00:00",
+    "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/transport-sector-cybersecurity/": {
+    "ts": "2026-12-24T00:04:52.450110+00:00",
+    "title": "Transport fever: Putting security in the front seat"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/when-confusion-reigns-trusted-vendors-guide-smb-customers/": {
+    "ts": "2026-12-24T00:04:52.450114+00:00",
+    "title": "When confusion reigns, trusted vendors must guide their SMB customers"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/amatera-how-prolific-infostealer-works-spreads/": {
+    "ts": "2026-12-24T00:04:52.481552+00:00",
+    "title": "Amatera: How the prolific infostealer works and spreads"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/lessons-cybersecurity-black-week/": {
+    "ts": "2026-12-24T00:04:52.481571+00:00",
+    "title": "Lessons from cybersecurity Black Week"
   }
 }
