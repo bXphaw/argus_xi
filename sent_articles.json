@@ -1,28 +1,4 @@
 {
-  "https://cybersecuritynews.com/microsoft-teams-ai-detection/": {
-    "ts": "2026-10-25T13:03:54.894770+00:00",
-    "title": "Microsoft Teams to Use AI for Detecting Phishing Attacks Using Teams Conversations"
-  },
-  "https://www.helpnetsecurity.com/2026/10/25/week-in-review-php-vulnerabilities-patched-exploited-palo-alto-globalprotect-vpn-flaw/": {
-    "ts": "2026-10-25T13:03:54.894787+00:00",
-    "title": "Week in review: PHP vulnerabilities patched, exploited Palo Alto GlobalProtect VPN flaw"
-  },
-  "https://securityaffairs.com/201698/breaking-news/security-affairs-newsletter-round-601-by-pierluigi-paganini-international-edition.html": {
-    "ts": "2026-10-25T13:03:54.894792+00:00",
-    "title": "Security Affairs newsletter Round 601 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
-  },
-  "https://www.securityweek.com/former-unit-8200-officers-raise-34-million-for-agentic-secops-startup-mave/": {
-    "ts": "2026-10-25T13:03:54.894794+00:00",
-    "title": "Former Unit 8200 Officers Raise $34 Million for Agentic SecOps Startup Mave"
-  },
-  "https://thehackernews.com/2026/10/openai-ai-agents-demonstrate-vm-escapes.html": {
-    "ts": "2026-10-25T13:03:55.141709+00:00",
-    "title": "OpenAI AI Agents Demonstrate VM Escapes and Secret Cross-Sandbox Communication"
-  },
-  "https://securityaffairs.com/201673/ai/openai-paused-frontier-ai-training-after-a-security-incident.html": {
-    "ts": "2026-10-25T13:03:55.141728+00:00",
-    "title": "OpenAI Paused Frontier AI Training After a Security Incident"
-  },
   "https://www.bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder/": {
     "ts": "2026-10-25T17:30:40.913018+00:00",
     "title": "AI coding agents hijacked using AGENTS.md file in Downloads folder"
@@ -20630,5 +20606,125 @@
   "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/medicare-open-enrollment-season-scams/": {
     "ts": "2026-12-24T07:13:00.116780+00:00",
     "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment"
+  },
+  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+    "ts": "2026-12-24T15:31:48.011657+00:00",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-one/": {
+    "ts": "2026-12-24T15:31:57.747723+00:00",
+    "title": "Meet the team: Inside ESET MDR with security analyst Mitsuyuki Soto, part one"
+  },
+  "https://gbhackers.com/wa-sync-malware-steals-whatsapp-sessions/": {
+    "ts": "2026-12-24T15:31:59.578938+00:00",
+    "title": "WA Sync Malware Steals WhatsApp Sessions, Browser Cookies and Saved Passwords"
+  },
+  "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-24T15:32:00.166859+00:00",
+    "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://cybersecuritynews.com/fake-cloudflare-check/": {
+    "ts": "2026-12-24T15:33:23.953179+00:00",
+    "title": "Fake Cloudflare Check Tricks Windows Users Into Running Malware on Site Hosting Coruna iPhone Exploits"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting": {
+    "ts": "2026-12-24T15:33:23.953197+00:00",
+    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting"
+  },
+  "https://gbhackers.com/truckers-phone-calls-hijacking/": {
+    "ts": "2026-12-24T15:33:24.054697+00:00",
+    "title": "Hackers Can Hijack Truckers\u2019 Phone Calls to Help Steal Cargo Without Touching a Truck"
+  },
+  "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas": {
+    "ts": "2026-12-24T15:33:24.054718+00:00",
+    "title": "How to set up your new phone safely this Christmas"
+  },
+  "https://securelist.com/operation-system-vulnerability-management/122477/": {
+    "ts": "2026-12-24T15:33:24.054721+00:00",
+    "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM"
+  },
+  "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html": {
+    "ts": "2026-12-24T15:33:24.156828+00:00",
+    "title": "Cyberattack on France\u2019s Interior Ministry Exposes Sensitive Police Data"
+  },
+  "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/": {
+    "ts": "2026-12-24T15:33:24.257842+00:00",
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days"
+  },
+  "https://socradar.io/blog/whatsapp-post-quantum-encryption-one-to-one-chats/": {
+    "ts": "2026-12-24T15:33:24.358246+00:00",
+    "title": "WhatsApp Post-Quantum Encryption Reaches One-to-One Chats"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
+    "ts": "2026-12-24T15:33:24.466868+00:00",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
+  },
+  "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323": {
+    "ts": "2026-12-24T15:33:24.571233+00:00",
+    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent"
+  },
+  "https://threatmon.io/tarantula-stealer-malware-analysis/": {
+    "ts": "2026-12-24T15:33:24.677495+00:00",
+    "title": "Tarantula Stealer Analysis: A 24-Hour Trial, a Self-Service Panel, and a Two-Stage Infostealer (2026)"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
+    "ts": "2026-12-24T15:33:24.778690+00:00",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
+  },
+  "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/": {
+    "ts": "2026-12-24T15:33:24.877723+00:00",
+    "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware"
+  },
+  "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
+    "ts": "2026-12-24T15:33:24.877733+00:00",
+    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk"
+  },
+  "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026": {
+    "ts": "2026-12-24T15:33:24.877737+00:00",
+    "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026"
+  },
+  "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/": {
+    "ts": "2026-12-24T15:33:24.990071+00:00",
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks"
+  },
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
+    "ts": "2026-12-24T15:33:25.109187+00:00",
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/msp-cyber-resilience-mdr/": {
+    "ts": "2026-12-24T15:33:25.207760+00:00",
+    "title": "From polycrisis to resilience: The growing security opportunity for MSPs"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": {
+    "ts": "2026-12-24T15:33:25.315501+00:00",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw"
+  },
+  "https://cybersecuritynews.com/six-malicious-chrome-extensions/": {
+    "ts": "2026-12-24T15:33:25.438765+00:00",
+    "title": "Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items"
+  },
+  "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control": {
+    "ts": "2026-12-24T15:33:25.438781+00:00",
+    "title": "F5 Bets Agent Intent will Become a Critical Security Control"
+  },
+  "https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/": {
+    "ts": "2026-12-24T15:33:25.538546+00:00",
+    "title": "Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall"
+  },
+  "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
+    "ts": "2026-12-24T15:33:25.538564+00:00",
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+  },
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
+    "ts": "2026-12-24T15:33:25.661343+00:00",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/": {
+    "ts": "2026-12-24T15:33:25.661361+00:00",
+    "title": "What to do when a data breach notice doesn't say much"
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
+    "ts": "2026-12-24T15:33:25.661364+00:00",
+    "title": "MongoDB warns of critical flaw enabling admin password resets"
   }
 }

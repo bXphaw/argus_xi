@@ -1,4 +1,40 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_windows",
+      "title": "Fake Cloudflare Check Tricks Windows Users Into Running Malware on Site Hosting Coruna iPhone Exploits",
+      "url": "https://cybersecuritynews.com/fake-cloudflare-check/"
+    },
+    {
+      "category": "malware_android",
+      "title": "Hackers Can Hijack Truckers\u2019 Phone Calls to Help Steal Cargo Without Touching a Truck",
+      "url": "https://gbhackers.com/truckers-phone-calls-hijacking/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Tarantula Stealer Analysis: A 24-Hour Trial, a Self-Service Panel, and a Two-Stage Infostealer (2026)",
+      "url": "https://threatmon.io/tarantula-stealer-malware-analysis/"
+    },
+    {
+      "category": "new_technique",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
+      "url": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/"
+    },
+    {
+      "category": "malware_other",
+      "title": "Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall",
+      "url": "https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    }
+  ],
   "last_sent_date": "2026-12-24"
 }
