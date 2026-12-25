@@ -59,6 +59,16 @@
       "category": "malware_linux",
       "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
       "url": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "Beware the SparroWock: The backdoor that bites, the commands that catch",
+      "url": "https://www.eset.com/blog/en/research/beware-sparrowock-backdoor-bites-commands-catch/"
+    },
+    {
+      "category": "new_technique",
+      "title": "GuardBreaker: Derailing AI-assisted malware analysis with a code comment",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/"
     }
   ],
   "last_sent_date": "2026-12-24"
