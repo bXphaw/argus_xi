@@ -1,20 +1,4 @@
 {
-  "https://cybersecuritynews.com/php2shell-flaws-exploited/": {
-    "ts": "2026-10-26T03:58:04.694817+00:00",
-    "title": "Hacker Exploits Critical PHP2Shell Flaws to Win $2,000 Bitcoin Challenge, Releases PoC"
-  },
-  "https://www.helpnetsecurity.com/2026/10/26/openssl-4-1-0-released/": {
-    "ts": "2026-10-26T03:58:04.694838+00:00",
-    "title": "OpenSSL 4.1.0: What\u2019s new, what\u2019s removed, and what\u2019s still broken"
-  },
-  "https://gbhackers.com/data-privacy-platforms-buyers-guide/": {
-    "ts": "2026-10-26T10:00:43.485026+00:00",
-    "title": "12 Data Privacy Management Platforms: The 2026 Buyer\u2019s Verdict Guide"
-  },
-  "https://cybersecuritynews.com/best-data-discovery-tools/": {
-    "ts": "2026-10-26T10:00:45.047548+00:00",
-    "title": "Top 10 Best Sensitive Data Discovery Tools in 2026 [Ranked & Scored]"
-  },
   "https://www.bleepingcomputer.com/news/security/php2shell-security-flaws-now-sucessfully-exploited-in-the-wild/": {
     "ts": "2026-10-26T10:02:31.728902+00:00",
     "title": "PHP2Shell security flaws now sucessfully exploited in the wild"
@@ -20930,5 +20914,41 @@
   "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-ai-in-cybersecurity/": {
     "ts": "2026-12-25T02:17:02.827865+00:00",
     "title": "What is AI in cybersecurity? Uses, benefits, risks, and examples"
+  },
+  "https://cybersecuritynews.com/zero-click-airdrop-attack/": {
+    "ts": "2026-12-25T10:01:32.958731+00:00",
+    "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled"
+  },
+  "https://gbhackers.com/hackers-compromise-300-payment-pages/": {
+    "ts": "2026-12-25T10:01:32.992255+00:00",
+    "title": "Hackers Compromise 300+ Payment Pages Across 8 Countries to Steal Credit Card Data"
+  },
+  "https://socradar.io/blog/top-ai-agents-cybersecurity-operations/": {
+    "ts": "2026-12-25T10:01:32.992272+00:00",
+    "title": "Top 10 AI Agents for Cybersecurity Operations"
+  },
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
+    "ts": "2026-12-25T10:01:33.025787+00:00",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+  },
+  "https://cybersecuritynews.com/debian-anacron-backdoor/": {
+    "ts": "2026-12-25T10:01:33.063419+00:00",
+    "title": "Google Uncovers Year-Old Backdoor in Debian\u2019s Anacron That Executes Hidden Payloads as Root"
+  },
+  "https://gbhackers.com/apple-airdrop-flaw/": {
+    "ts": "2026-12-25T10:01:33.096813+00:00",
+    "title": "Apple AirDrop Flaw Lets Hackers Take Control of iPhones Without User Interaction"
+  },
+  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
+    "ts": "2026-12-25T10:01:33.128717+00:00",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+  },
+  "https://gbhackers.com/rsyslog-openssl-flaw/": {
+    "ts": "2026-12-25T10:01:33.161614+00:00",
+    "title": "Rsyslog OpenSSL Flaw Allows Attackers to Inject Forged Log Records"
+  },
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
+    "ts": "2026-12-25T10:01:33.194019+00:00",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian"
   }
 }
