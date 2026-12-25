@@ -34,6 +34,16 @@
       "category": "new_technique",
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
       "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    },
+    {
+      "category": "threat_actor",
+      "title": "From the Russian Business Network to Modern Cybercrime Empires",
+      "url": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
     }
   ],
   "last_sent_date": "2026-12-25"
