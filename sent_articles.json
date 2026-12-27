@@ -1,12 +1,4 @@
 {
-  "https://asec.ahnlab.com/en/96151/": {
-    "ts": "2026-10-28T04:49:45.587153+00:00",
-    "title": "RATatouille: Today\u2019s Special: Impersonating Companies in Korea, Payments in Cryptocurrency"
-  },
-  "https://asec.ahnlab.com/en/96155/": {
-    "ts": "2026-10-28T04:49:45.587178+00:00",
-    "title": "Security Issues in the Korean & Global Financial Sector in September 2026"
-  },
   "https://asec.ahnlab.com/en/96180/": {
     "ts": "2026-10-28T11:10:27.851773+00:00",
     "title": "Ransom & Dark Web Issues Week 5, October 2026"
@@ -20194,5 +20186,17 @@
   "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/": {
     "ts": "2026-12-26T20:41:23.777933+00:00",
     "title": "AmcaStealer: Turkish-Speaking Electron Stealer Bypasses Chrome App-Bound Encryption"
+  },
+  "https://cybersecuritynews.com/hugging-face-ai-models-attacks/": {
+    "ts": "2026-12-27T06:56:00.299219+00:00",
+    "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials"
+  },
+  "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html": {
+    "ts": "2026-12-27T06:56:00.299240+00:00",
+    "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms"
+  },
+  "https://cybersecuritynews.com/kali-linux-2026-4-release/": {
+    "ts": "2026-12-27T06:56:00.299244+00:00",
+    "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates"
   }
 }
