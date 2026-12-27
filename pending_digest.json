@@ -1,4 +1,10 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_windows",
+      "title": "PHP2Shell Is Hitting Windows Servers in the Wild. We Stopped It.",
+      "url": "https://www.morphisec.com/blog/php2shell-is-hitting-windows-servers-in-the-wild-we-stopped-it/"
+    }
+  ],
   "last_sent_date": "2026-12-27"
 }
