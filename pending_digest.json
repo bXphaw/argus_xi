@@ -4,6 +4,11 @@
       "category": "malware_windows",
       "title": "PHP2Shell Is Hitting Windows Servers in the Wild. We Stopped It.",
       "url": "https://www.morphisec.com/blog/php2shell-is-hitting-windows-servers-in-the-wild-we-stopped-it/"
+    },
+    {
+      "category": "new_technique",
+      "title": "CVE-2026-111497: Node2Shell / HTTP2Shell Vulnerability May Allow RCE",
+      "url": "https://www.zscaler.com/blogs/security-research/cve-2026-111497-node2shell-http2shell-vulnerability-may-allow-rce"
     }
   ],
   "last_sent_date": "2026-12-27"

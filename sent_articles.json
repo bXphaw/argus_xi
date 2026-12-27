@@ -1,124 +1,4 @@
 {
-  "https://securityaffairs.com/201960/cyber-crime/hive-and-nefilim-ransomware-affiliate-gets-70-months-in-jail.html": {
-    "ts": "2026-10-28T23:00:59.898060+00:00",
-    "title": "Hive and Nefilim Ransomware Affiliate Gets 70 Months In Jail"
-  },
-  "https://gbhackers.com/windows-updates-to-revoke-trust-in-compromised-emudhra-certificates/": {
-    "ts": "2026-10-28T23:01:14.767722+00:00",
-    "title": "Microsoft Releases Emergency Windows Updates to Revoke Trust in Compromised eMudhra Certificates"
-  },
-  "https://www.bleepingcomputer.com/news/security/police-seize-virtualine-bulletproof-service-tied-to-ransowmare-cybercrime/": {
-    "ts": "2026-10-28T23:02:48.480258+00:00",
-    "title": "Police seize Virtualine bulletproof service tied to ransowmare, cybercrime"
-  },
-  "https://blog.talosintelligence.com/uat-11473-keydrift/": {
-    "ts": "2026-10-28T23:02:48.608974+00:00",
-    "title": "Inside KeyDrift: Analyzing historical UAT-11473 activity on Cisco SD-WAN"
-  },
-  "https://www.crowdstrike.com/en-us/blog/when-ai-guardrails-expose-vulnerabilities/": {
-    "ts": "2026-10-28T23:02:48.608993+00:00",
-    "title": "When AI Guardrails Expose Vulnerabilities"
-  },
-  "https://cybersecuritynews.com/beyond-the-sandbox-verdict-3-questions-for-faster-soc-decisions/": {
-    "ts": "2026-10-28T23:02:48.608996+00:00",
-    "title": "Beyond the Sandbox Verdict: 3 Questions for Faster SOC Decisions"
-  },
-  "https://www.darkreading.com/application-security/ghostaction-hacking-wave-fizzles-attackers-github": {
-    "ts": "2026-10-28T23:02:48.723133+00:00",
-    "title": "GhostAction Hacking Wave Fizzles, But Attackers Lurk on in GitHub"
-  },
-  "https://gbhackers.com/xworm-malware-loader/": {
-    "ts": "2026-10-28T23:02:48.843338+00:00",
-    "title": "Hackers Reuse XWorm Malware Loader Across Phishing Campaigns Targeting Colombia and the UK"
-  },
-  "https://www.helpnetsecurity.com/2026/10/28/compromised-camera-management-software-initial-access/": {
-    "ts": "2026-10-28T23:02:48.969380+00:00",
-    "title": "Compromised camera management software gives attackers a way into corporate networks"
-  },
-  "https://www.securityweek.com/chrome-and-firefox-updates-patch-over-200-vulnerabilities/": {
-    "ts": "2026-10-28T23:02:49.087843+00:00",
-    "title": "Chrome and Firefox Updates Patch Over 200 Vulnerabilities"
-  },
-  "https://thehackernews.com/2026/10/volt-typhoon-used-covert-silent-train.html": {
-    "ts": "2026-10-28T23:02:49.209804+00:00",
-    "title": "Volt Typhoon Used Covert Silent Train Network in Four Zero-Day Exploitation Campaigns"
-  },
-  "https://www.theregister.com/security/2026/10/28/oracle-celebrates-end-of-cybersecurity-awareness-month-with-quadruple-trouble/5306121": {
-    "ts": "2026-10-28T23:02:49.335643+00:00",
-    "title": "Oracle celebrates end of Cybersecurity Awareness Month with quadruple trouble"
-  },
-  "https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/": {
-    "ts": "2026-10-28T23:02:49.335662+00:00",
-    "title": "Discord to let search engines index public server messages"
-  },
-  "https://cybersecuritynews.com/teamviewer-desktop-session-vulnerabilities/": {
-    "ts": "2026-10-28T23:02:49.335666+00:00",
-    "title": "TeamViewer Vulnerabilities Could Let Hackers Execute Malicious Code Through Remote Desktop Sessions"
-  },
-  "https://gbhackers.com/anthropics-claude-chains-one-click-and-zero-click-exploits/": {
-    "ts": "2026-10-28T23:02:49.447488+00:00",
-    "title": "Anthropic\u2019s Claude Chains One-Click and Zero-Click Exploits to Bypass Chrome, Android and Linux Security"
-  },
-  "https://www.helpnetsecurity.com/2026/10/28/afd-data-breach-email-leak/": {
-    "ts": "2026-10-28T23:02:49.447504+00:00",
-    "title": "345,000 email addresses stolen in cyberattack on Germany\u2019s far-right party AfD"
-  },
-  "https://www.securityweek.com/tls-flaws-found-in-goahead-web-server-used-in-hundreds-of-millions-of-devices/": {
-    "ts": "2026-10-28T23:02:49.559369+00:00",
-    "title": "TLS Flaws Found in GoAhead Web Server Used in Hundreds of Millions of Devices"
-  },
-  "https://thehackernews.com/2026/10/php2shell-attack-roots-25-servers.html": {
-    "ts": "2026-10-28T23:02:49.677384+00:00",
-    "title": "PHP2Shell Attack Roots 25 Servers, Breaches U.S. Government-Affiliated Network"
-  },
-  "https://www.theregister.com/cyber-crime/2026/10/28/123-reg-discloses-ai-cyberattack-on-customer-data-suspects-china-nexus/5305936": {
-    "ts": "2026-10-28T23:02:49.804411+00:00",
-    "title": "123 Reg discloses 'AI cyberattack' on customer data, suspects China nexus"
-  },
-  "https://www.bleepingcomputer.com/news/security/infratrust-report-warns-of-exploited-flaws-in-critical-network-infrastructure/": {
-    "ts": "2026-10-28T23:02:49.924075+00:00",
-    "title": "InfraTrust report warns of exploited flaws in critical network infrastructure"
-  },
-  "https://cybersecuritynews.com/cloudflare-xss-vulnerability/": {
-    "ts": "2026-10-28T23:02:50.054632+00:00",
-    "title": "Researchers Chain Cloudflare Security Flaws to Bypass CSP and Execute Malicious JavaScript"
-  },
-  "https://gbhackers.com/owasp-warns-ai-agents-are-making-cyberattacks-easier/": {
-    "ts": "2026-10-28T23:02:50.182244+00:00",
-    "title": "OWASP Warns AI Agents Are Making Cyberattacks Easier for Less-Skilled Hackers"
-  },
-  "https://www.helpnetsecurity.com/2026/10/28/upwind-400-million-series-c-funding/": {
-    "ts": "2026-10-28T23:02:50.182263+00:00",
-    "title": "Upwind secures $400 million to protect AI across endpoints, code, and cloud"
-  },
-  "https://www.securityweek.com/china-linked-hackers-exploit-php2shell-to-root-firewalls/": {
-    "ts": "2026-10-28T23:02:50.294599+00:00",
-    "title": "China-Linked Hackers Exploit PHP2Shell to Root Firewalls"
-  },
-  "https://thehackernews.com/2026/10/hackers-target-critical-oracle-e.html": {
-    "ts": "2026-10-28T23:02:50.430394+00:00",
-    "title": "Hackers Target Critical Oracle E-Business Suite RCE Flaw Days After Security Patch"
-  },
-  "https://www.bleepingcomputer.com/news/security/even-after-php2shell-blast-radius-matters-more-than-a-cvss-score/": {
-    "ts": "2026-10-28T23:02:50.430414+00:00",
-    "title": "Even after PHP2Shell, blast radius matters more than a CVSS score"
-  },
-  "https://cybersecuritynews.com/propellerads-why-modern-malware-delivery-starts-before-the-payload/": {
-    "ts": "2026-10-28T23:02:50.537546+00:00",
-    "title": "PropellerAds: Why Modern Malware Delivery Starts Before the Payload"
-  },
-  "https://www.helpnetsecurity.com/2026/10/28/tailscale-fixes-tailworm-ssh-flaws/": {
-    "ts": "2026-10-28T23:02:50.657757+00:00",
-    "title": "Tailscale fixes SSH flaws allowing lateral movement within tailnets"
-  },
-  "https://www.securityweek.com/hackers-start-probing-fresh-oracle-ebs-vulnerability/": {
-    "ts": "2026-10-28T23:02:50.764370+00:00",
-    "title": "Hackers Start Probing Fresh Oracle EBS Vulnerability"
-  },
-  "https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html": {
-    "ts": "2026-10-28T23:02:50.878926+00:00",
-    "title": "Critical 16-Year-Old UEFI Flaw Can Run Code Before Secure Boot on Network-Booting Servers"
-  },
   "https://cybersecuritynews.com/fbi-seizes-virtualine-bulletproof-hosting/": {
     "ts": "2026-10-29T02:21:38.862568+00:00",
     "title": "FBI Seizes Virtualine Bulletproof Hosting Domain Linked to Ransomware and Cybercrime"
@@ -20018,5 +19898,25 @@
   "https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html": {
     "ts": "2026-12-27T19:31:25.008116+00:00",
     "title": "Security Affairs newsletter Round 610 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
+  },
+  "https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html": {
+    "ts": "2026-12-27T23:35:25.224636+00:00",
+    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14"
+  },
+  "https://www.morphisec.com/blog/from-malware-to-autonomous-agents-the-next-threat-evolution/": {
+    "ts": "2026-12-27T23:35:26.116536+00:00",
+    "title": "From Malware to Autonomous Agents: The Next Threat Evolution"
+  },
+  "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html": {
+    "ts": "2026-12-27T23:35:26.116557+00:00",
+    "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack"
+  },
+  "https://www.sentinelone.com/labs/labscon26-replay-keynote-a-sober-analysis-of-ai-impact/": {
+    "ts": "2026-12-27T23:35:26.116561+00:00",
+    "title": "LABScon26 Replay | Keynote: A Sober Analysis of AI Impact"
+  },
+  "https://www.zscaler.com/blogs/security-research/cve-2026-111497-node2shell-http2shell-vulnerability-may-allow-rce": {
+    "ts": "2026-12-27T23:35:26.249405+00:00",
+    "title": "CVE-2026-111497: Node2Shell / HTTP2Shell Vulnerability May Allow RCE"
   }
 }
