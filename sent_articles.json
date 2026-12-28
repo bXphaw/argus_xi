@@ -1,80 +1,4 @@
 {
-  "https://cybersecuritynews.com/fbi-seizes-virtualine-bulletproof-hosting/": {
-    "ts": "2026-10-29T02:21:38.862568+00:00",
-    "title": "FBI Seizes Virtualine Bulletproof Hosting Domain Linked to Ransomware and Cybercrime"
-  },
-  "https://asec.ahnlab.com/en/96188/": {
-    "ts": "2026-10-29T02:22:40.239663+00:00",
-    "title": "The Weak Link Identified by AI: October 2026, When the Outer Contact Point Collapsed"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-now-scanning-systems-for-recently-patched-oracle-flaw/": {
-    "ts": "2026-10-29T02:22:40.239679+00:00",
-    "title": "Hackers now scanning systems for recently-patched Oracle flaw"
-  },
-  "https://cybersecuritynews.com/owasp-finds-chatgpt-assisted-admin-takeover/": {
-    "ts": "2026-10-29T02:22:40.369163+00:00",
-    "title": "OWASP Finds ChatGPT Helped Low-Skilled User Take Over Admin Account in Hacking Test"
-  },
-  "https://gbhackers.com/fortibleed-2-0-exposes-40573-fortigate-secrets/": {
-    "ts": "2026-10-29T02:22:40.369175+00:00",
-    "title": "FortiBleed 2.0 Exposes 40,573 FortiGate Secrets Across 975 Previously Unlisted Domains"
-  },
-  "https://www.helpnetsecurity.com/2026/10/28/doj-ukrainian-ransomware-hacker-sentenced/": {
-    "ts": "2026-10-29T02:22:40.476768+00:00",
-    "title": "Ukrainian ransomware hacker sentenced, $11 million reward offered for co-conspirator"
-  },
-  "https://www.securityweek.com/cisa-warns-of-node2shell-exploitation-as-honeypots-log-attack-attempts/": {
-    "ts": "2026-10-29T02:22:40.576769+00:00",
-    "title": "CISA Warns of Node2Shell Exploitation as Honeypots Log Attack Attempts"
-  },
-  "https://thehackernews.com/2026/10/wazuh-and-ai-for-enhanced-soc-workflows.html": {
-    "ts": "2026-10-29T02:22:40.677011+00:00",
-    "title": "Wazuh and AI for Enhanced SOC Workflows"
-  },
-  "https://cybersecuritynews.com/google-fixes-52-chrome-security-flaws/": {
-    "ts": "2026-10-29T02:22:40.778410+00:00",
-    "title": "Google Fixes 52 Chrome Security Flaws, Including Four Critical Vulnerabilities"
-  },
-  "https://gbhackers.com/sony-data-breach-exposes-2-58-million-customer-records/": {
-    "ts": "2026-10-29T02:22:40.878733+00:00",
-    "title": "Sony Data Breach Exposes 2.58 Million Customer Records and 54,401 Email Credentials"
-  },
-  "https://www.helpnetsecurity.com/2026/10/28/fbi-seizure-virtualine-bulletproof-hosting-domain/": {
-    "ts": "2026-10-29T02:22:40.971701+00:00",
-    "title": "FBI seizes Virtualine, bulletproof hosting provider that promised to shield criminals from police"
-  },
-  "https://thehackernews.com/2026/10/adobe-fixes-8-critical-campaign-classic.html": {
-    "ts": "2026-10-29T02:22:40.971711+00:00",
-    "title": "Adobe Fixes 8 Critical Campaign Classic Flaws Allowing Code Execution and Security Bypass"
-  },
-  "https://gbhackers.com/critical-veeam-backup-replication-flaw-2/": {
-    "ts": "2026-10-29T02:22:40.971714+00:00",
-    "title": "Critical Veeam Backup & Replication Flaw Allows Unauthenticated Attackers to Bypass Authorization"
-  },
-  "https://thehackernews.com/2026/10/american-organizations-under-attack.html": {
-    "ts": "2026-10-29T02:22:41.081209+00:00",
-    "title": "American Organizations Under Attack: Skyw4lker Device Code Phishing Campaign Exposed"
-  },
-  "https://cybersecuritynews.com/malicious-firefox-extensions-3/": {
-    "ts": "2026-10-29T02:22:41.181265+00:00",
-    "title": "Malicious Firefox Extensions Impersonate Phantom, Jupiter, and Bitget to Steal Crypto Wallet Keys"
-  },
-  "https://gbhackers.com/microsoft-whistleblower-claims-foreign-engineers/": {
-    "ts": "2026-10-29T02:22:41.181276+00:00",
-    "title": "Microsoft Whistleblower Claims Foreign Engineers Can Access Sensitive U.S. Government Cloud Systems"
-  },
-  "https://thehackernews.com/2026/10/tailscale-patches-ssh-flaws-that-could.html": {
-    "ts": "2026-10-29T02:22:41.275269+00:00",
-    "title": "Tailscale Patches SSH Flaws That Could Let Hacked Devices Gain Root Access on Other Servers"
-  },
-  "https://thehackernews.com/2026/10/shinyhunters-exploited-oracle.html": {
-    "ts": "2026-10-29T02:22:41.383454+00:00",
-    "title": "ShinyHunters-Exploited Oracle PeopleSoft Zero-Day Turns Out to Be Three Chained Flaws"
-  },
-  "https://thehackernews.com/2026/10/adobe-commerce-polyshell-attacks-breach.html": {
-    "ts": "2026-10-29T02:22:41.484347+00:00",
-    "title": "Adobe Commerce PolyShell Attacks Breach Hundreds of Stores as Brotli Exploit Traffic Emerges"
-  },
   "https://asec.ahnlab.com/en/96267/": {
     "ts": "2026-10-29T09:40:16.927616+00:00",
     "title": "Node2Shell: Taking Over a Server with a Single Compressed Data File (CVE-2026-111497)"
@@ -19918,5 +19842,33 @@
   "https://www.zscaler.com/blogs/security-research/cve-2026-111497-node2shell-http2shell-vulnerability-may-allow-rce": {
     "ts": "2026-12-27T23:35:26.249405+00:00",
     "title": "CVE-2026-111497: Node2Shell / HTTP2Shell Vulnerability May Allow RCE"
+  },
+  "https://asec.ahnlab.com/en/97358/": {
+    "ts": "2026-12-28T05:27:13.375707+00:00",
+    "title": "Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates"
+  },
+  "https://gbhackers.com/rust-based-malware/": {
+    "ts": "2026-12-28T05:27:13.614315+00:00",
+    "title": "Hackers Deploy New Rust Malware to Spy on Windows Users and Control Their PCs"
+  },
+  "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/": {
+    "ts": "2026-12-28T05:27:13.614337+00:00",
+    "title": "The old data you delete today could be what AI needs tomorrow"
+  },
+  "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html": {
+    "ts": "2026-12-28T05:27:13.614340+00:00",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+  },
+  "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": {
+    "ts": "2026-12-28T05:27:13.853901+00:00",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled"
+  },
+  "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": {
+    "ts": "2026-12-28T05:27:14.087876+00:00",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
+  },
+  "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": {
+    "ts": "2026-12-28T05:27:14.325543+00:00",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
   }
 }
