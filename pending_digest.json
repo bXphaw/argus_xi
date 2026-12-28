@@ -1,40 +1,4 @@
 {
-  "items": [
-    {
-      "category": "malware_windows",
-      "title": "PHP2Shell Is Hitting Windows Servers in the Wild. We Stopped It.",
-      "url": "https://www.morphisec.com/blog/php2shell-is-hitting-windows-servers-in-the-wild-we-stopped-it/"
-    },
-    {
-      "category": "new_technique",
-      "title": "CVE-2026-111497: Node2Shell / HTTP2Shell Vulnerability May Allow RCE",
-      "url": "https://www.zscaler.com/blogs/security-research/cve-2026-111497-node2shell-http2shell-vulnerability-may-allow-rce"
-    },
-    {
-      "category": "malware_windows",
-      "title": "Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates",
-      "url": "https://asec.ahnlab.com/en/97358/"
-    },
-    {
-      "category": "malware_windows",
-      "title": "Hackers Deploy New Rust Malware to Spy on Windows Users and Control Their PCs",
-      "url": "https://gbhackers.com/rust-based-malware/"
-    },
-    {
-      "category": "new_technique",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-    },
-    {
-      "category": "new_technique",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
-    },
-    {
-      "category": "new_technique",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
-    }
-  ],
-  "last_sent_date": "2026-12-27"
+  "items": [],
+  "last_sent_date": "2026-12-28"
 }

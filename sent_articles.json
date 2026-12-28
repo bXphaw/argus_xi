@@ -1,80 +1,4 @@
 {
-  "https://asec.ahnlab.com/en/96267/": {
-    "ts": "2026-10-29T09:40:16.927616+00:00",
-    "title": "Node2Shell: Taking Over a Server with a Single Compressed Data File (CVE-2026-111497)"
-  },
-  "https://www.darkreading.com/cybersecurity-analytics/cyber-vulnerabilities-besiege-italy": {
-    "ts": "2026-10-29T09:40:16.927636+00:00",
-    "title": "Cyber Vulnerabilities Besiege Italy, Absent Clear Cause"
-  },
-  "https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/": {
-    "ts": "2026-10-29T09:40:17.436713+00:00",
-    "title": "MadApe: The Code That Opens the Door"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/nathan-smolenski-qualys-ai-vulnerability-management/": {
-    "ts": "2026-10-29T09:40:17.436730+00:00",
-    "title": "Qualys CISO on what security teams can do as exploit campaigns grow"
-  },
-  "https://securelist.com/netamloader/121676/": {
-    "ts": "2026-10-29T09:40:17.684201+00:00",
-    "title": "Unknown APT uses NetamLoader to attack a Win10 OS customized for governments in Asia"
-  },
-  "https://securityaffairs.com/201985/data-breach/engie-data-breach-exposes-customer-details-and-energy-contracts.html": {
-    "ts": "2026-10-29T09:40:17.932935+00:00",
-    "title": "ENGIE Data Breach Exposes Customer Details and Energy Contracts"
-  },
-  "https://www.securityweek.com/hhs-filing-puts-irhythm-data-breach-toll-at-8-2-million/": {
-    "ts": "2026-10-29T09:40:18.178770+00:00",
-    "title": "HHS Filing Puts iRhythm Data Breach Toll at 8.2 Million"
-  },
-  "https://www.sekoia.com/blog/the-future-of-soc-deployment-freedom": {
-    "ts": "2026-10-29T09:40:18.423676+00:00",
-    "title": "The Future Of The SOC Is Deployment Freedom"
-  },
-  "https://thehackernews.com/2026/10/hackers-exploited-cisco-sd-wan-flaw-to.html": {
-    "ts": "2026-10-29T09:40:18.669896+00:00",
-    "title": "Hackers Exploited Cisco SD-WAN Flaw to Plant Malware Built to Steal Encryption Keys"
-  },
-  "https://www.theregister.com/security/2026/10/29/admin-dropped-the-f-bomb-in-a-password-to-show-hackers-who-was-really-1337/5306139": {
-    "ts": "2026-10-29T09:40:18.914963+00:00",
-    "title": "Admin dropped the F-bomb in a password to show hackers who was really 1337"
-  },
-  "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/": {
-    "ts": "2026-10-29T09:40:18.914979+00:00",
-    "title": "Lessons from Cybersecurity Black Week"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/tls-certificate-automation-report/": {
-    "ts": "2026-10-29T09:40:18.914983+00:00",
-    "title": "IT bosses are confident they\u2019ve found the certificates they don\u2019t know about"
-  },
-  "https://securityaffairs.com/202002/cyber-crime/virtualine-domain-seized-but-allegedly-abusive-website-remains-online.html": {
-    "ts": "2026-10-29T09:40:18.914987+00:00",
-    "title": "Virtualine Domain Seized, but Allegedly Abusive Website Remains Online"
-  },
-  "https://www.securityweek.com/chinese-hackers-quietly-used-low-severity-esxi-logging-flaw-as-zero-day/": {
-    "ts": "2026-10-29T09:40:19.160432+00:00",
-    "title": "Chinese Hackers Quietly Used Low-Severity ESXi Logging Flaw as Zero-Day"
-  },
-  "https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html": {
-    "ts": "2026-10-29T09:40:19.406107+00:00",
-    "title": "China-Linked Hackers Exploited VMware ESX Zero-Day to Reduce Audit Trail Visibility"
-  },
-  "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/": {
-    "ts": "2026-10-29T09:40:19.651436+00:00",
-    "title": "ESET APT Activity Report Q2 2026\u2013Q3 2026"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/itrc-identity-theft-recovery-report/": {
-    "ts": "2026-10-29T09:40:19.896627+00:00",
-    "title": "Shame and sleepless nights haunt scam victims long after the money is gone"
-  },
-  "https://thehackernews.com/2026/10/attackers-exploit-php2shell-flaws-in.html": {
-    "ts": "2026-10-29T09:40:20.143030+00:00",
-    "title": "Attackers Exploit PHP2Shell Flaws in Internet-Exposed Palo Alto Networks Management Interfaces"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/cis-k-12-cybersecurity/": {
-    "ts": "2026-10-29T09:40:20.392593+00:00",
-    "title": "Stolen staff logins are spreading attacks between K-12 school districts"
-  },
   "https://www.malwarebytes.com/blog/news/2026/10/malicious-firefox-extensions-impersonate-popular-crypto-wallets": {
     "ts": "2026-10-29T16:45:33.518827+00:00",
     "title": "Malicious Firefox extensions impersonate popular crypto wallets"
@@ -19870,5 +19794,125 @@
   "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": {
     "ts": "2026-12-28T05:27:14.325543+00:00",
     "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
+  },
+  "https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html": {
+    "ts": "2026-12-28T15:55:28.248791+00:00",
+    "title": "INTERPOL \u2018s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects"
+  },
+  "https://asec.ahnlab.com/en/97363/": {
+    "ts": "2026-12-28T15:57:32.615027+00:00",
+    "title": "November 2026 Threat Trend Report on Ransomware"
+  },
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": {
+    "ts": "2026-12-28T15:57:32.615051+00:00",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials"
+  },
+  "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/": {
+    "ts": "2026-12-28T15:57:32.671340+00:00",
+    "title": "28th December\u2013 Threat Intelligence Report"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/": {
+    "ts": "2026-12-28T15:57:32.671354+00:00",
+    "title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management"
+  },
+  "https://cybersecuritynews.com/fake-teams-meetings/": {
+    "ts": "2026-12-28T15:57:32.703848+00:00",
+    "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims"
+  },
+  "https://gbhackers.com/fake-microsoft-teams-calls/": {
+    "ts": "2026-12-28T15:57:32.737440+00:00",
+    "title": "Hackers Use Fake Microsoft Teams Calls to Steal Crypto Wallets and Passwords"
+  },
+  "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/": {
+    "ts": "2026-12-28T15:57:32.772320+00:00",
+    "title": "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours"
+  },
+  "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/": {
+    "ts": "2026-12-28T15:57:32.802799+00:00",
+    "title": "Free open-source scanner finds AWS roles that can make themselves admin"
+  },
+  "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce": {
+    "ts": "2026-12-28T15:57:32.834648+00:00",
+    "title": "2026: The year cybercriminals hired an AI workforce"
+  },
+  "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/": {
+    "ts": "2026-12-28T15:57:32.870773+00:00",
+    "title": "Abuse with RMMs: The Needle in a Haystack"
+  },
+  "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/": {
+    "ts": "2026-12-28T15:57:32.870784+00:00",
+    "title": "What happens after infection? A look at common C2 communication methods"
+  },
+  "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/": {
+    "ts": "2026-12-28T15:57:32.870789+00:00",
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+  },
+  "https://socradar.io/blog/ecuador-civil-registry-ebay-ibuypower-mouser/": {
+    "ts": "2026-12-28T15:57:32.870793+00:00",
+    "title": "Ecuador Registry, eBay, US Sanctions Files, iBUYPOWER, Mouser, Shopify Stores, and Zero-Day Broker"
+  },
+  "https://www.security.com/expert-perspectives/2027-year-defender": {
+    "ts": "2026-12-28T15:57:32.870796+00:00",
+    "title": "2027, Year of the Defender"
+  },
+  "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html": {
+    "ts": "2026-12-28T15:57:32.902862+00:00",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
+  },
+  "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335": {
+    "ts": "2026-12-28T15:57:32.936792+00:00",
+    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI"
+  },
+  "https://threatmon.io/tarantula-stealer-a-self-service-two-stage-credential-stealer/": {
+    "ts": "2026-12-28T15:57:32.969285+00:00",
+    "title": "Tarantula Stealer: A Self-Service, Two-Stage Credential Stealer"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": {
+    "ts": "2026-12-28T15:57:33.001259+00:00",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash"
+  },
+  "https://cybersecuritynews.com/ai-hacking-agents/": {
+    "ts": "2026-12-28T15:57:33.033819+00:00",
+    "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours"
+  },
+  "https://gbhackers.com/post-quantum-cryptography-migration-guide/": {
+    "ts": "2026-12-28T15:57:33.066748+00:00",
+    "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography"
+  },
+  "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/": {
+    "ts": "2026-12-28T15:57:33.066761+00:00",
+    "title": "Companies give AI agents human-level access, often without a key security control"
+  },
+  "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2": {
+    "ts": "2026-12-28T15:57:33.066765+00:00",
+    "title": "A week in security (December 21 \u2013 December 27)"
+  },
+  "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html": {
+    "ts": "2026-12-28T15:57:33.066769+00:00",
+    "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions"
+  },
+  "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/": {
+    "ts": "2026-12-28T15:57:33.066772+00:00",
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+  },
+  "https://www.security.com/threat-intelligence/cloverworm-crypto-north-korea-ai": {
+    "ts": "2026-12-28T15:57:33.102590+00:00",
+    "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": {
+    "ts": "2026-12-28T15:57:33.134745+00:00",
+    "title": "Microsoft to disable Exchange Online basic auth by default in January"
+  },
+  "https://cybersecuritynews.com/silver-fox-hackers-2/": {
+    "ts": "2026-12-28T15:57:33.167938+00:00",
+    "title": "Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus"
+  },
+  "https://gbhackers.com/caravancrawler-ai-agents/": {
+    "ts": "2026-12-28T15:57:33.200248+00:00",
+    "title": "CaravanCrawler AI Agents Scan 9,378 Hosts and Gain Access to 37 Systems Across Uzbekistan"
+  },
+  "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/": {
+    "ts": "2026-12-28T15:57:33.232671+00:00",
+    "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go"
   }
 }
