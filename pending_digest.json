@@ -29,6 +29,26 @@
       "category": "threat_actor",
       "title": "UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments",
       "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/"
+    },
+    {
+      "category": "new_technique",
+      "title": "CVE-2026-19490 Mass Exploitation Hits 94 NetScaler Endpoints",
+      "url": "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Malicious Claude Code extension distributed through Cursor marketplace",
+      "url": "https://www.sophos.com/en-us/blog/malicious-claude-code-extension-distributed-through-cursor-marketplace"
+    },
+    {
+      "category": "new_technique",
+      "title": "The AI Arms Race:\u00a0How Adversaries are Weaponizing AI for Speed and Scale",
+      "url": "https://blog.eclecticiq.com/the-ai-arms-race-how-adversaries-are-weaponizing-ai-for-speed-and-scale"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Tortoiseshell: New Toolset and Operational Infrastructure Exposed",
+      "url": "https://www.group-ib.com/blog/tortoiseshell-apt-toolset-infrastructure/"
     }
   ],
   "last_sent_date": "2026-12-29"

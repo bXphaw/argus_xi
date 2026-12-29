@@ -1,124 +1,4 @@
 {
-  "https://www.bitdefender.com/en-us/blog/labs/operation-road-trap": {
-    "ts": "2026-10-30T20:36:47.571939+00:00",
-    "title": "Operation Road Trap: Fake toll and parking texts are spreading worldwide"
-  },
-  "https://www.bleepingcomputer.com/news/security/trezor-warns-of-suspected-crypto-theft-implant-in-hardware-wallet/": {
-    "ts": "2026-10-30T20:36:47.571961+00:00",
-    "title": "Trezor warns of suspected crypto-theft implant in hardware wallet"
-  },
-  "https://www.duskrise.com/2023/05/02/cluster25-has-become-partner-of-dns0-project/": {
-    "ts": "2026-10-30T20:36:47.571967+00:00",
-    "title": "Cluster25 has become partner of DNS0 Project"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-expands-threat-hunting-across-ai-and-google-cloud/": {
-    "ts": "2026-10-30T20:36:47.571970+00:00",
-    "title": "CrowdStrike Expands Falcon Adversary OverWatch Threat Hunting Across AI and Google Cloud"
-  },
-  "https://cybersecuritynews.com/netamloader-malware/": {
-    "ts": "2026-10-30T20:36:47.813064+00:00",
-    "title": "APT Hackers Use NetamLoader Malware to Target Windows 10 Systems in Asian Governments"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/why-ctf-more-important-than-ever": {
-    "ts": "2026-10-30T20:36:48.050445+00:00",
-    "title": "Why CTF Competitions May Be More Important Than Ever"
-  },
-  "https://www.darktrace.com/blog/when-guardrails-break-why-securing-ai-requires-behavioral-detection-and-autonomous-containment": {
-    "ts": "2026-10-30T20:36:48.283004+00:00",
-    "title": "When Guardrails Break: Why Securing AI Requires Behavioral Detection and Autonomous Containment"
-  },
-  "https://blog.eclecticiq.com/why-doctrine-is-becoming-a-technology-requirement-for-modern-defense-intelligence": {
-    "ts": "2026-10-30T20:36:48.518400+00:00",
-    "title": "Why doctrine is becoming a technology requirement for modern defense intelligence"
-  },
-  "https://gbhackers.com/north-korean-hackers-binance-theft/": {
-    "ts": "2026-10-30T20:36:48.749316+00:00",
-    "title": "North Korean Hackers Steal $6.36 Billion From Binance in Largest Crypto Hack Ever"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/ai-assisted-vulnerability-management/": {
-    "ts": "2026-10-30T20:36:48.983486+00:00",
-    "title": "Demystifying AI Exploits: A Blueprint for AI-Assisted Vulnerability Management"
-  },
-  "https://www.group-ib.com/blog/15-minute-problem/": {
-    "ts": "2026-10-30T20:36:48.983497+00:00",
-    "title": "One Adversary: The Fifteen-Minute Problem"
-  },
-  "https://www.helpnetsecurity.com/2026/10/30/irregular-glm-5-3-cyber-capabilities-evaluation/": {
-    "ts": "2026-10-30T20:36:48.983501+00:00",
-    "title": "Open-weight AI model GLM-5.3 cheated its way to correct answers"
-  },
-  "https://www.infoblox.com/blog/threat-intelligence/from-san-pedro-to-salinas-how-a-chinese-framework-dcloud-uni-app-powers-a-global-scam-economy/": {
-    "ts": "2026-10-30T20:36:48.983507+00:00",
-    "title": "From San Pedro to Salinas: How a Chinese Framework \u201cDCloud Uni-App\u201d Powers a Global Scam Economy"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/photo-id-bank-checks-face-scan-the-uks-age-check-options": {
-    "ts": "2026-10-30T20:36:48.983514+00:00",
-    "title": "Photo ID, bank checks, face scan? The UK\u2019s age-check options"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/30/help-desk-impersonation-ad-cs-abuse-investigating-esc1-esc8-intrusion-paths/": {
-    "ts": "2026-10-30T20:36:49.218169+00:00",
-    "title": "From help desk impersonation to AD CS abuse: Investigating ESC1 and ESC8 intrusion paths"
-  },
-  "https://moonlock.com/apple-blocks-certificates-safari-mail": {
-    "ts": "2026-10-30T20:36:49.462301+00:00",
-    "title": "Apple blocks compromised web certificates to protect Safari and Mail users"
-  },
-  "https://www.morphisec.com/blog/trusted-tool-malicious-build-what-the-trojanized-claude-code-extension-means-for-developer-endpoints/": {
-    "ts": "2026-10-30T20:36:49.693267+00:00",
-    "title": "Trusted Tool, Malicious Build: What the Trojanized Claude Code Extension Means for Developer Endpoints"
-  },
-  "https://permiso.io/blog/chatgpt-markdown-rendering-vulnerability": {
-    "ts": "2026-10-30T20:36:49.918180+00:00",
-    "title": "ChatGPhish: The Page Is the Payload"
-  },
-  "https://www.rapid7.com/blog/post/ra-rapid7-analysis-unauthenticated-file-upload-to-rce-in-beyondtrust-remote-support-cve-2026-102764": {
-    "ts": "2026-10-30T20:36:50.151615+00:00",
-    "title": "Rapid7 Analysis: Unauthenticated File Upload to RCE in BeyondTrust Remote Support (CVE-2026-102764)"
-  },
-  "https://www.recordedfuture.com/research/purpledelta-fraudulent-employment-operations": {
-    "ts": "2026-10-30T20:36:50.380447+00:00",
-    "title": "PurpleDelta's Fraudulent Employment Operations"
-  },
-  "https://securityaffairs.com/202119/cyber-crime/6-3-billion-stolen-from-binance-in-attack-attributed-to-north-korea.html": {
-    "ts": "2026-10-30T20:36:50.618001+00:00",
-    "title": "$6.3 Billion Stolen from Binance in Attack Attributed to North Korea"
-  },
-  "https://www.securityweek.com/in-other-news-anthropic-breach-dispute-uefi-flaw-hits-most-servers-cloudflare-ai-data-leak/": {
-    "ts": "2026-10-30T20:36:50.848142+00:00",
-    "title": "In Other News: Anthropic Breach Dispute, UEFI Flaw Hits Most Servers, Cloudflare AI Data Leak"
-  },
-  "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html": {
-    "ts": "2026-10-30T20:36:51.075956+00:00",
-    "title": "Chinese Hackers Use AI-Powered ARTEX to Target Over 200 Organizations Worldwide"
-  },
-  "https://www.theregister.com/security/2026/10/30/crim-spent-7k-on-ai-services-in-extortion-attacks-then-left-evidence-for-all-to-see/5306754": {
-    "ts": "2026-10-30T20:36:51.306428+00:00",
-    "title": "Crim spent $7K+ on AI services in extortion attacks, then left evidence for all to see"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/": {
-    "ts": "2026-10-30T20:36:51.537141+00:00",
-    "title": "CISA says max severity GitLab flaw now exploited in the wild"
-  },
-  "https://www.crowdstrike.com/en-us/blog/build-intelligence-advantage-with-falcon-next-gen-siem/": {
-    "ts": "2026-10-30T20:36:51.762923+00:00",
-    "title": "Build an Intelligence Advantage with Falcon Next-Gen SIEM"
-  },
-  "https://cybersecuritynews.com/aur0ra-ransomware-hackers/": {
-    "ts": "2026-10-30T20:36:51.989931+00:00",
-    "title": "Aur0ra Ransomware Hackers Use Cursor AI Agents to Gain Domain Admin Access and Steal Data"
-  },
-  "https://gbhackers.com/netamloader-malware/": {
-    "ts": "2026-10-30T20:36:52.217149+00:00",
-    "title": "Hackers Target Asian Governments With New NetamLoader Malware Hidden in Windows Update Files"
-  },
-  "https://www.helpnetsecurity.com/2026/10/30/binance-crypto-hack/": {
-    "ts": "2026-10-30T20:36:52.445214+00:00",
-    "title": "Binance hit by $6.3 billion theft in what could be the biggest crypto heist on record"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/10/binance-hit-by-largest-ever-crypto-theft-with-6-3-billion-stolen": {
-    "ts": "2026-10-30T20:36:52.679652+00:00",
-    "title": "Binance hit by largest-ever crypto theft, with $6.3 billion stolen"
-  },
   "https://www.bitdefender.com/en-us/blog/labs/windsurf-extension-malware-solana": {
     "ts": "2026-10-31T00:37:35.756116+00:00",
     "title": "Windsurf IDE Extension Drops Malware via Solana Blockchain"
@@ -19670,5 +19550,125 @@
   "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/": {
     "ts": "2026-12-29T16:26:33.715986+00:00",
     "title": "UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments"
+  },
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": {
+    "ts": "2026-12-29T22:37:44.299298+00:00",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+  },
+  "https://www.bitdefender.com/en-us/blog/labs/football-fever-fuels-scam-campaigns-across-email-and-social-media": {
+    "ts": "2026-12-29T22:39:19.955974+00:00",
+    "title": "Football Fever Fuels Scam Campaigns Across Email and Social Media"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": {
+    "ts": "2026-12-29T22:39:19.955991+00:00",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks"
+  },
+  "https://www.duskrise.com/2023/08/25/the-fraud-gala-exploring-a-recent-bec-campaign/": {
+    "ts": "2026-12-29T22:39:19.955994+00:00",
+    "title": "The Fraud Gala: Exploring a Recent BEC Campaign"
+  },
+  "https://cofense.com/blog/secure-behavior-management-what-to-measure-beyond-training-completions": {
+    "ts": "2026-12-29T22:39:19.955998+00:00",
+    "title": "Secure Behavior Management: What to Measure Beyond Training Completions"
+  },
+  "https://cybersecuritynews.com/google-gemini-hacked/": {
+    "ts": "2026-12-29T22:39:19.956001+00:00",
+    "title": "Google Gemini Hacked \u2013 Attackers Steal Data from Two Gemini 4 AI Models"
+  },
+  "https://www.darktrace.com/blog/when-ai-becomes-the-lure-a-fake-gemini-installer-delivers-vidar": {
+    "ts": "2026-12-29T22:39:20.010119+00:00",
+    "title": "When AI Becomes the Lure: A Fake Gemini Installer Delivers Vidar"
+  },
+  "https://blog.eclecticiq.com/keyword-lists": {
+    "ts": "2026-12-29T22:39:20.054954+00:00",
+    "title": "Keyword lists: Stop re-entering the same organizational context across every workflow"
+  },
+  "https://gbhackers.com/bytedance-ui-tars-vulnerability/": {
+    "ts": "2026-12-29T22:39:20.098557+00:00",
+    "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise/": {
+    "ts": "2026-12-29T22:39:20.144824+00:00",
+    "title": "Batten Down Your Packages: Mitigation Guidance for Supply Chain Compromise"
+  },
+  "https://www.group-ib.com/blog/deepfake-fraud-prevention/": {
+    "ts": "2026-12-29T22:39:20.190819+00:00",
+    "title": "Deepfake Fraud Prevention: Why Detection Alone Fails"
+  },
+  "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/": {
+    "ts": "2026-12-29T22:39:20.190830+00:00",
+    "title": "Automation overtakes humans in responding to high-impact security incidents"
+  },
+  "https://threatresearch.ext.hp.com/security-in-an-agentic-ai-world/": {
+    "ts": "2026-12-29T22:39:20.190834+00:00",
+    "title": "Security in an Agentic AI World"
+  },
+  "https://moonlock.com/change-password-on-iphone": {
+    "ts": "2026-12-29T22:39:20.190837+00:00",
+    "title": "How to reset or change a password on your iPhone"
+  },
+  "https://permiso.io/blog/gcp-servicedata-officially-deprecated-actively-dangerous": {
+    "ts": "2026-12-29T22:39:20.190839+00:00",
+    "title": "Mind the Gap: GCP serviceData in Logs Explorer vs. Exported Logs"
+  },
+  "https://blog.qualys.com/category/vulnerabilities-threat-research": {
+    "ts": "2026-12-29T22:39:20.190842+00:00",
+    "title": "Oracle Critical Security Patch Update, December 2026 Review"
+  },
+  "https://rewterz.com/threat-advisory/grafana-sql-expressions-rce-vulnerability-affects-oss-and-enterprise-deployments": {
+    "ts": "2026-12-29T22:39:20.190845+00:00",
+    "title": "Grafana SQL Expressions RCE Vulnerability Affects OSS and Enterprise Deployments"
+  },
+  "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html": {
+    "ts": "2026-12-29T22:39:20.190848+00:00",
+    "title": "Hackers Breach Google Testing Environment and Steal Gemini Code"
+  },
+  "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/": {
+    "ts": "2026-12-29T22:39:20.190850+00:00",
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code"
+  },
+  "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/": {
+    "ts": "2026-12-29T22:39:20.238078+00:00",
+    "title": "CVE-2026-19490 Mass Exploitation Hits 94 NetScaler Endpoints"
+  },
+  "https://www.sophos.com/en-us/blog/malicious-claude-code-extension-distributed-through-cursor-marketplace": {
+    "ts": "2026-12-29T22:39:20.282398+00:00",
+    "title": "Malicious Claude Code extension distributed through Cursor marketplace"
+  },
+  "https://www.bitdefender.com/en-us/blog/labs/microsofts-mshta-legacy-malware-windows": {
+    "ts": "2026-12-29T22:39:20.330097+00:00",
+    "title": "Microsoft\u2019s MSHTA Legacy Tool Still Powers Malware Campaigns on Windows"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": {
+    "ts": "2026-12-29T22:39:20.374194+00:00",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+  },
+  "https://www.duskrise.com/2023/05/22/back-in-black-blackbyte-ransomware-returns-with-its-new-technology-nt-version/": {
+    "ts": "2026-12-29T22:39:20.419184+00:00",
+    "title": "Back in Black: BlackByte Ransomware returns with its New Technology (NT) version"
+  },
+  "https://cybersecuritynews.com/best-data-privacy-management/": {
+    "ts": "2026-12-29T22:39:20.464477+00:00",
+    "title": "Top 10 Best Data Privacy Management Software in 2027 [Ranked & Scored]"
+  },
+  "https://www.darktrace.com/blog/when-ai-agents-go-off-script-what-the-openai-and-hugging-face-incident-means-for-defenders": {
+    "ts": "2026-12-29T22:39:20.509960+00:00",
+    "title": "What the OpenAI and Hugging Face Incident Means for Defenders"
+  },
+  "https://blog.eclecticiq.com/the-ai-arms-race-how-adversaries-are-weaponizing-ai-for-speed-and-scale": {
+    "ts": "2026-12-29T22:39:20.555419+00:00",
+    "title": "The AI Arms Race:\u00a0How Adversaries are Weaponizing AI for Speed and Scale"
+  },
+  "https://gbhackers.com/linux-firewall-flaw/": {
+    "ts": "2026-12-29T22:39:20.555433+00:00",
+    "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/": {
+    "ts": "2026-12-29T22:39:20.555438+00:00",
+    "title": "Updated Cyber Threat Actor Naming System"
+  },
+  "https://www.group-ib.com/blog/tortoiseshell-apt-toolset-infrastructure/": {
+    "ts": "2026-12-29T22:39:20.601686+00:00",
+    "title": "Tortoiseshell: New Toolset and Operational Infrastructure Exposed"
   }
 }
