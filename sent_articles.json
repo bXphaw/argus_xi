@@ -1,244 +1,4 @@
 {
-  "https://www.malwarebytes.com/blog/news/2026/10/malicious-firefox-extensions-impersonate-popular-crypto-wallets": {
-    "ts": "2026-10-29T16:45:33.518827+00:00",
-    "title": "Malicious Firefox extensions impersonate popular crypto wallets"
-  },
-  "https://securityaffairs.com/202050/hacking/u-s-cisa-adds-linux-kernel-and-broadcom-vmware-esx-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-29T16:45:34.866019+00:00",
-    "title": "U.S. CISA adds Linux Kernel\u00a0and Broadcom VMWare ESX\u00a0 flaws to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://www.bleepingcomputer.com/news/security/chrome-extensions-with-134-million-installs-caught-hijacking-searches/": {
-    "ts": "2026-10-29T16:47:56.348220+00:00",
-    "title": "Chrome extensions with 13.4 million installs caught hijacking searches"
-  },
-  "https://research.checkpoint.com/2026/coheres-qwen-story-looks-more-like-model-jaggedness/": {
-    "ts": "2026-10-29T16:47:56.348241+00:00",
-    "title": "Cohere\u2019s Qwen Story: Looks More Like Model Jaggedness"
-  },
-  "https://blog.talosintelligence.com/ir-trends-q3-2026/": {
-    "ts": "2026-10-29T16:47:56.396604+00:00",
-    "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases"
-  },
-  "https://cofense.com/blog/would-your-employees-join-a-fake-anthropic-ai-preview": {
-    "ts": "2026-10-29T16:47:56.396654+00:00",
-    "title": "Would Your Employees Join a Fake Anthropic AI Preview?"
-  },
-  "https://cybersecuritynews.com/8200-ddos-attacks-every-hour/": {
-    "ts": "2026-10-29T16:47:56.396663+00:00",
-    "title": "Hackers Launch 8,200 DDoS Attacks Every Hour, Cloudflare\u2019s Latest Report Reveals"
-  },
-  "https://www.darkreading.com/cyber-risk/threat-modeling-4-simple-questions": {
-    "ts": "2026-10-29T16:47:56.446096+00:00",
-    "title": "Threat Modeling With 4 Simple Questions on a White Board"
-  },
-  "https://gbhackers.com/coruna-ios-exploit-kit-hidden-behind-malicious-ads-targets-crypto-seed-phrases-adex-reports/": {
-    "ts": "2026-10-29T16:47:56.493162+00:00",
-    "title": "Coruna iOS Exploit Kit Hidden Behind Malicious Ads Targets Crypto Seed Phrases, ADEX Reports"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/php2shell-fragnesia-vmware-esx-zero-day/": {
-    "ts": "2026-10-29T16:47:56.541066+00:00",
-    "title": "Chinese hackers used VMware ESX zero-day; PHP2Shell and Fragnesia chained to root firewalls"
-  },
-  "https://www.infoblox.com/blog/threat-intelligence/the-ultra-trail-from-viewer-to-mailer/": {
-    "ts": "2026-10-29T16:47:56.587596+00:00",
-    "title": "The Ultra Trail: From Viewer to Mailer"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/": {
-    "ts": "2026-10-29T16:47:56.636359+00:00",
-    "title": "Tracking AI adoption in North Korean threat actor tradecraft"
-  },
-  "https://www.recordedfuture.com/research/prediction-markets-traffer-teams": {
-    "ts": "2026-10-29T16:47:56.636376+00:00",
-    "title": "Prediction Markets Emerge as a New Vertical for Traffer Teams"
-  },
-  "https://www.securityweek.com/google-says-gemini-4-carbon-leads-in-finding-exploiting-and-fixing-vulnerabilities/": {
-    "ts": "2026-10-29T16:47:56.636380+00:00",
-    "title": "Google Touts Powerful Cybersecurity Capabilities in Gemini 4 Carbon Model"
-  },
-  "https://www.sophos.com/en-us/blog/ai-used-in-aur0ra-ransomware-testing-and-execution": {
-    "ts": "2026-10-29T16:47:56.685040+00:00",
-    "title": "AI used in Aur0ra ransomware testing and execution"
-  },
-  "https://www.security.com/threat-intelligence/openai-claude-unauthorized-relays": {
-    "ts": "2026-10-29T16:47:56.732583+00:00",
-    "title": "Sandbox Flipped to \u2018Danger-Full-Access\u2019: Unauthorized AI Relays Create Risk for Organizations"
-  },
-  "https://thehackernews.com/2026/10/fake-chatgpt-and-claude-apps-abuse.html": {
-    "ts": "2026-10-29T16:47:56.780804+00:00",
-    "title": "Fake ChatGPT and Claude Apps Abuse Signed Executables to Deploy Crypto Miners"
-  },
-  "https://www.theregister.com/security/2026/10/29/belgiums-tax-agency-confirms-cyberattack-pulls-services-offline/5306409": {
-    "ts": "2026-10-29T16:47:56.826938+00:00",
-    "title": "Belgium's tax agency confirms cyberattack, pulls services offline"
-  },
-  "https://threatmon.io/from-webshell-to-proxy-exit-inside-an-exposed-ahsaycbs-operation/": {
-    "ts": "2026-10-29T16:47:56.876812+00:00",
-    "title": "From Webshell to Proxy Exit: Inside an Exposed AhsayCBS Operation"
-  },
-  "https://threats.wiz.io/all-incidents/supply-chain-attack-targeting-litellm": {
-    "ts": "2026-10-29T16:47:56.923288+00:00",
-    "title": "Supply Chain Attack Targeting LiteLLM (Campaign)"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-remote-desktop-failures-caused-by-recent-windows-updates/": {
-    "ts": "2026-10-29T16:47:56.971299+00:00",
-    "title": "Microsoft fixes Remote Desktop failures caused by recent Windows updates"
-  },
-  "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/": {
-    "ts": "2026-10-29T16:47:57.020076+00:00",
-    "title": "NIK C2: The new AI-enabled command-and-control framework"
-  },
-  "https://cybersecuritynews.com/linux-kernel-flaw-root-commands/": {
-    "ts": "2026-10-29T16:47:57.066420+00:00",
-    "title": "Claude AI Exploits Linux Kernel Flaw to Execute Root Commands Without User Interaction"
-  },
-  "https://www.darkreading.com/threat-intelligence/ai-relay-service-openai-codex-claude-code-sandboxes": {
-    "ts": "2026-10-29T16:47:57.066436+00:00",
-    "title": "Shadowy AI Relay Disables OpenAI Codex, Claude Code Sandboxes"
-  },
-  "https://gbhackers.com/appviewx-expands-quantum-trust-hub-with-cryptographic-discovery-posture-management-and-remediation/": {
-    "ts": "2026-10-29T16:47:57.066440+00:00",
-    "title": "AppViewX Expands Quantum Trust Hub with Cryptographic Discovery, Posture Management, and Remediation"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/fake-chatgpt-claude-apps-github-yoba-malware-cryptominer/": {
-    "ts": "2026-10-29T16:47:57.113471+00:00",
-    "title": "Yoba malware hides in fake desktop versions of ChatGPT and Claude"
-  },
-  "https://www.malwarebytes.com/blog/bugs/2026/10/have-an-older-iphone-or-ipad-apple-has-a-security-update-for-you": {
-    "ts": "2026-10-29T16:47:57.113487+00:00",
-    "title": "Have an older iPhone or iPad? Apple has a security update for you"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/29/idc-marketscape-names-microsoft-a-leader-in-the-2026-worldwide-modern-endpoint-security-for-enterprises-vendor-assessment/": {
-    "ts": "2026-10-29T16:47:57.161782+00:00",
-    "title": "IDC MarketScape names Microsoft a Leader in the 2026 Worldwide Modern Endpoint Security for Enterprises Vendor Assessment"
-  },
-  "https://securityaffairs.com/202023/intelligence/volt-typhoon-used-silent-train-to-hide-zero-day-attacks.html": {
-    "ts": "2026-10-29T16:47:57.210068+00:00",
-    "title": "Volt Typhoon Used Silent Train to Hide Zero-Day Attacks"
-  },
-  "https://www.securityweek.com/how-secure-are-us-elections-voting-machine-risks-and-the-growing-threat-of-ai/": {
-    "ts": "2026-10-29T16:47:57.258490+00:00",
-    "title": "How Secure Are US Elections? Voting Machine Risks and\u00a0the Growing Threat of AI"
-  },
-  "https://www.bitdefender.com/en-us/blog/labs/fake-xeno-roblox-discord-executor": {
-    "ts": "2026-10-29T21:42:56.115790+00:00",
-    "title": "Fake Xeno Roblox Cheats Deliver Powerful Java Stealer Through Discord and Forums"
-  },
-  "https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/": {
-    "ts": "2026-10-29T21:42:56.174617+00:00",
-    "title": "Fake crypto app on Apple App Store linked to $23K wallet theft"
-  },
-  "https://blog.talosintelligence.com/a-quiet-week-in-infosec/": {
-    "ts": "2026-10-29T21:42:56.232132+00:00",
-    "title": "A quiet week in infosec <.<"
-  },
-  "https://www.duskrise.com/2024/01/30/the-bear-and-the-shell-new-campaign-against-russian-opposition/": {
-    "ts": "2026-10-29T21:42:56.232147+00:00",
-    "title": "The Bear and The Shell: New Campaign Against Russian Opposition"
-  },
-  "https://www.crowdstrike.com/en-us/blog/new-prompt-injection-techniques-cover-agent-planning-attacks/": {
-    "ts": "2026-10-29T21:42:56.301084+00:00",
-    "title": "New Prompt Injection Techniques Cover Agent-Planning Attacks"
-  },
-  "https://cybersecuritynews.com/state-of-ad-fraud-2026-52-of-schemes-use-ai-as-cloaking-loses-ground-to-ios-exploits-and-messenger-phishing/": {
-    "ts": "2026-10-29T21:42:56.358297+00:00",
-    "title": "State of Ad Fraud 2026: 52% of Schemes Use AI as Cloaking Loses Ground to iOS Exploits and Messenger Phishing"
-  },
-  "https://www.darkreading.com/application-security/claude-model-exploits-major-browsers-oses": {
-    "ts": "2026-10-29T21:42:56.423029+00:00",
-    "title": "Claude Model Builds Exploits Across Major Browsers &amp; OSes"
-  },
-  "https://www.darktrace.com/blog/why-trust-is-the-new-attack-surface-darktraces-mid-year-threat-update-2026": {
-    "ts": "2026-10-29T21:42:56.480935+00:00",
-    "title": "Why Trust is the New Attack Surface: Mid-Year Threat Update 2026"
-  },
-  "https://blog.eclecticiq.com/compromising-the-developer": {
-    "ts": "2026-10-29T21:42:56.539729+00:00",
-    "title": "Compromising the Developer: How Modern Dependency Culture Reshaped the Supply Chain Threat Landscape"
-  },
-  "https://gbhackers.com/sd-wan-controllers-targeted/": {
-    "ts": "2026-10-29T21:42:56.597984+00:00",
-    "title": "Cisco Talos Uncovers KeyDrift Malware Targeting SD-WAN Controllers to Steal Network Encryption Keys"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/": {
-    "ts": "2026-10-29T21:42:56.658817+00:00",
-    "title": "Going with the Flow(s): Distinct Clusters Target Individuals of Interest to Russia"
-  },
-  "https://www.group-ib.com/blog/one-adversary-two-outcomes-0027-proof/": {
-    "ts": "2026-10-29T21:42:56.716907+00:00",
-    "title": "One Adversary, Two Outcomes: The 0.027% Proof"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/research-ai-assistant-browser-vulnerabilities/": {
-    "ts": "2026-10-29T21:42:56.775067+00:00",
-    "title": "Researchers broke the browsers built into VS Code, Cursor, Copilot, Codex and Claude Desktop"
-  },
-  "https://threatresearch.ext.hp.com/hp-wolf-security-threat-insights-report-june-2026/": {
-    "ts": "2026-10-29T21:42:56.775082+00:00",
-    "title": "HP Wolf Security Threat Insights Report: June 2026"
-  },
-  "https://www.infoblox.com/blog/threat-intelligence/drop-something-dont-worry-someone-caught-it/": {
-    "ts": "2026-10-29T21:42:56.775086+00:00",
-    "title": "Drop Something? Don\u2019t Worry, Someone Caught it"
-  },
-  "https://www.morphisec.com/blog/when-your-ai-coding-assistant-becomes-the-attack-the-hades-supply-chain-campaign/": {
-    "ts": "2026-10-29T21:42:56.839564+00:00",
-    "title": "When Your AI Coding Assistant Becomes the Attack: The Hades Supply Chain Campaign"
-  },
-  "https://permiso.io/blog/introducing-the-risk-score-engine": {
-    "ts": "2026-10-29T21:42:56.896733+00:00",
-    "title": "Introducing the Risk Score Engine: identity risk you can quantify"
-  },
-  "https://blog.qualys.com/category/qualys-insights": {
-    "ts": "2026-10-29T21:42:56.954572+00:00",
-    "title": "The Real Jump Scare Isn\u2019t the Attacker; It\u2019s The Vulnerabilities You\u2019re Focusing On"
-  },
-  "https://www.recordedfuture.com/research/bluedelta-targets-with-hookedge": {
-    "ts": "2026-10-29T21:42:57.014290+00:00",
-    "title": "BlueDelta Targets Defense and Diplomacy with HOOKEDGE"
-  },
-  "https://securityaffairs.com/202055/security/484142-exposed-cloud-buckets-contain-18-billion-files.html": {
-    "ts": "2026-10-29T21:42:57.080885+00:00",
-    "title": "484,142 Exposed Cloud Buckets Contain 18 Billion Files"
-  },
-  "https://www.securityweek.com/when-risk-becomes-personal-what-security-leaders-can-learn-from-a-cancer-diagnosis/": {
-    "ts": "2026-10-29T21:42:57.080900+00:00",
-    "title": "When Risk Becomes Personal: What Security Leaders Can Learn From a Cancer Diagnosis"
-  },
-  "https://thehackernews.com/2026/10/threatsday-critical-firewall-flaws.html": {
-    "ts": "2026-10-29T21:42:57.080904+00:00",
-    "title": "ThreatsDay: Critical Firewall Flaws, Banking Trojans Rented, Weaponized PDF, Token Theft + 26 More Stories"
-  },
-  "https://www.theregister.com/security/2026/10/29/suspected-chinese-attackers-built-a-custom-php2shell-exploit-and-rooted-25-servers/5306456": {
-    "ts": "2026-10-29T21:42:57.080907+00:00",
-    "title": "Suspected Chinese attackers built a custom PHP2Shell exploit and rooted 25 servers"
-  },
-  "https://threats.wiz.io/all-incidents/threat-actors-targeting-gcp-billing-accounts-for-llm-usage": {
-    "ts": "2026-10-29T21:42:57.137779+00:00",
-    "title": "Threat Actors Targeting GCP Billing Accounts for LLM Usage (Campaign)"
-  },
-  "https://www.bitdefender.com/en-us/blog/labs/fake-shops-europe-samsung-world-cup-scams": {
-    "ts": "2026-10-29T21:42:57.196092+00:00",
-    "title": "Fake shops target shoppers across Europe with fake Samsung deals, counterfeit goods and World Cup scams"
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/": {
-    "ts": "2026-10-29T21:42:57.254709+00:00",
-    "title": "Hackers exploit Cisco SD-WAN flaw to deploy custom KeyDrift malware"
-  },
-  "https://www.duskrise.com/2023/10/25/the-duck-is-hiring-in-italy-ducktail-spread-via-compromised-linkedin-profiles/": {
-    "ts": "2026-10-29T21:42:57.313126+00:00",
-    "title": "The Duck is Hiring in Italy: DUCKTAIL Spread via Compromised LinkedIn Profiles"
-  },
-  "https://cybersecuritynews.com/nist-post-quantum-cryptography-guidance/": {
-    "ts": "2026-10-29T21:42:57.372786+00:00",
-    "title": "NIST Officially Released Guidance for Transition to Post-Quantum Cryptography"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/ai-root-hospital-corridors-raised-security-stakes": {
-    "ts": "2026-10-29T21:42:57.430981+00:00",
-    "title": "AI Takes Root in Hospital Corridors, Raises Security Stakes"
-  },
-  "https://blog.eclecticiq.com/intelligence-center-3.8": {
-    "ts": "2026-10-29T21:42:57.489272+00:00",
-    "title": "EclecticIQ Intelligence Center 3.8: Built for the way security teams are actually working now"
-  },
   "https://cybersecuritynews.com/appviewx-expands-quantum-trust-hub-with-cryptographic-discovery-posture-management-and-remediation/": {
     "ts": "2026-10-30T01:44:19.391083+00:00",
     "title": "AppViewX Expands Quantum Trust Hub with Cryptographic Discovery, Posture Management, and Remediation"
@@ -19914,5 +19674,125 @@
   "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/": {
     "ts": "2026-12-28T15:57:33.232671+00:00",
     "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go"
+  },
+  "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/": {
+    "ts": "2026-12-29T00:32:50.269973+00:00",
+    "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography"
+  },
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": {
+    "ts": "2026-12-29T00:34:43.006671+00:00",
+    "title": "Japan suspends some online services after My Number Portal breach"
+  },
+  "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states": {
+    "ts": "2026-12-29T00:34:43.006693+00:00",
+    "title": "A Tour of Hacktivism in the United States"
+  },
+  "https://gbhackers.com/valleyrat-malware-campaign/": {
+    "ts": "2026-12-29T00:34:43.147648+00:00",
+    "title": "Hackers Spread ValleyRAT Through Telegram Messages to Spy on Windows Users"
+  },
+  "https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/": {
+    "ts": "2026-12-29T00:34:43.251295+00:00",
+    "title": "MadApe: The Code That Opens the Door"
+  },
+  "https://rewterz.com/threat-advisory/active-exploitation-of-iis2bleed-vulnerability-puts-microsoft-iis-servers-at-risk": {
+    "ts": "2026-12-29T00:34:43.348962+00:00",
+    "title": "Active Exploitation of IIS2Bleed Vulnerability Puts Microsoft IIS Servers at Risk"
+  },
+  "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html": {
+    "ts": "2026-12-29T00:34:43.348980+00:00",
+    "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find"
+  },
+  "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
+    "ts": "2026-12-29T00:34:43.348983+00:00",
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage"
+  },
+  "https://www.sekoia.com/blog/the-future-of-soc-deployment-freedom": {
+    "ts": "2026-12-29T00:34:43.348986+00:00",
+    "title": "The Future Of The SOC Is Deployment Freedom"
+  },
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": {
+    "ts": "2026-12-29T00:34:43.459986+00:00",
+    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More"
+  },
+  "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502": {
+    "ts": "2026-12-29T00:34:43.460002+00:00",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users"
+  },
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
+    "ts": "2026-12-29T00:34:43.554932+00:00",
+    "title": "Blackboard confirms security breach behind global LMS outage"
+  },
+  "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/": {
+    "ts": "2026-12-29T00:34:43.666494+00:00",
+    "title": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes"
+  },
+  "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation": {
+    "ts": "2026-12-29T00:34:43.772062+00:00",
+    "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?"
+  },
+  "https://gbhackers.com/coreservices-android-rat/": {
+    "ts": "2026-12-29T00:34:43.891899+00:00",
+    "title": "New CoreServices Android RAT Disguised as File Manager Enables Remote Phone Control and SMS Theft"
+  },
+  "https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html": {
+    "ts": "2026-12-29T00:34:43.991995+00:00",
+    "title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel\u2019s Cyber Industry"
+  },
+  "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/": {
+    "ts": "2026-12-29T00:34:43.992010+00:00",
+    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
+  },
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": {
+    "ts": "2026-12-29T00:34:44.103048+00:00",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget"
+  },
+  "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495": {
+    "ts": "2026-12-29T00:34:44.103062+00:00",
+    "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal"
+  },
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": {
+    "ts": "2026-12-29T00:34:44.217217+00:00",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
+  },
+  "https://cybersecuritynews.com/linux-tcp-rce-exploit/": {
+    "ts": "2026-12-29T00:34:44.319473+00:00",
+    "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers"
+  },
+  "https://gbhackers.com/waf-for-healthcare/": {
+    "ts": "2026-12-29T00:34:44.419227+00:00",
+    "title": "Choosing a Healthcare WAF in 2027: 10 Top Solutions"
+  },
+  "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html": {
+    "ts": "2026-12-29T00:34:44.519144+00:00",
+    "title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware"
+  },
+  "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/": {
+    "ts": "2026-12-29T00:34:44.634920+00:00",
+    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
+  },
+  "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html": {
+    "ts": "2026-12-29T00:34:44.735746+00:00",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/": {
+    "ts": "2026-12-29T00:34:44.847713+00:00",
+    "title": "Microsoft Teams now lets admins block custom file extensions"
+  },
+  "https://cybersecuritynews.com/hackers-target-wordpress-websites/": {
+    "ts": "2026-12-29T00:34:44.847727+00:00",
+    "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected"
+  },
+  "https://gbhackers.com/waf-for-startups/": {
+    "ts": "2026-12-29T00:34:44.847731+00:00",
+    "title": "10 WAF Solutions Startups Should Shortlist in 2027"
+  },
+  "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/": {
+    "ts": "2026-12-29T00:34:44.847733+00:00",
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026"
+  },
+  "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html": {
+    "ts": "2026-12-29T00:34:44.965273+00:00",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo"
   }
 }

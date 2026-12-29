@@ -1,4 +1,45 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_windows",
+      "title": "Hackers Spread ValleyRAT Through Telegram Messages to Spy on Windows Users",
+      "url": "https://gbhackers.com/valleyrat-malware-campaign/"
+    },
+    {
+      "category": "new_technique",
+      "title": "MadApe: The Code That Opens the Door",
+      "url": "https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Active Exploitation of IIS2Bleed Vulnerability Puts Microsoft IIS Servers at Risk",
+      "url": "https://rewterz.com/threat-advisory/active-exploitation-of-iis2bleed-vulnerability-puts-microsoft-iis-servers-at-risk"
+    },
+    {
+      "category": "new_technique",
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+      "url": "https://cybersecuritynews.com/linux-tcp-rce-exploit/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    }
+  ],
   "last_sent_date": "2026-12-28"
 }
