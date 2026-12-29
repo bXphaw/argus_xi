@@ -1,124 +1,4 @@
 {
-  "https://cybersecuritynews.com/appviewx-expands-quantum-trust-hub-with-cryptographic-discovery-posture-management-and-remediation/": {
-    "ts": "2026-10-30T01:44:19.391083+00:00",
-    "title": "AppViewX Expands Quantum Trust Hub with Cryptographic Discovery, Posture Management, and Remediation"
-  },
-  "https://www.bitdefender.com/en-us/blog/labs/inside-the-apac-malvertising-ecosystem": {
-    "ts": "2026-10-30T01:46:14.806746+00:00",
-    "title": "Inside APAC's malvertising ecosystem: How scams spread through social media ads"
-  },
-  "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut/": {
-    "ts": "2026-10-30T01:46:14.806772+00:00",
-    "title": "OpenAI doubles ChatGPT Pro usage limits after backlash over planned 50% cut"
-  },
-  "https://www.duskrise.com/2023/10/12/cve-2023-38831-exploited-by-pro-russia-hacking-groups-in-ru-ua-conflict-zone-for-credential-harvesting-operations/": {
-    "ts": "2026-10-30T01:46:14.963623+00:00",
-    "title": "CVE-2023-38831 Exploited by Pro-Russia Hacking Groups in RU-UA Conflict Zone for Credential Harvesting Operations"
-  },
-  "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/": {
-    "ts": "2026-10-30T01:46:15.080960+00:00",
-    "title": "VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign"
-  },
-  "https://cybersecuritynews.com/zero-click-android-vulnerability/": {
-    "ts": "2026-10-30T01:46:15.205922+00:00",
-    "title": "Zero-Click \u2018SMS of Death\u2019 Flaw Lets Hackers Disrupt Android Phones With a Single Text"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/anthropic-phishing-emails-bypass-security-tools": {
-    "ts": "2026-10-30T01:46:15.314158+00:00",
-    "title": "Anthropic-Themed Phishing Emails Bypass Top Security Tools"
-  },
-  "https://www.darktrace.com/blog/ai-agents-securing-the-path-from-intent-to-action": {
-    "ts": "2026-10-30T01:46:15.426900+00:00",
-    "title": "Securing AI Agents: What NCSC Guidance Means for Security Teams"
-  },
-  "https://blog.eclecticiq.com/eclecticiq-mcp-server": {
-    "ts": "2026-10-30T01:46:15.547486+00:00",
-    "title": "EclecticIQ MCP Server: Connect your AI agents directly to your threat intelligence"
-  },
-  "https://gbhackers.com/chinese-hackers-exploit-vmware-esxi-zero-day/": {
-    "ts": "2026-10-30T01:46:15.659652+00:00",
-    "title": "Chinese Hackers Exploit VMware ESXi Zero-Day to Target Law Firms in Cyber Espionage Attacks"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/staying-ahead-of-adversarial-ai-through-agentic-source-code-review/": {
-    "ts": "2026-10-30T01:46:15.777082+00:00",
-    "title": "Staying Ahead of Adversarial AI Through Agentic Source Code Review"
-  },
-  "https://www.group-ib.com/blog/tortoiseshell-apt-toolset-infrastructure/": {
-    "ts": "2026-10-30T01:46:15.908236+00:00",
-    "title": "Tortoiseshell: New Toolset and Operational Infrastructure Exposed"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/volt-typhoon-silent-train-relay-network/": {
-    "ts": "2026-10-30T01:46:16.023797+00:00",
-    "title": "Volt Typhoon targeted enterprise control planes via ever-changing \u201cSilent Train\u201d relay network"
-  },
-  "https://threatresearch.ext.hp.com/the-anatomy-of-a-destructive-attack/": {
-    "ts": "2026-10-30T01:46:16.023814+00:00",
-    "title": "The Anatomy of a Destructive Attack"
-  },
-  "https://www.infoblox.com/blog/threat-intelligence/7-million-in-expired-domains-fuel-a-streaming-empire-with-a-malware-secret/": {
-    "ts": "2026-10-30T01:46:16.136190+00:00",
-    "title": "$7 Million in Expired Domains Fuel a Streaming Empire with a Malware Secret"
-  },
-  "https://www.morphisec.com/blog/the-rise-of-self-learning-malware-when-threats-rewrite-themselves-faster-than-you-can-detect-them/": {
-    "ts": "2026-10-30T01:46:16.244409+00:00",
-    "title": "The Rise of Self-Learning Malware: When Threats Rewrite Themselves Faster Than You Can Detect Them"
-  },
-  "https://permiso.io/blog/why-identity-security-needs-risk-scoring": {
-    "ts": "2026-10-30T01:46:16.355723+00:00",
-    "title": "You Can't Manage What You Can't Score: Why Identity Security Needs Real Risk Measurement"
-  },
-  "https://blog.qualys.com/category/product-tech": {
-    "ts": "2026-10-30T01:46:16.467195+00:00",
-    "title": "TruConfidence: Why Your Patch Automation Can Finally Be Autonomous"
-  },
-  "https://www.recordedfuture.com/blog/ai-alert-filtering": {
-    "ts": "2026-10-30T01:46:16.579294+00:00",
-    "title": "Recorded Future Launches AI Alert Filtering"
-  },
-  "https://securityaffairs.com/202089/hacking/binance-investigates-suspicious-crypto-transfers-worth-up-to-5-8-billion.html": {
-    "ts": "2026-10-30T01:46:16.691879+00:00",
-    "title": "Binance Investigates Suspicious Crypto Transfers Worth Up to $5.8 Billion"
-  },
-  "https://www.securityweek.com/cisco-open-sources-quarry-to-catch-ai-agent-attacks-hidden-in-harmless-steps/": {
-    "ts": "2026-10-30T01:46:16.807964+00:00",
-    "title": "Cisco Open Sources Quarry to Catch AI Agent Attacks Hidden in Harmless Steps"
-  },
-  "https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html": {
-    "ts": "2026-10-30T01:46:16.807977+00:00",
-    "title": "Linux Kernel TCP Flaw With 9.8 CVSS Score Affects Ubuntu, Red Hat and Other Distributions"
-  },
-  "https://www.theregister.com/security/2026/10/29/researchers-find-bugs-in-5-ai-developer-tools-with-openai-and-microsoft-flaws-still-unpatched/5306508": {
-    "ts": "2026-10-30T01:46:16.807981+00:00",
-    "title": "Researchers find bugs in 5 AI developer tools, with OpenAI and Microsoft flaws still unpatched"
-  },
-  "https://threats.wiz.io/all-incidents/wave-of-cyberattacks-targeting-financial-institutions-and-organizations-in-japan-and-south-korea": {
-    "ts": "2026-10-30T01:46:16.807983+00:00",
-    "title": "Wave of Cyberattacks Targeting Financial Institutions and Organizations in Japan and South Korea (Incident)"
-  },
-  "https://www.bleepingcomputer.com/news/security/binance-probes-potential-58-billion-crypto-theft-hack/": {
-    "ts": "2026-10-30T01:46:16.807986+00:00",
-    "title": "Binance probes potential $5.8 billion crypto-theft hack"
-  },
-  "https://www.darkreading.com/cyber-risk/rethinking-cybersecurity-awareness-ai-era": {
-    "ts": "2026-10-30T01:46:16.807988+00:00",
-    "title": "Rethinking Cybersecurity Awareness in the AI Era"
-  },
-  "https://gbhackers.com/nist-guidelines-to-protect-encryption-against-future-quantum-computer-attacks/": {
-    "ts": "2026-10-30T01:46:16.929517+00:00",
-    "title": "NIST Releases New Guidelines to Protect Encryption Against Future Quantum Computer Attacks"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/": {
-    "ts": "2026-10-30T01:46:17.044960+00:00",
-    "title": "UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments"
-  },
-  "https://www.group-ib.com/blog/balonx-sistema-mexico-phaas-es/": {
-    "ts": "2026-10-30T01:46:17.156970+00:00",
-    "title": "Balonx Sistema: El Rostro Detr\u00e1s del PhaaS que Impacta la Banca Mexicana"
-  },
-  "https://www.helpnetsecurity.com/2026/10/29/oracle-e-business-suite-cve-2026-101767-exploitation/": {
-    "ts": "2026-10-30T01:46:17.277894+00:00",
-    "title": "Exploitation attempts against recently patched Oracle EBS flaw have begun (CVE-2026-101767)"
-  },
   "https://www.bitdefender.com/en-us/blog/labs/football-fever-fuels-scam-campaigns-across-email-and-social-media": {
     "ts": "2026-10-30T08:22:34.349869+00:00",
     "title": "Football Fever Fuels Scam Campaigns Across Email and Social Media"
@@ -19794,5 +19674,121 @@
   "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html": {
     "ts": "2026-12-29T00:34:44.965273+00:00",
     "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo"
+  },
+  "https://asec.ahnlab.com/en/97374/": {
+    "ts": "2026-12-29T08:00:23.310255+00:00",
+    "title": "AI Is Changing Attack Methods; Damage Is Spreading to the Cloud"
+  },
+  "https://www.bitdefender.com/en-us/blog/labs/fake-xeno-roblox-discord-executor": {
+    "ts": "2026-12-29T08:00:23.472886+00:00",
+    "title": "Fake Xeno Roblox Cheats Deliver Powerful Java Stealer Through Discord and Forums"
+  },
+  "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": {
+    "ts": "2026-12-29T08:00:23.472909+00:00",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack"
+  },
+  "https://www.duskrise.com/2024/01/30/the-bear-and-the-shell-new-campaign-against-russian-opposition/": {
+    "ts": "2026-12-29T08:00:23.472914+00:00",
+    "title": "The Bear and The Shell: New Campaign Against Russian Opposition"
+  },
+  "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/": {
+    "ts": "2026-12-29T08:00:23.586647+00:00",
+    "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens"
+  },
+  "https://cyble.com/blog/most-active-ransomware-groups/": {
+    "ts": "2026-12-29T08:00:23.711474+00:00",
+    "title": "The Most Active Ransomware Groups of 2026: Qilin, The Gentlemen, n0n and more"
+  },
+  "https://www.darktrace.com/blog/why-trust-is-the-new-attack-surface-darktraces-mid-year-threat-update-2026": {
+    "ts": "2026-12-29T08:00:23.815232+00:00",
+    "title": "Why Trust is the New Attack Surface: Mid-Year Threat Update 2026"
+  },
+  "https://blog.eclecticiq.com/compromising-the-developer": {
+    "ts": "2026-12-29T08:00:23.934027+00:00",
+    "title": "Compromising the Developer: How Modern Dependency Culture Reshaped the Supply Chain Threat Landscape"
+  },
+  "https://gbhackers.com/ansible-galaxy-breach/": {
+    "ts": "2026-12-29T08:00:24.045788+00:00",
+    "title": "Hackers Breach Ansible Galaxy, Putting Cloud Credentials and GitHub Tokens at Risk"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/": {
+    "ts": "2026-12-29T08:00:24.165042+00:00",
+    "title": "Going with the Flow(s): Distinct Clusters Target Individuals of Interest to Russia"
+  },
+  "https://www.group-ib.com/blog/one-adversary-two-outcomes-0027-proof/": {
+    "ts": "2026-12-29T08:00:24.269369+00:00",
+    "title": "One Adversary, Two Outcomes: The 0.027% Proof"
+  },
+  "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/": {
+    "ts": "2026-12-29T08:00:24.393304+00:00",
+    "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO"
+  },
+  "https://threatresearch.ext.hp.com/hp-wolf-security-threat-insights-report-june-2026/": {
+    "ts": "2026-12-29T08:00:24.393326+00:00",
+    "title": "HP Wolf Security Threat Insights Report: June 2026"
+  },
+  "https://permiso.io/blog/introducing-the-risk-score-engine": {
+    "ts": "2026-12-29T08:00:24.393331+00:00",
+    "title": "Introducing the Risk Score Engine: identity risk you can quantify"
+  },
+  "https://blog.qualys.com/category/qualys-insights": {
+    "ts": "2026-12-29T08:00:25.512221+00:00",
+    "title": "Why Qualys Scored Highest in All Categories in the 2026 GigaOm Radar for Patch Management"
+  },
+  "https://www.recordedfuture.com/research/prediction-markets-traffer-teams": {
+    "ts": "2026-12-29T08:00:24.607753+00:00",
+    "title": "Prediction Markets Emerge as a New Vertical for Traffer Teams"
+  },
+  "https://www.sophos.com/en-us/blog/ai-used-in-aur0ra-ransomware-testing-and-execution": {
+    "ts": "2026-12-29T08:00:24.709226+00:00",
+    "title": "AI used in Aur0ra ransomware testing and execution"
+  },
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html": {
+    "ts": "2026-12-29T08:00:24.824143+00:00",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
+  },
+  "https://wasteland.me/intel/vast-data-handsome-boy-hacking-club-salesforce-leak#new_tab": {
+    "ts": "2026-12-29T08:00:24.942320+00:00",
+    "title": "Vast Data: Handsome Boy Hacking Club Claims Salesforce Data Leak"
+  },
+  "https://threats.wiz.io/all-incidents/supply-chain-attack-targeting-litellm": {
+    "ts": "2026-12-29T08:00:25.063467+00:00",
+    "title": "Supply Chain Attack Targeting LiteLLM (Campaign)"
+  },
+  "https://www.bitdefender.com/en-us/blog/labs/fake-shops-europe-samsung-world-cup-scams": {
+    "ts": "2026-12-29T08:00:25.063490+00:00",
+    "title": "Fake shops target shoppers across Europe with fake Samsung deals, counterfeit goods and World Cup scams"
+  },
+  "https://www.duskrise.com/2023/10/25/the-duck-is-hiring-in-italy-ducktail-spread-via-compromised-linkedin-profiles/": {
+    "ts": "2026-12-29T08:00:25.176812+00:00",
+    "title": "The Duck is Hiring in Italy: DUCKTAIL Spread via Compromised LinkedIn Profiles"
+  },
+  "https://cybersecuritynews.com/xmlseclibs-php-library-flaw/": {
+    "ts": "2026-12-29T08:00:25.176834+00:00",
+    "title": "Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed XML Documents"
+  },
+  "https://blog.eclecticiq.com/intelligence-center-3.8": {
+    "ts": "2026-12-29T08:00:25.176838+00:00",
+    "title": "EclecticIQ Intelligence Center 3.8: Built for the way security teams are actually working now"
+  },
+  "https://gbhackers.com/cloud-credential-theft/": {
+    "ts": "2026-12-29T08:00:25.291711+00:00",
+    "title": "Hackers Steal Cloud Keys From Exposed Servers to Access and Leak Company Data"
+  },
+  "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/": {
+    "ts": "2026-12-29T08:00:25.412795+00:00",
+    "title": "AI is changing cybersecurity from the codebase to the factory floor"
+  },
+  "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html": {
+    "ts": "2026-12-29T08:00:25.633325+00:00",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One"
+  },
+  "https://threats.wiz.io/all-incidents/threat-actors-targeting-gcp-billing-accounts-for-llm-usage": {
+    "ts": "2026-12-29T08:00:25.747596+00:00",
+    "title": "Threat Actors Targeting GCP Billing Accounts for LLM Usage (Campaign)"
+  },
+  "https://cybersecuritynews.com/citrix-cloud-breach/": {
+    "ts": "2026-12-29T08:00:25.869112+00:00",
+    "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials"
   }
 }
