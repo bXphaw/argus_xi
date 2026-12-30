@@ -1,4 +1,35 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "malware_windows",
+      "title": "Windows and macOS Malware Spreads via Fake \u201cClaude Code\u201d Google Ads",
+      "url": "https://www.bitdefender.com/en-us/blog/labs/fake-claude-code-google-ads-malware"
+    },
+    {
+      "category": "malware_ios",
+      "title": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords",
+      "url": "https://cybersecuritynews.com/hackers-hide-malware-servers-2/"
+    },
+    {
+      "category": "malware_macos",
+      "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
+      "url": "https://gbhackers.com/fake-chrome-updater/"
+    },
+    {
+      "category": "malware_android",
+      "title": "Gone with the WindRelay: A New Malware Combo Behind a Growing Fraud Scheme",
+      "url": "https://www.group-ib.com/blog/windrelay-nfc-spynote-rat-combo-fraud/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Two Students Hack Starlink Dishes Without Physical Access",
+      "url": "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html"
+    }
+  ],
   "last_sent_date": "2026-12-30"
 }
