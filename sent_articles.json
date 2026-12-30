@@ -1,124 +1,4 @@
 {
-  "https://securityaffairs.com/202133/security/u-s-cisa-adds-gitlab-and-cisco-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-31T06:48:08.248904+00:00",
-    "title": "U.S. CISA adds GitLab\u00a0and Cisco\u00a0flaws to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://www.bitdefender.com/en-us/blog/labs/fake-claude-code-google-ads-malware": {
-    "ts": "2026-10-31T06:49:53.621563+00:00",
-    "title": "Windows and macOS Malware Spreads via Fake \u201cClaude Code\u201d Google Ads"
-  },
-  "https://www.bleepingcomputer.com/news/security/drupal-warns-of-critical-commerce-core-flaw-exploited-in-attacks/": {
-    "ts": "2026-10-31T06:49:53.857329+00:00",
-    "title": "Drupal warns of critical Commerce Core flaw exploited in attacks"
-  },
-  "https://www.duskrise.com/2022/11/07/sanctioned-deals-the-irano-russian-connection-under-ankaras-supervision-analysis-of-the-nppd-leak/": {
-    "ts": "2026-10-31T06:49:53.857342+00:00",
-    "title": "Sanctioned deals: the Irano-Russian connection under Ankara\u2019s supervision. Analysis of the NPPD leak"
-  },
-  "https://cybersecuritynews.com/60000-attacks-targeting-wordpress/": {
-    "ts": "2026-10-31T06:49:53.857346+00:00",
-    "title": "Over 60,000 Attacks Target WordPress RCE Vulnerability Within 24 Hours"
-  },
-  "https://www.darktrace.com/blog/when-ai-infrastructure-becomes-part-of-the-attack-surface": {
-    "ts": "2026-10-31T06:49:54.096800+00:00",
-    "title": "When AI Infrastructure Becomes Part of the Attack Surface"
-  },
-  "https://blog.eclecticiq.com/customer-case-study-how-intelligence-center-helps-cti-teams-cut-through-noise-and-act-with-confidence": {
-    "ts": "2026-10-31T06:49:54.333438+00:00",
-    "title": "Customer case study: How Intelligence Center\u2122 helps CTI teams cut through noise and act with confidence"
-  },
-  "https://gbhackers.com/mdaemon-mail-server-flaw/": {
-    "ts": "2026-10-31T06:49:54.569649+00:00",
-    "title": "Russian Hackers Exploit MDaemon Mail Server Flaw to Install Backdoors Without User Interaction"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/recovering-active-adfs-signing-keys-machine-dpapi/": {
-    "ts": "2026-10-31T06:49:54.807293+00:00",
-    "title": "The \u2018Ghost\u2019 in the Database: Recovering Active ADFS Signing Keys via Machine DPAPI"
-  },
-  "https://www.group-ib.com/blog/windrelay-nfc-spynote-rat-combo-fraud/": {
-    "ts": "2026-10-31T06:49:55.052336+00:00",
-    "title": "Gone with the WindRelay: A New Malware Combo Behind a Growing Fraud Scheme"
-  },
-  "https://www.helpnetsecurity.com/2026/10/30/bitdefender-smart-tvs-vulnerabilities-report/": {
-    "ts": "2026-10-31T06:49:55.292369+00:00",
-    "title": "Smart TVs can harbor unpatched security flaws and track what you watch"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/": {
-    "ts": "2026-10-31T06:49:55.537671+00:00",
-    "title": "Inside a malicious Claude Code-branded extension and its persistent SSH backdoor"
-  },
-  "https://permiso.io/blog/introducing-sandyclaw-dynamic-sandbox-ai-agent-skills": {
-    "ts": "2026-10-31T06:49:55.537684+00:00",
-    "title": "Introducing SandyClaw - The First Dynamic Sandbox for AI Agent Skills and Prompts"
-  },
-  "https://www.recordedfuture.com/blog/mines-minds-machines": {
-    "ts": "2026-10-31T06:49:55.537688+00:00",
-    "title": "Mines, Minds, and Machines: The Journey of AI"
-  },
-  "https://www.securityweek.com/bulletproof-host-virtualine-loses-its-domain-to-fbi-seizure/": {
-    "ts": "2026-10-31T06:49:55.537692+00:00",
-    "title": "Bulletproof Host Virtualine Loses Its Domain to FBI Seizure"
-  },
-  "https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html": {
-    "ts": "2026-10-31T06:49:55.772989+00:00",
-    "title": "A Shared ChatGPT Link Could Run Attacker Code in Your Session and Read Private Chats"
-  },
-  "https://www.theregister.com/cyber-crime/2026/10/30/anthropic-that-claude-code-extension-compromise-couldnt-be-us/5306682": {
-    "ts": "2026-10-31T06:49:56.016097+00:00",
-    "title": "Anthropic: That Claude Code extension compromise\u2026 couldn't be us"
-  },
-  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/": {
-    "ts": "2026-10-31T06:49:56.250820+00:00",
-    "title": "This month in security with Tony Anscombe \u2013 October 2026 edition"
-  },
-  "https://www.bleepingcomputer.com/news/security/binance-links-63-billion-crypto-theft-to-compromised-devops-laptop/": {
-    "ts": "2026-10-31T06:49:56.486981+00:00",
-    "title": "Binance links $6.3 billion crypto theft to compromised DevOps laptop"
-  },
-  "https://cybersecuritynews.com/google-launches-gemini-4-carbon/": {
-    "ts": "2026-10-31T06:49:56.724054+00:00",
-    "title": "Google Launches Gemini 4 Carbon With State-Of-The-Art Cybersecurity Capabilities"
-  },
-  "https://gbhackers.com/cisa-gitlab-vulnerability-cve-2026-97229/": {
-    "ts": "2026-10-31T06:49:56.958245+00:00",
-    "title": "CISA Confirms Active Exploitation of GitLab Vulnerability CVE-2026-97229"
-  },
-  "https://securityaffairs.com/202073/hacking/us-probes-suspected-hack-behind-military-base-freezer-failures.html": {
-    "ts": "2026-10-31T06:49:57.192671+00:00",
-    "title": "US Probes Suspected Hack Behind Military Base Freezer Failures"
-  },
-  "https://www.securityweek.com/fresh-wordpress-vulnerability-in-attackers-crosshairs/": {
-    "ts": "2026-10-31T06:49:57.429108+00:00",
-    "title": "Fresh WordPress Vulnerability in Attackers\u2019 Crosshairs"
-  },
-  "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html": {
-    "ts": "2026-10-31T06:49:57.429124+00:00",
-    "title": "Cloudflare Reports 18.2 Million Network-Layer DDoS Attacks in Q3, Up 38%"
-  },
-  "https://www.theregister.com/security/2026/10/29/shortlist-of-age-checks-for-the-uks-under-16-social-media-ban-is-out-some-adults-will-need-verifying/5306282": {
-    "ts": "2026-10-31T06:49:57.429127+00:00",
-    "title": "Shortlist of age checks for the UK's under-16 social media ban is out, 'some' adults will need verifying"
-  },
-  "https://www.bleepingcomputer.com/news/security/polymarket-halts-trading-after-crypto-draining-script-breach-25m-traced/": {
-    "ts": "2026-10-31T06:49:57.666315+00:00",
-    "title": "Polymarket halts trading after crypto-draining script breach, $2.5M traced"
-  },
-  "https://cybersecuritynews.com/teamviewer-security-flaw/": {
-    "ts": "2026-10-31T06:49:57.900871+00:00",
-    "title": "TeamViewer Security Flaw Could Turn Remote Support Sessions Into Computer Takeovers"
-  },
-  "https://gbhackers.com/windows-11-remote-desktop-connection-failures/": {
-    "ts": "2026-10-31T06:49:57.900886+00:00",
-    "title": "Microsoft Releases Emergency Fix for Windows 11 Remote Desktop Connection Failures"
-  },
-  "https://www.securityweek.com/drupal-commerce-core-vulnerability-exploited-against-online-stores/": {
-    "ts": "2026-10-31T06:49:58.137362+00:00",
-    "title": "Drupal Commerce Core Vulnerability Exploited Against Online Stores"
-  },
-  "https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html": {
-    "ts": "2026-10-31T06:49:58.380430+00:00",
-    "title": "WordPress RCE Flaw Draws Nearly 63,000 Attack Attempts in Just 24 Hours"
-  },
   "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html": {
     "ts": "2026-10-31T13:28:44.745975+00:00",
     "title": "Official Claude Code Extension on Cursor Marketplace Trojanized with Persistent SSH Backdoor"
@@ -19670,5 +19550,125 @@
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": {
     "ts": "2026-12-30T03:21:24.963696+00:00",
     "title": "Microsoft Defender fails to block malicious sites on iPhones"
+  },
+  "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/": {
+    "ts": "2026-12-30T11:39:02.696399+00:00",
+    "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": {
+    "ts": "2026-12-30T11:39:12.241575+00:00",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls"
+  },
+  "https://asec.ahnlab.com/en/97441/": {
+    "ts": "2026-12-30T11:41:09.369061+00:00",
+    "title": "Why Even the Highly Secure iPhone Isn\u2019t Completely Safe"
+  },
+  "https://www.bitdefender.com/en-us/blog/labs/windsurf-extension-malware-solana": {
+    "ts": "2026-12-30T11:41:09.483039+00:00",
+    "title": "Windsurf IDE Extension Drops Malware via Solana Blockchain"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/": {
+    "ts": "2026-12-30T11:41:09.483062+00:00",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds"
+  },
+  "https://www.duskrise.com/2022/12/22/an-infostealer-comes-to-town-dissecting-a-highly-evasive-malware-targeting-italy/": {
+    "ts": "2026-12-30T11:41:09.595270+00:00",
+    "title": "An infostealer comes to town:\u00a0Dissecting a highly evasive malware targeting Italy"
+  },
+  "https://www.darktrace.com/blog/hiding-in-plain-sight-uncovering-a-multi-stage-ransomware-attack-through-behavioral-detection": {
+    "ts": "2026-12-30T11:41:09.721479+00:00",
+    "title": "Uncovering a Multi-Stage Ransomware Attack Through Behavioral Detection"
+  },
+  "https://blog.eclecticiq.com/the-escalating-cyber-risk-landscape-in-regional-conflicts-strategic-actions-for-2026": {
+    "ts": "2026-12-30T11:41:09.845609+00:00",
+    "title": "The Escalating Cyber Risk Landscape in Regional Conflicts & Strategic Actions for 2026"
+  },
+  "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/": {
+    "ts": "2026-12-30T11:41:09.947072+00:00",
+    "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal \u20b93.63 Crore"
+  },
+  "https://www.group-ib.com/blog/brazetsu-ai-enhanced-iab-marketplace/": {
+    "ts": "2026-12-30T11:41:10.057283+00:00",
+    "title": "Anatomy of BraZetsu: How Cybercriminals Fuel the Underground Ecosystem"
+  },
+  "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/": {
+    "ts": "2026-12-30T11:41:10.170955+00:00",
+    "title": "Companies gave AI agents power they\u2019re struggling to take back"
+  },
+  "https://permiso.io/blog/why-we-built-identity-runtime-attribution-for-ai-agents": {
+    "ts": "2026-12-30T11:41:10.272778+00:00",
+    "title": "Why We Built Identity Runtime Attribution for AI Agents"
+  },
+  "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html": {
+    "ts": "2026-12-30T11:41:10.382917+00:00",
+    "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos"
+  },
+  "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/": {
+    "ts": "2026-12-30T11:41:10.382959+00:00",
+    "title": "Oscar Health Data Breaches Impact 8.1 Million People"
+  },
+  "https://socradar.io/blog/ansible-galaxy-breach-collections-github-tokens/": {
+    "ts": "2026-12-30T11:41:10.487877+00:00",
+    "title": "Ansible Galaxy Breach Exposed Admin Credentials and GitHub Tokens"
+  },
+  "https://www.security.com/expert-perspectives/523-protection-bulletins-tell-2026-threat-story": {
+    "ts": "2026-12-30T11:41:10.487898+00:00",
+    "title": "523 Protection Bulletins Tell The 2026 Threat Story"
+  },
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html": {
+    "ts": "2026-12-30T11:41:10.591420+00:00",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos"
+  },
+  "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/": {
+    "ts": "2026-12-30T11:41:10.702209+00:00",
+    "title": "What is a data breach? Costs, causes and how to respond"
+  },
+  "https://cybersecuritynews.com/hackers-breach-cybercrime-forum/": {
+    "ts": "2026-12-30T11:41:10.811167+00:00",
+    "title": "Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages"
+  },
+  "https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/": {
+    "ts": "2026-12-30T11:41:10.927138+00:00",
+    "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely"
+  },
+  "https://www.group-ib.com/blog/balonx-sistema-mexico-phaas/": {
+    "ts": "2026-12-30T11:41:11.038959+00:00",
+    "title": "Balonx Sistema: The Face Behind the PhaaS Affecting Mexican Banking"
+  },
+  "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/": {
+    "ts": "2026-12-30T11:41:11.160996+00:00",
+    "title": "Phishers favor free services provided by Google and Cloudflare"
+  },
+  "https://permiso.io/blog/ai-agent-runtime-security": {
+    "ts": "2026-12-30T11:41:11.161017+00:00",
+    "title": "Permiso Brings Identity Runtime Attribution to AI Agents with Discover, Protect, and Defend"
+  },
+  "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html": {
+    "ts": "2026-12-30T11:41:11.161020+00:00",
+    "title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts"
+  },
+  "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/": {
+    "ts": "2026-12-30T11:41:11.280005+00:00",
+    "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December"
+  },
+  "https://socradar.io/blog/sonicwall-sma-1000-cve-2026-152654-exploited/": {
+    "ts": "2026-12-30T11:41:11.383294+00:00",
+    "title": "CVE-2026-152654: SonicWall SMA 1000 Flaw Exploited for Auth Bypass"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": {
+    "ts": "2026-12-30T11:41:11.508620+00:00",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/": {
+    "ts": "2026-12-30T11:41:11.633969+00:00",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks"
+  },
+  "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/": {
+    "ts": "2026-12-30T11:41:11.734542+00:00",
+    "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices"
+  },
+  "https://gbhackers.com/critical-laravel-livewire-vulnerability/": {
+    "ts": "2026-12-30T11:41:11.851220+00:00",
+    "title": "Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution"
   }
 }
