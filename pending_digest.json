@@ -49,6 +49,36 @@
       "category": "threat_actor",
       "title": "Tortoiseshell: New Toolset and Operational Infrastructure Exposed",
       "url": "https://www.group-ib.com/blog/tortoiseshell-apt-toolset-infrastructure/"
+    },
+    {
+      "category": "new_technique",
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+    },
+    {
+      "category": "malware_android",
+      "title": "Balonx Sistema: El Rostro Detr\u00e1s del PhaaS que Impacta la Banca Mexicana",
+      "url": "https://www.group-ib.com/blog/balonx-sistema-mexico-phaas-es/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
+    {
+      "category": "new_technique",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
     }
   ],
   "last_sent_date": "2026-12-29"

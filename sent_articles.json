@@ -1,124 +1,4 @@
 {
-  "https://www.bitdefender.com/en-us/blog/labs/windsurf-extension-malware-solana": {
-    "ts": "2026-10-31T00:37:35.756116+00:00",
-    "title": "Windsurf IDE Extension Drops Malware via Solana Blockchain"
-  },
-  "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/": {
-    "ts": "2026-10-31T00:37:35.756138+00:00",
-    "title": "Critical Linux kernel flaw allows remote root attacks on MPTCP servers"
-  },
-  "https://www.duskrise.com/2022/12/22/an-infostealer-comes-to-town-dissecting-a-highly-evasive-malware-targeting-italy/": {
-    "ts": "2026-10-31T00:37:35.988720+00:00",
-    "title": "An infostealer comes to town:\u00a0Dissecting a highly evasive malware targeting Italy"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-agent-graph-shows-how-agents-act-on-endpoint/": {
-    "ts": "2026-10-31T00:37:35.988741+00:00",
-    "title": "CrowdStrike Agent Graph Shows How Agents Act on the Endpoint"
-  },
-  "https://cybersecuritynews.com/fake-polymarket-platforms/": {
-    "ts": "2026-10-31T00:37:36.216724+00:00",
-    "title": "Hackers Build Fake Polymarket Platforms That Rig Trades and Block Cryptocurrency Withdrawals"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor": {
-    "ts": "2026-10-31T00:37:36.458454+00:00",
-    "title": "Devs Hit by Trojanized Claude Code Extension for Cursor"
-  },
-  "https://www.darktrace.com/blog/hiding-in-plain-sight-uncovering-a-multi-stage-ransomware-attack-through-behavioral-detection": {
-    "ts": "2026-10-31T00:37:36.691363+00:00",
-    "title": "Uncovering a Multi-Stage Ransomware Attack Through Behavioral Detection"
-  },
-  "https://blog.eclecticiq.com/the-escalating-cyber-risk-landscape-in-regional-conflicts-strategic-actions-for-2026": {
-    "ts": "2026-10-31T00:37:36.921716+00:00",
-    "title": "The Escalating Cyber Risk Landscape in Regional Conflicts & Strategic Actions for 2026"
-  },
-  "https://gbhackers.com/aur0ra-ransomware-ai-attacks/": {
-    "ts": "2026-10-31T00:37:37.154920+00:00",
-    "title": "Hackers Use Cursor and Claude AI to Automate Attacks in Aur0ra Ransomware Operations"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/exposed-cloud-functions-harden/": {
-    "ts": "2026-10-31T00:37:37.387837+00:00",
-    "title": "The Risk of Exposed Cloud Functions and How to Harden"
-  },
-  "https://www.group-ib.com/blog/brazetsu-ai-enhanced-iab-marketplace/": {
-    "ts": "2026-10-31T00:37:37.628309+00:00",
-    "title": "Anatomy of BraZetsu: How Cybercriminals Fuel the Underground Ecosystem"
-  },
-  "https://www.helpnetsecurity.com/2026/10/30/stellar-cyber-integrated-security-operations-center/": {
-    "ts": "2026-10-31T00:37:37.628328+00:00",
-    "title": "What exactly is ISOC? And what does it mean for you?"
-  },
-  "https://www.infoblox.com/blog/threat-intelligence/hot-take-operation-endgame-vs-socgholish/": {
-    "ts": "2026-10-31T00:37:37.861729+00:00",
-    "title": "Hot Take: Operation Endgame VS SocGholish"
-  },
-  "https://www.malwarebytes.com/blog/data-breaches/2026/10/hackers-steal-and-publish-data-on-41000-homeland-security-workers": {
-    "ts": "2026-10-31T00:37:37.861747+00:00",
-    "title": "Hackers steal and publish data on 41,000 Homeland Security workers"
-  },
-  "https://www.morphisec.com/blog/revstealer-silence-is-its-greatest-weapon/": {
-    "ts": "2026-10-31T00:37:38.097664+00:00",
-    "title": "RevStealer Is Built to Be Silent"
-  },
-  "https://permiso.io/blog/why-we-built-identity-runtime-attribution-for-ai-agents": {
-    "ts": "2026-10-31T00:37:38.339819+00:00",
-    "title": "Why We Built Identity Runtime Attribution for AI Agents"
-  },
-  "https://www.recordedfuture.com/blog/copycop-targets-ai-investment": {
-    "ts": "2026-10-31T00:37:38.570921+00:00",
-    "title": "CopyCop Targets AI Investment in Armenia"
-  },
-  "https://securityaffairs.com/202149/malware/yoba-malware-hides-a-crypto-miner-behind-legitimate-openai-and-anthropic-binaries.html": {
-    "ts": "2026-10-31T00:37:38.809810+00:00",
-    "title": "Yoba Malware Hides a Crypto Miner Behind Legitimate OpenAI and Anthropic Binaries"
-  },
-  "https://www.securityweek.com/passkeys-are-better-than-passwords-but-they-are-not-enough/": {
-    "ts": "2026-10-31T00:37:39.044526+00:00",
-    "title": "Passkeys Are Better Than Passwords. But They Are Not Enough."
-  },
-  "https://www.silentpush.com/blog/north-korea-crypto-heists-open-internet/?utm_source=rss&utm_medium=rss&utm_campaign=north-korea-crypto-heists-open-internet": {
-    "ts": "2026-10-31T00:37:39.281645+00:00",
-    "title": "North Korea\u2019s Crypto Heists Start on the Open Internet"
-  },
-  "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html": {
-    "ts": "2026-10-31T00:37:39.507152+00:00",
-    "title": "TeamViewer Flaw Lets Remote Computers Attack Users Who Connect to Control Them"
-  },
-  "https://www.theregister.com/security/2026/10/30/gm-cracks-the-petty-cash-box-for-multistate-driver-tracking-settlement/5306721": {
-    "ts": "2026-10-31T00:37:39.507171+00:00",
-    "title": "GM cracks the petty cash box for multistate driver tracking settlement"
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-finally-fixes-vpn-issues-caused-by-september-updates/": {
-    "ts": "2026-10-31T00:37:39.507176+00:00",
-    "title": "Microsoft finally fixes VPN issues caused by September updates"
-  },
-  "https://cybersecuritynews.com/critical-drupal-commerce-vulnerability/": {
-    "ts": "2026-10-31T00:37:39.735960+00:00",
-    "title": "Critical Drupal Commerce Vulnerability Could Let Hackers Buy Products for Just $0.01"
-  },
-  "https://www.darkreading.com/cybersecurity-operations/behind-the-scenes-how-operation-blackout-went-down": {
-    "ts": "2026-10-31T00:37:39.735983+00:00",
-    "title": "Behind the Scenes of How Operation Blackout Went Down"
-  },
-  "https://gbhackers.com/trezor-warns-of-suspected-spy-implant/": {
-    "ts": "2026-10-31T00:37:39.964928+00:00",
-    "title": "Trezor Warns of Suspected Spy Implant That Could Steal Crypto Wallet Recovery Phrases"
-  },
-  "https://www.helpnetsecurity.com/2026/10/30/akamai-fake-account-abuse-report/": {
-    "ts": "2026-10-31T00:37:40.203489+00:00",
-    "title": "Scammers rebuild fake shopping sites within hours of a takedown"
-  },
-  "https://www.morphisec.com/blog/how-to-prevent-fileless-malware-attacks-a-practical-guide-for-security-teams/": {
-    "ts": "2026-10-31T00:37:40.437518+00:00",
-    "title": "How to Prevent Fileless Malware Attacks: A Practical Guide for Security Teams"
-  },
-  "https://permiso.io/blog/ai-agent-runtime-security": {
-    "ts": "2026-10-31T00:37:40.666504+00:00",
-    "title": "Permiso Brings Identity Runtime Attribution to AI Agents with Discover, Protect, and Defend"
-  },
-  "https://www.recordedfuture.com/research/malware-crypting-services-threat-actors": {
-    "ts": "2026-10-31T00:37:40.904791+00:00",
-    "title": "Malware Crypting Services and the Threat Actors Who Sell Them"
-  },
   "https://securityaffairs.com/202133/security/u-s-cisa-adds-gitlab-and-cisco-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
     "ts": "2026-10-31T06:48:08.248904+00:00",
     "title": "U.S. CISA adds GitLab\u00a0and Cisco\u00a0flaws to its Known Exploited Vulnerabilities catalog"
@@ -19670,5 +19550,125 @@
   "https://www.group-ib.com/blog/tortoiseshell-apt-toolset-infrastructure/": {
     "ts": "2026-12-29T22:39:20.601686+00:00",
     "title": "Tortoiseshell: New Toolset and Operational Infrastructure Exposed"
+  },
+  "https://www.bitdefender.com/en-us/blog/labs/operation-road-trap": {
+    "ts": "2026-12-30T03:21:21.329729+00:00",
+    "title": "Operation Road Trap: Fake toll and parking texts are spreading worldwide"
+  },
+  "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": {
+    "ts": "2026-12-30T03:21:21.329753+00:00",
+    "title": "Wyoming declares state of emergency after flood of cyberattacks"
+  },
+  "https://www.duskrise.com/2023/05/02/cluster25-has-become-partner-of-dns0-project/": {
+    "ts": "2026-12-30T03:21:21.329758+00:00",
+    "title": "Cluster25 has become partner of DNS0 Project"
+  },
+  "https://cybersecuritynews.com/linux-glibc-privilege-escalation/": {
+    "ts": "2026-12-30T03:21:21.581467+00:00",
+    "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac": {
+    "ts": "2026-12-30T03:21:21.581490+00:00",
+    "title": "Why One-Size-Fits-All AI Governance Fails in APAC"
+  },
+  "https://www.darktrace.com/blog/when-guardrails-break-why-securing-ai-requires-behavioral-detection-and-autonomous-containment": {
+    "ts": "2026-12-30T03:21:21.581495+00:00",
+    "title": "When Guardrails Break: Why Securing AI Requires Behavioral Detection and Autonomous Containment"
+  },
+  "https://blog.eclecticiq.com/why-doctrine-is-becoming-a-technology-requirement-for-modern-defense-intelligence": {
+    "ts": "2026-12-30T03:21:21.581498+00:00",
+    "title": "Why doctrine is becoming a technology requirement for modern defense intelligence"
+  },
+  "https://gbhackers.com/growi-security-flaw/": {
+    "ts": "2026-12-30T03:21:21.581501+00:00",
+    "title": "GROWI Flaw Lets Suspended Users Regain Access to Private Company Pages Without Approval"
+  },
+  "https://www.group-ib.com/blog/balonx-sistema-mexico-phaas-es/": {
+    "ts": "2026-12-30T03:21:21.806431+00:00",
+    "title": "Balonx Sistema: El Rostro Detr\u00e1s del PhaaS que Impacta la Banca Mexicana"
+  },
+  "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/": {
+    "ts": "2026-12-30T03:21:21.806453+00:00",
+    "title": "Most public safety workers worry about colleagues snooping in sensitive records"
+  },
+  "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/": {
+    "ts": "2026-12-30T03:21:22.031176+00:00",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com"
+  },
+  "https://moonlock.com/iranian-hackers-new-mac-malware": {
+    "ts": "2026-12-30T03:21:22.257001+00:00",
+    "title": "Iranian hackers are spreading a new Mac backdoor via fake news sites"
+  },
+  "https://www.morphisec.com/blog/trusted-tool-malicious-build-what-the-trojanized-claude-code-extension-means-for-developer-endpoints/": {
+    "ts": "2026-12-30T03:21:22.488109+00:00",
+    "title": "Trusted Tool, Malicious Build: What the Trojanized Claude Code Extension Means for Developer Endpoints"
+  },
+  "https://permiso.io/blog/best-itdr-platform-hacker-news-cybersecurity-stars-2026": {
+    "ts": "2026-12-30T03:21:22.717154+00:00",
+    "title": "Permiso Wins Best Identity Threat Detection and Response (ITDR) Platform at the 2026 Cybersecurity Stars Awards"
+  },
+  "https://rewterz.com/threat-advisory/ai-driven-storm-3429-campaign-exploits-ivanti-application-credentials": {
+    "ts": "2026-12-30T03:21:22.940032+00:00",
+    "title": "AI-Driven Storm-3429 Campaign Exploits Ivanti Application Credentials"
+  },
+  "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html": {
+    "ts": "2026-12-30T03:21:22.940054+00:00",
+    "title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access"
+  },
+  "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/": {
+    "ts": "2026-12-30T03:21:23.170518+00:00",
+    "title": "Red Hat Investigating Ansible Galaxy Hack"
+  },
+  "https://socradar.io/blog/2026-cyberattacks-on-banks/": {
+    "ts": "2026-12-30T03:21:23.170540+00:00",
+    "title": "Recent Cyberattacks on Banks: What 232 Incidents Say About 2027"
+  },
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html": {
+    "ts": "2026-12-30T03:21:23.393352+00:00",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+  },
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
+    "ts": "2026-12-30T03:21:23.617098+00:00",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach"
+  },
+  "https://cybersecuritynews.com/citrix-xenmobile-flaw/": {
+    "ts": "2026-12-30T03:21:23.839920+00:00",
+    "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login"
+  },
+  "https://gbhackers.com/hacker-breaches-google-gemini-to-steal-two-gemini-4-ai-model-codes/": {
+    "ts": "2026-12-30T03:21:24.062896+00:00",
+    "title": "Hacker Breaches Google Gemini to Steal Two Gemini 4 AI Model Codes"
+  },
+  "https://www.group-ib.com/blog/one-adversary-fraud-network/": {
+    "ts": "2026-12-30T03:21:24.285135+00:00",
+    "title": "One Adversary: Fraud Is a Network, Not a Payment"
+  },
+  "https://permiso.io/blog/chatgpt-markdown-rendering-vulnerability": {
+    "ts": "2026-12-30T03:21:24.516706+00:00",
+    "title": "ChatGPhish: The Page Is the Payload"
+  },
+  "https://rewterz.com/threat-advisory/ghostbroker-and-darkswordbroker-malware-target-android-and-ios-devices-active-iocs": {
+    "ts": "2026-12-30T03:21:24.739242+00:00",
+    "title": "GhostBroker and DarkSwordBroker Malware Target Android and iOS Devices \u2013 Active IOCs"
+  },
+  "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html": {
+    "ts": "2026-12-30T03:21:24.739263+00:00",
+    "title": "Vim Flaw Allows Command Execution When Opening Text Files"
+  },
+  "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/": {
+    "ts": "2026-12-30T03:21:24.739267+00:00",
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability"
+  },
+  "https://socradar.io/blog/citrix-endpoint-management-cloud-breach/": {
+    "ts": "2026-12-30T03:21:24.739271+00:00",
+    "title": "Citrix Endpoint Management Cloud Breach Exposes Customer Secrets"
+  },
+  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": {
+    "ts": "2026-12-30T03:21:24.963675+00:00",
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": {
+    "ts": "2026-12-30T03:21:24.963696+00:00",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones"
   }
 }
