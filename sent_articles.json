@@ -1,40 +1,4 @@
 {
-  "https://securityaffairs.com/202175/security/u-s-cisa-adds-ivanti-connect-secure-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
-    "ts": "2026-10-31T22:21:32.812957+00:00",
-    "title": "U.S. CISA adds Ivanti Connect Secure\u00a0flaws to its Known Exploited Vulnerabilities catalog"
-  },
-  "https://www.bitdefender.com/en-us/blog/labs/android-trojan-campaign-hugging-face-hosting-rat-payload": {
-    "ts": "2026-10-31T22:22:12.521985+00:00",
-    "title": "Android Trojan Campaign Uses Hugging Face Hosting for RAT Payload Delivery"
-  },
-  "https://www.darktrace.com/blog/shadow-ai-detection-the-first-step-toward-securing-ai": {
-    "ts": "2026-10-31T22:22:12.522006+00:00",
-    "title": "Shadow AI Detection: The First Step Toward Securing AI"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/stockstay-turla-intelligence-gathering/": {
-    "ts": "2026-10-31T22:22:12.625370+00:00",
-    "title": "STOCKSTAY Another Day: The Latest Addition to Turla\u2019s Intelligence Gathering Apparatus"
-  },
-  "https://www.group-ib.com/blog/xmrig-covert-linux-pam-abuse/": {
-    "ts": "2026-10-31T22:22:12.728117+00:00",
-    "title": "XMRig Covert Ops: The Cryptomining Campaign That Abuses Trusted Access and Deploys Forensic Smokescreens"
-  },
-  "https://www.recordedfuture.com/blog/agentic-soc-real-defense": {
-    "ts": "2026-10-31T22:22:12.728138+00:00",
-    "title": "The Agentic SOC \u2013 From AI Theater to Real Defense"
-  },
-  "https://www.sentinelone.com/labs/frontier-models-tackle-autonomous-long-horizon-malware-analysis/": {
-    "ts": "2026-10-31T22:22:12.844348+00:00",
-    "title": "Sol Searching | Can Frontier Models Tackle Autonomous Long-Horizon Malware Analysis?"
-  },
-  "https://thedfirreport.com/2026/05/11/flash-alert-etherrat-and-tuktuk-c2-end-in-the-gentleman-ransomware/": {
-    "ts": "2026-10-31T22:22:12.944796+00:00",
-    "title": "Flash Alert: EtherRat and TukTuk C2 End in The Gentleman Ransomware"
-  },
-  "https://threatmon.io/the-difference-between-watching-and-running-the-hidden-risk-of-free-software-and-games-in-p2p-shares/": {
-    "ts": "2026-10-31T22:22:13.062235+00:00",
-    "title": "The Difference Between Watching and Running: The Hidden Risk of Free Software and Games in P2P Shares"
-  },
   "https://www.bitdefender.com/en-us/blog/labs/fake-leonardo-dicaprio-movie-torrent-agent-tesla-powershell": {
     "ts": "2026-11-01T02:00:27.374009+00:00",
     "title": "Fake Leonardo DiCaprio Movie Torrent Drops Agent Tesla Through Layered PowerShell Chain"
@@ -19558,5 +19522,125 @@
   "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html": {
     "ts": "2026-12-30T19:15:54.428906+00:00",
     "title": "Two Students Hack Starlink Dishes Without Physical Access"
+  },
+  "https://cybersecuritynews.com/laravel-livewire-vulnerability/": {
+    "ts": "2026-12-31T00:56:36.904437+00:00",
+    "title": "Critical Laravel Livewire Vulnerability Allows Unauthenticated Remote Code Execution"
+  },
+  "https://www.bitdefender.com/en-us/blog/labs/global-investment-scam-network-using-meta-ads": {
+    "ts": "2026-12-31T00:58:49.493953+00:00",
+    "title": "Global Scam Machines: Inside a Meta-Powered Investment Fraud Ecosystem Spanning 25 Countries"
+  },
+  "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": {
+    "ts": "2026-12-31T00:58:49.524921+00:00",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
+  },
+  "https://www.duskrise.com/2022/09/23/in-the-footsteps-of-the-fancy-bear-powerpoint-mouse-over-event-abused-to-deliver-graphite-implants/": {
+    "ts": "2026-12-31T00:58:49.559704+00:00",
+    "title": "In the footsteps of the Fancy Bear: PowerPoint\u00a0mouse-over event abused to deliver Graphite implants"
+  },
+  "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/": {
+    "ts": "2026-12-31T00:58:49.591966+00:00",
+    "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform"
+  },
+  "https://cybersecuritynews.com/cacti-zero-day-vulnerability/": {
+    "ts": "2026-12-31T00:58:49.623577+00:00",
+    "title": "Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password"
+  },
+  "https://www.darktrace.com/blog/cybersecurity-for-the-sports-sector-the-threats-facing-a-digitized-industry-in-2026": {
+    "ts": "2026-12-31T00:58:49.623592+00:00",
+    "title": "Cybersecurity for the Sports Sector: The Threats Facing a Digitized Industry in 2026"
+  },
+  "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/": {
+    "ts": "2026-12-31T00:58:49.656693+00:00",
+    "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/": {
+    "ts": "2026-12-31T00:58:49.691896+00:00",
+    "title": "Financially Motivated Threat Actor BREEZE COMET Targets Brazil"
+  },
+  "https://www.group-ib.com/blog/scalable-bridges-ciaops-library/": {
+    "ts": "2026-12-31T00:58:49.691911+00:00",
+    "title": "Building Scalable Bridges Between Systems Using The Latest Release of Our Ciaops Library"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/": {
+    "ts": "2026-12-31T00:58:49.738438+00:00",
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks"
+  },
+  "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/": {
+    "ts": "2026-12-31T00:58:49.771657+00:00",
+    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails"
+  },
+  "https://permiso.io/blog/permiso-wins-2026-sc-award-best-threat-detection-technology": {
+    "ts": "2026-12-31T00:58:49.803168+00:00",
+    "title": "Permiso Security Wins 2026 SC Award for Best Threat Detection Technology"
+  },
+  "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-31T00:58:49.837050+00:00",
+    "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/": {
+    "ts": "2026-12-31T00:58:49.871188+00:00",
+    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People"
+  },
+  "https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/": {
+    "ts": "2026-12-31T00:58:49.907333+00:00",
+    "title": "From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira"
+  },
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html": {
+    "ts": "2026-12-31T00:58:49.941666+00:00",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions"
+  },
+  "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/": {
+    "ts": "2026-12-31T00:58:49.941681+00:00",
+    "title": "Webinar: Why protecting passwords is no longer enough"
+  },
+  "https://www.duskrise.com/2022/09/15/erbium-infostealer-enters-the-scene-characteristics-and-origins/": {
+    "ts": "2026-12-31T00:58:49.984908+00:00",
+    "title": "Erbium InfoStealer Enters the Scene:\u00a0Characteristics and Origins"
+  },
+  "https://cybersecuritynews.com/ios-27-defender-phishing-blocks/": {
+    "ts": "2026-12-31T00:58:49.984924+00:00",
+    "title": "Microsoft Warns iOS 27 iPhones Can Open Phishing Sites Despite Defender Blocks"
+  },
+  "https://www.darktrace.com/blog/protecting-global-stadiums-and-events-with-self-learning-ai": {
+    "ts": "2026-12-31T00:58:49.984928+00:00",
+    "title": "Protecting Stadiums & Events with AI"
+  },
+  "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/": {
+    "ts": "2026-12-31T00:58:50.024139+00:00",
+    "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection"
+  },
+  "https://www.group-ib.com/blog/moment-nobody-sees/": {
+    "ts": "2026-12-31T00:58:50.056173+00:00",
+    "title": "One Adversary: The Moment Nobody Sees"
+  },
+  "https://permiso.io/blog/copilot-prompt-injection-ai-email-phishing": {
+    "ts": "2026-12-31T00:58:50.093140+00:00",
+    "title": "CO-PILOT, DISENGAGE AUTOPHISH: The New Phishing Surface Hiding Inside AI Email Summaries"
+  },
+  "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/": {
+    "ts": "2026-12-31T00:58:50.125356+00:00",
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
+  },
+  "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": {
+    "ts": "2026-12-31T00:58:50.160294+00:00",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials"
+  },
+  "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/": {
+    "ts": "2026-12-31T00:58:50.160308+00:00",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros"
+  },
+  "https://www.darktrace.com/blog/a-new-security-challenge-the-curious-case-of-prompt-language-analysis": {
+    "ts": "2026-12-31T00:58:50.160313+00:00",
+    "title": "The Curious Case of Prompt Language Analysis"
+  },
+  "https://gbhackers.com/malicious-browser-extensions-3/": {
+    "ts": "2026-12-31T00:58:50.196957+00:00",
+    "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs"
+  },
+  "https://www.group-ib.com/blog/mssp-fraud-as-a-service/": {
+    "ts": "2026-12-31T00:58:50.196972+00:00",
+    "title": "MSSPs: Your SOC Already Detects Fraud. Missed Opportunity Is Selling It As a Service."
   }
 }

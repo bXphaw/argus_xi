@@ -29,6 +29,36 @@
       "category": "new_technique",
       "title": "Two Students Hack Starlink Dishes Without Physical Access",
       "url": "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html"
+    },
+    {
+      "category": "new_technique",
+      "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
+      "url": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Financially Motivated Threat Actor BREEZE COMET Targets Brazil",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/"
+    },
+    {
+      "category": "new_technique",
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+    },
+    {
+      "category": "malware_macos",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Erbium InfoStealer Enters the Scene:\u00a0Characteristics and Origins",
+      "url": "https://www.duskrise.com/2022/09/15/erbium-infostealer-enters-the-scene-characteristics-and-origins/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
+      "url": "https://gbhackers.com/malicious-browser-extensions-3/"
     }
   ],
   "last_sent_date": "2026-12-30"
