@@ -1,144 +1,4 @@
 {
-  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-august-2026/": {
-    "ts": "2026-11-01T16:40:30.773973+00:00",
-    "title": "This month in security with Tony Anscombe \u2013 August 2026 edition"
-  },
-  "https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/": {
-    "ts": "2026-11-01T16:41:51.752900+00:00",
-    "title": "Alpine Linux rebuilds GitLab after attempted RCE attack"
-  },
-  "https://www.darktrace.com/blog/state-of-ai-cybersecurity-2026-77-of-security-stacks-include-ai-but-trust-is-lagging": {
-    "ts": "2026-11-01T16:41:51.752922+00:00",
-    "title": "77% of security stacks include AI, but trust is lagging"
-  },
-  "https://gbhackers.com/best-cyber-range-tools-for-security-teams/": {
-    "ts": "2026-11-01T16:41:51.752926+00:00",
-    "title": "The 5 Best Cyber Range Tools for Security Teams in 2026"
-  },
-  "https://www.group-ib.com/blog/jadeprox-china-nexus-triback-loader/": {
-    "ts": "2026-11-01T16:41:51.865856+00:00",
-    "title": "JadeProx: Tracing a China-nexus Operation Through an OPSEC Mistake"
-  },
-  "https://www.morphisec.com/blog/from-business-emails-to-xloader-an-order-lure-that-led-to-in-memory-injection/": {
-    "ts": "2026-11-01T16:41:51.975583+00:00",
-    "title": "From Business Emails to XLoader: An Order Lure That Led to In-Memory Injection"
-  },
-  "https://www.recordedfuture.com/research/iran-violent-extremism-landscape": {
-    "ts": "2026-11-01T16:41:52.099031+00:00",
-    "title": "Iran War\u2019s Secondary Effects Shape 2026 US Violent Extremism"
-  },
-  "https://securityaffairs.com/202200/breaking-news/security-affairs-newsletter-round-602-by-pierluigi-paganini-international-edition.html": {
-    "ts": "2026-11-01T16:41:52.217500+00:00",
-    "title": "Security Affairs newsletter Round 602 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION"
-  },
-  "https://www.securityweek.com/northstar-security-exits-stealth-with-7m-to-expose-toxic-risk-combinations/": {
-    "ts": "2026-11-01T16:41:52.319946+00:00",
-    "title": "Northstar Security Exits Stealth With $7M to Expose Toxic Risk Combinations"
-  },
-  "https://www.sentinelone.com/labs/context-engineering-compaction-agent-memory-for-automated-malware-analysis/": {
-    "ts": "2026-11-01T16:41:52.432740+00:00",
-    "title": "Context Engineering | Compaction & Agent Memory for Automated Malware Analysis"
-  },
-  "https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/": {
-    "ts": "2026-11-01T16:41:52.538668+00:00",
-    "title": "Cat\u2019s Got Your Files: Lynx Ransomware"
-  },
-  "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html": {
-    "ts": "2026-11-01T16:41:52.538689+00:00",
-    "title": "CVSS 10.0 LXD, MicroCloud Flaw Lets Attackers Impersonate Trusted Clients Without a Private Key"
-  },
-  "https://threatmon.io/binance-lost-6-3-billion-without-losing-a-key/": {
-    "ts": "2026-11-01T16:41:52.656516+00:00",
-    "title": "Binance Lost $6.3 Billion Without Losing a Key"
-  },
-  "https://www.volexity.com/blog/2026/07/17/proxying-to-compromise-sonicwall-secure-mobile-access-0-day-exploitation/": {
-    "ts": "2026-11-01T16:41:52.764293+00:00",
-    "title": "Proxying to Compromise: SonicWall Secure Mobile Access 0-day Exploitation"
-  },
-  "https://threats.wiz.io/all-incidents/payroll-pirates-phishing-campaign-targets-microsoft-365-financial-workflows": {
-    "ts": "2026-11-01T16:41:52.867550+00:00",
-    "title": "Payroll Pirates Phishing Campaign Targets Microsoft 365 Financial Workflows (Campaign)"
-  },
-  "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-its-doubling-pro-usage-limits-and-bringing-work-features-to-chat/": {
-    "ts": "2026-11-01T16:41:52.867573+00:00",
-    "title": "OpenAI says it's doubling Pro usage limits and bringing Work features to Chat"
-  },
-  "https://www.darktrace.com/blog/chinese-apt-campaign-targets-entities-with-updated-fdmtp-backdoor": {
-    "ts": "2026-11-01T16:41:52.963967+00:00",
-    "title": "Chinese APT Campaign Targets Entities with Updated FDMTP Backdoor"
-  },
-  "https://www.group-ib.com/blog/threat-intelligence-connected-layer/": {
-    "ts": "2026-11-01T16:41:53.077379+00:00",
-    "title": "Risks, Vulnerabilities And Response: Threat Intelligence is Quietly Becoming The Connected Layer in Security"
-  },
-  "https://www.recordedfuture.com/blog/ai-generated-extortion": {
-    "ts": "2026-11-01T16:41:53.187102+00:00",
-    "title": "Dealing with AI-Generated Extortion"
-  },
-  "https://securityaffairs.com/202184/security/sms-of-death-android-under-attack-an-invisible-sms-can-block-calls-and-emergency-services.html": {
-    "ts": "2026-11-01T16:41:53.299893+00:00",
-    "title": "SMS of Death: Android under attack, an invisible SMS can block calls and emergency services"
-  },
-  "https://www.sentinelone.com/labs/macos-gaslight-rust-backdoor-turns-prompt-injection-on-the-analyst-not-the-sandbox/": {
-    "ts": "2026-11-01T16:41:53.407746+00:00",
-    "title": "macOS.Gaslight | Rust Backdoor Turns Prompt Injection on the Analyst, Not the Sandbox"
-  },
-  "https://thedfirreport.com/2025/09/29/from-a-single-click-how-lunar-spider-enabled-a-near-two-month-intrusion/": {
-    "ts": "2026-11-01T16:41:53.519751+00:00",
-    "title": "From a Single Click: How Lunar Spider Enabled a Near Two-Month Intrusion"
-  },
-  "https://securityaffairs.com/202209/malware/security-affairs-malware-newsletter-round-121.html": {
-    "ts": "2026-11-01T21:01:28.319254+00:00",
-    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 121"
-  },
-  "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/": {
-    "ts": "2026-11-01T21:02:05.986270+00:00",
-    "title": "FBI links $6.3 billion Binance crypto heist to North Korean hackers"
-  },
-  "https://www.darktrace.com/blog/why-behavioral-ai-is-the-answer-to-mythos": {
-    "ts": "2026-11-01T21:02:05.986286+00:00",
-    "title": "Why behavioral AI is the answer to Mythos"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/": {
-    "ts": "2026-11-01T21:02:06.023048+00:00",
-    "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks"
-  },
-  "https://www.group-ib.com/blog/hollowgraph-microsoft-365/": {
-    "ts": "2026-11-01T21:02:06.055550+00:00",
-    "title": "HOLLOWGRAPH: Turning Microsoft 365 Calendars into Covert Command-and-Control Channels"
-  },
-  "https://www.morphisec.com/blog/theres-no-patch-for-a-stolen-password-what-fortibleed-teaches-us-about-the-limits-of-detection/": {
-    "ts": "2026-11-01T21:02:06.055566+00:00",
-    "title": "There\u2019s No Patch for a Stolen Password: What FortiBleed Teaches Us About the Limits of Detection"
-  },
-  "https://www.recordedfuture.com/blog/ransomware-is-the-scoreboard": {
-    "ts": "2026-11-01T21:02:06.086795+00:00",
-    "title": "Ransomware is the Scoreboard"
-  },
-  "https://securityaffairs.com/202221/apt/fbi-blames-north-korea-for-6-billion-binance-crypto-theft.html": {
-    "ts": "2026-11-01T21:02:06.118770+00:00",
-    "title": "FBI Blames North Korea for $6 Billion Binance Crypto Theft"
-  },
-  "https://www.sentinelone.com/labs/labscon25-replay-keynote-steps-to-an-ecology-of-cyber/": {
-    "ts": "2026-11-01T21:02:06.150227+00:00",
-    "title": "LABScon25 Replay | Keynote: Steps to an Ecology of Cyber"
-  },
-  "https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/": {
-    "ts": "2026-11-01T21:02:06.186841+00:00",
-    "title": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs"
-  },
-  "https://www.volexity.com/blog/2026/06/04/verdantbamboo-just-another-brickstorm-in-the-firewall/": {
-    "ts": "2026-11-01T21:02:06.223112+00:00",
-    "title": "VerdantBamboo: Just Another BRICKSTORM in the Firewall"
-  },
-  "https://www.welivesecurity.com/en/privacy/ai-powered-osint-why-everyone-viable-target-fraud/": {
-    "ts": "2026-11-01T21:02:06.223123+00:00",
-    "title": "AI-driven OSINT in the wrong hands \u2013 and why everyone could be a target for fraud"
-  },
-  "https://securityaffairs.com/202216/ai/security-affairs-ai-cybersecurity-newsletter-round-6.html": {
-    "ts": "2026-11-01T21:02:06.223127+00:00",
-    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 6"
-  },
   "https://thedfirreport.com/2025/08/05/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-2/": {
     "ts": "2026-11-02T01:22:10.712293+00:00",
     "title": "Flash Alert: From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira"
@@ -19810,5 +19670,113 @@
   "https://gbhackers.com/disnyloggerr-access-sale/": {
     "ts": "2026-12-31T16:09:01.207263+00:00",
     "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions"
+  },
+  "https://asec.ahnlab.com/en/97498/": {
+    "ts": "2026-12-31T22:33:44.694435+00:00",
+    "title": "Attack Traces Left by NemesIIS on IIS Servers: 7,366 web shells, Up to a 31-fold Increase in Suspicious w3wp.exe Executions"
+  },
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": {
+    "ts": "2026-12-31T22:33:44.694458+00:00",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks"
+  },
+  "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/": {
+    "ts": "2026-12-31T22:33:44.694463+00:00",
+    "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach"
+  },
+  "https://www.darktrace.com/blog/how-multi-layered-ai-works-in-darktrace-email": {
+    "ts": "2026-12-31T22:33:44.694466+00:00",
+    "title": "How Multi-Layered AI Detects Email Threats | Darktrace / EMAIL"
+  },
+  "https://www.forescout.com/blog/after-nsas-december-30-pqc-update-choose-vendors-that-help-you-avoid-delays/": {
+    "ts": "2026-12-31T22:33:44.694468+00:00",
+    "title": "After NSA\u2019s December 30 PQC Update: Choose Vendors That Help You Avoid Delays"
+  },
+  "https://gbhackers.com/google-to-upgrade-android-network-security/": {
+    "ts": "2026-12-31T22:33:44.910020+00:00",
+    "title": "Google to Upgrade Android Network Security to Defend Against Quantum Computing Attacks"
+  },
+  "https://www.group-ib.com/blog/ransomware-2026-rules/": {
+    "ts": "2026-12-31T22:33:45.117883+00:00",
+    "title": "Ransomware in 2026: Same Business, New Rules"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/": {
+    "ts": "2026-12-31T22:33:45.330478+00:00",
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash"
+  },
+  "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html": {
+    "ts": "2026-12-31T22:33:45.542998+00:00",
+    "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion"
+  },
+  "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/": {
+    "ts": "2026-12-31T22:33:45.756551+00:00",
+    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries"
+  },
+  "https://thedfirreport.com/2026/02/23/apache-activemq-exploit-leads-to-lockbit-ransomware/": {
+    "ts": "2026-12-31T22:33:45.970111+00:00",
+    "title": "Apache ActiveMQ Exploit Leads to LockBit Ransomware"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": {
+    "ts": "2026-12-31T22:33:45.970131+00:00",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+  },
+  "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764": {
+    "ts": "2026-12-31T22:33:45.970135+00:00",
+    "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": {
+    "ts": "2026-12-31T22:33:45.970138+00:00",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach"
+  },
+  "https://cybersecuritynews.com/github-actions-security-flaw/": {
+    "ts": "2026-12-31T22:33:45.970140+00:00",
+    "title": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows"
+  },
+  "https://gbhackers.com/crypto-com-customer-transaction-data-at-risk/": {
+    "ts": "2026-12-31T22:33:45.970143+00:00",
+    "title": "Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack"
+  },
+  "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html": {
+    "ts": "2026-12-31T22:33:45.970146+00:00",
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices"
+  },
+  "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643": {
+    "ts": "2026-12-31T22:33:45.970149+00:00",
+    "title": "Phishers created fake video conference to fool CEO into giving up his password"
+  },
+  "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/": {
+    "ts": "2026-12-31T22:33:46.183969+00:00",
+    "title": "Hackers Use Google Ads to Target iPhones With Malware That Steals Passwords and Crypto Wallets"
+  },
+  "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/": {
+    "ts": "2026-12-31T22:33:46.183991+00:00",
+    "title": "CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut"
+  },
+  "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html": {
+    "ts": "2026-12-31T22:33:46.411252+00:00",
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic"
+  },
+  "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/": {
+    "ts": "2026-12-31T22:33:46.621812+00:00",
+    "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix"
+  },
+  "https://gbhackers.com/google-ads-abuse/": {
+    "ts": "2026-12-31T22:33:46.835595+00:00",
+    "title": "Hackers Use Google Ads to Deliver iPhone Exploit Kits Through Fake Streaming Sites"
+  },
+  "https://cybersecuritynews.com/state-linked-hacktivists/": {
+    "ts": "2026-12-31T22:33:47.042415+00:00",
+    "title": "State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027"
+  },
+  "https://gbhackers.com/state-backed-cyber-threats/": {
+    "ts": "2026-12-31T22:33:47.253163+00:00",
+    "title": "Flashpoint Warns State-Backed Cyber Threats Could Disrupt Critical Infrastructure in 2027"
+  },
+  "https://cybersecuritynews.com/xchanging-cyberattack/": {
+    "ts": "2026-12-31T22:33:47.253180+00:00",
+    "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms"
+  },
+  "https://gbhackers.com/whatsapp-can-track-users-relationships/": {
+    "ts": "2026-12-31T22:33:47.253184+00:00",
+    "title": "WhatsApp Can Track Users\u2019 Relationships Without Reading Their Encrypted Messages"
   }
 }

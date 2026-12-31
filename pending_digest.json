@@ -29,6 +29,21 @@
       "category": "threat_actor",
       "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions",
       "url": "https://gbhackers.com/disnyloggerr-access-sale/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Attack Traces Left by NemesIIS on IIS Servers: 7,366 web shells, Up to a 31-fold Increase in Suspicious w3wp.exe Executions",
+      "url": "https://asec.ahnlab.com/en/97498/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Apache ActiveMQ Exploit Leads to LockBit Ransomware",
+      "url": "https://thedfirreport.com/2026/02/23/apache-activemq-exploit-leads-to-lockbit-ransomware/"
+    },
+    {
+      "category": "malware_ios",
+      "title": "Hackers Use Google Ads to Target iPhones With Malware That Steals Passwords and Crypto Wallets",
+      "url": "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/"
     }
   ],
   "last_sent_date": "2026-12-31"
