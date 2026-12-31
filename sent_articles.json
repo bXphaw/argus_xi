@@ -1,48 +1,4 @@
 {
-  "https://www.bitdefender.com/en-us/blog/labs/cve-2025-55182-exploitation-hits-the-smart-home": {
-    "ts": "2026-11-01T09:07:03.514227+00:00",
-    "title": "CVE-2025-55182 Exploitation Hits the Smart Home"
-  },
-  "https://cybersecuritynews.com/fbi-confirms-north-korean-hackers/": {
-    "ts": "2026-11-01T09:07:03.700996+00:00",
-    "title": "FBI Confirms North Korean Hackers Responsible for $6 Billion+ Binance Attack"
-  },
-  "https://www.darktrace.com/blog/how-multi-layered-ai-works-in-darktrace-email": {
-    "ts": "2026-11-01T09:07:03.701017+00:00",
-    "title": "How Multi-Layered AI Detects Email Threats | Darktrace / EMAIL"
-  },
-  "https://www.group-ib.com/blog/ransomware-2026-rules/": {
-    "ts": "2026-11-01T09:07:03.701020+00:00",
-    "title": "Ransomware in 2026: Same Business, New Rules"
-  },
-  "https://www.helpnetsecurity.com/2026/11/01/week-in-review-binance-hit-by-6-3-billion-theft-impact-of-brotli-vulnerability/": {
-    "ts": "2026-11-01T09:07:03.701023+00:00",
-    "title": "Week in review: Binance hit by $6.3 billion theft, impact of Brotli vulnerability"
-  },
-  "https://www.recordedfuture.com/blog/ai-changing-threat-intelligence": {
-    "ts": "2026-11-01T09:07:03.879366+00:00",
-    "title": "8 Ways AI is Changing Threat Intelligence"
-  },
-  "https://thedfirreport.com/2026/02/23/apache-activemq-exploit-leads-to-lockbit-ransomware/": {
-    "ts": "2026-11-01T09:07:04.067184+00:00",
-    "title": "Apache ActiveMQ Exploit Leads to LockBit Ransomware"
-  },
-  "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html": {
-    "ts": "2026-11-01T09:07:04.246372+00:00",
-    "title": "Hackers Steal About $2.7 Million From Polymarket Traders via Hijacked DebugBear Script"
-  },
-  "https://cybersecuritynews.com/hacktober-cyberattack-wave/": {
-    "ts": "2026-11-01T09:07:04.425416+00:00",
-    "title": "Hacktober \u2013 Cyberattack Wave Hits PHP, Node.js, Binance, LiteLLM, Pentagon, and a Few More"
-  },
-  "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html": {
-    "ts": "2026-11-01T09:07:04.612025+00:00",
-    "title": "NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection"
-  },
-  "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html": {
-    "ts": "2026-11-01T09:07:04.790623+00:00",
-    "title": "FBI Links North Korea's TraderTraitor to Record $6.43 Billion Binance Crypto Heist"
-  },
   "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-august-2026/": {
     "ts": "2026-11-01T16:40:30.773973+00:00",
     "title": "This month in security with Tony Anscombe \u2013 August 2026 edition"
@@ -19734,5 +19690,125 @@
   "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": {
     "ts": "2026-12-31T07:49:58.456601+00:00",
     "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server"
+  },
+  "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2026-12-31T16:07:15.097534+00:00",
+    "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": {
+    "ts": "2026-12-31T16:07:18.307883+00:00",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts"
+  },
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": {
+    "ts": "2026-12-31T16:07:23.135703+00:00",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files"
+  },
+  "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/": {
+    "ts": "2026-12-31T16:07:25.174285+00:00",
+    "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack"
+  },
+  "https://asec.ahnlab.com/en/97495/": {
+    "ts": "2026-12-31T16:08:57.147210+00:00",
+    "title": "November 2026: Security Issues in the Korean & Global Financial Sector"
+  },
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": {
+    "ts": "2026-12-31T16:08:57.409749+00:00",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests"
+  },
+  "https://cybersecuritynews.com/android-post-quantum-secure/": {
+    "ts": "2026-12-31T16:08:57.409772+00:00",
+    "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks"
+  },
+  "https://cyble.com/blog/7-cybersecurity-predictions-for-2027/": {
+    "ts": "2026-12-31T16:08:57.409775+00:00",
+    "title": "7 Cybersecurity Predictions for 2027"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security": {
+    "ts": "2026-12-31T16:08:57.409778+00:00",
+    "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security"
+  },
+  "https://www.darktrace.com/blog/how-to-evaluate-ai-vendors-5-key-categories-for-ai-adoption": {
+    "ts": "2026-12-31T16:08:57.651910+00:00",
+    "title": "How to Evaluate AI Vendors: 5 Key categories for AI Adoption"
+  },
+  "https://gbhackers.com/synkloader-malware/": {
+    "ts": "2026-12-31T16:08:57.923505+00:00",
+    "title": "SynkLoader Malware Steals 43.8GB of Corporate Data Through Fake IT Support Attacks"
+  },
+  "https://www.group-ib.com/blog/bec-protection/": {
+    "ts": "2026-12-31T16:08:58.188760+00:00",
+    "title": "No Room For Compromise: How Business Email Protection Predicts BEC Before It Starts"
+  },
+  "https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data": {
+    "ts": "2026-12-31T16:08:58.431759+00:00",
+    "title": "Encryption in 2027: How safe is your data?"
+  },
+  "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/": {
+    "ts": "2026-12-31T16:08:58.700299+00:00",
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns"
+  },
+  "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/": {
+    "ts": "2026-12-31T16:08:58.700321+00:00",
+    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor"
+  },
+  "https://socradar.io/blog/trellix-hx-vmware-vcenter-exploited-flaws-cisa-kev/": {
+    "ts": "2026-12-31T16:08:58.700324+00:00",
+    "title": "Trellix HX and VMware vCenter Flaws Are Under Active Exploitation"
+  },
+  "https://thedfirreport.com/2026/04/22/bissa-scanner-exposed-ai-assisted-mass-exploitation-and-credential-harvesting/": {
+    "ts": "2026-12-31T16:08:58.964874+00:00",
+    "title": "Bissa Scanner Exposed: AI-Assisted Mass Exploitation and Credential Harvesting"
+  },
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+    "ts": "2026-12-31T16:08:58.964896+00:00",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+  },
+  "https://threatmon.io/south-africa-cyber-threat-landscape-report-2026/": {
+    "ts": "2026-12-31T16:08:59.203273+00:00",
+    "title": "South Africa Cyber Threat Landscape Report 2026"
+  },
+  "https://cybersecuritynews.com/hackers-pose-as-it-support/": {
+    "ts": "2026-12-31T16:08:59.444101+00:00",
+    "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026": {
+    "ts": "2026-12-31T16:08:59.444123+00:00",
+    "title": "The Good News: Cybersecurity's Bright Spots in 2026"
+  },
+  "https://gbhackers.com/github-actions-security-flaw/": {
+    "ts": "2026-12-31T16:08:59.444127+00:00",
+    "title": "GitHub Actions Security Flaw Triggers Temporary Service Disruption"
+  },
+  "https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html": {
+    "ts": "2026-12-31T16:08:59.444130+00:00",
+    "title": "US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration"
+  },
+  "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/": {
+    "ts": "2026-12-31T16:08:59.684223+00:00",
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
+  },
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": {
+    "ts": "2026-12-31T16:08:59.945517+00:00",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions"
+  },
+  "https://cybersecuritynews.com/crypto-com-scylladb-hack/": {
+    "ts": "2026-12-31T16:09:00.210723+00:00",
+    "title": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack"
+  },
+  "https://gbhackers.com/claude-desktop-sends-private-chat-titles/": {
+    "ts": "2026-12-31T16:09:00.448622+00:00",
+    "title": "Claude Desktop Sends Private Chat Titles and Account IDs to Third-Party Fraud Tracker"
+  },
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": {
+    "ts": "2026-12-31T16:09:00.710550+00:00",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft"
+  },
+  "https://cybersecuritynews.com/corporate-networks/": {
+    "ts": "2026-12-31T16:09:00.972084+00:00",
+    "title": "Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale"
+  },
+  "https://gbhackers.com/disnyloggerr-access-sale/": {
+    "ts": "2026-12-31T16:09:01.207263+00:00",
+    "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions"
   }
 }

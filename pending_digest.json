@@ -1,4 +1,35 @@
 {
-  "items": [],
+  "items": [
+    {
+      "category": "threat_actor",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Bissa Scanner Exposed: AI-Assisted Mass Exploitation and Credential Harvesting",
+      "url": "https://thedfirreport.com/2026/04/22/bissa-scanner-exposed-ai-assisted-mass-exploitation-and-credential-harvesting/"
+    },
+    {
+      "category": "apt_campaign",
+      "title": "South Africa Cyber Threat Landscape Report 2026",
+      "url": "https://threatmon.io/south-africa-cyber-threat-landscape-report-2026/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
+      "url": "https://cybersecuritynews.com/hackers-pose-as-it-support/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions",
+      "url": "https://gbhackers.com/disnyloggerr-access-sale/"
+    }
+  ],
   "last_sent_date": "2026-12-31"
 }
