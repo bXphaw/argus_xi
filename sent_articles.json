@@ -1,32 +1,4 @@
 {
-  "https://www.bitdefender.com/en-us/blog/labs/fake-leonardo-dicaprio-movie-torrent-agent-tesla-powershell": {
-    "ts": "2026-11-01T02:00:27.374009+00:00",
-    "title": "Fake Leonardo DiCaprio Movie Torrent Drops Agent Tesla Through Layered PowerShell Chain"
-  },
-  "https://www.darktrace.com/blog/how-to-evaluate-ai-vendors-5-key-categories-for-ai-adoption": {
-    "ts": "2026-11-01T02:00:27.374026+00:00",
-    "title": "How to Evaluate AI Vendors: 5 Key categories for AI Adoption"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/zero-day-exploitation-cisco-catalyst-sd-wan-manager/": {
-    "ts": "2026-11-01T02:00:27.407689+00:00",
-    "title": "Zero-Day Exploitation of Vulnerability (CVE-2026-20245) in Cisco Catalyst SD-WAN Manager"
-  },
-  "https://www.group-ib.com/blog/bec-protection/": {
-    "ts": "2026-11-01T02:00:27.407702+00:00",
-    "title": "No Room For Compromise: How Business Email Protection Predicts BEC Before It Starts"
-  },
-  "https://www.recordedfuture.com/blog/hugging-face-ai-safety": {
-    "ts": "2026-11-01T02:00:27.440344+00:00",
-    "title": "The Hugging Face Incident Was a Governance Failure"
-  },
-  "https://www.sentinelone.com/labs/iran-war-cyber-threat-landscape-a-midyear-assessment-on-what-matters/": {
-    "ts": "2026-11-01T02:00:27.474521+00:00",
-    "title": "Iran War Cyber Threat Landscape | A Midyear Assessment on What Matters"
-  },
-  "https://thedfirreport.com/2026/04/22/bissa-scanner-exposed-ai-assisted-mass-exploitation-and-credential-harvesting/": {
-    "ts": "2026-11-01T02:00:27.507168+00:00",
-    "title": "Bissa Scanner Exposed: AI-Assisted Mass Exploitation and Credential Harvesting"
-  },
   "https://www.bitdefender.com/en-us/blog/labs/cve-2025-55182-exploitation-hits-the-smart-home": {
     "ts": "2026-11-01T09:07:03.514227+00:00",
     "title": "CVE-2025-55182 Exploitation Hits the Smart Home"
@@ -19642,5 +19614,125 @@
   "https://www.group-ib.com/blog/mssp-fraud-as-a-service/": {
     "ts": "2026-12-31T00:58:50.196972+00:00",
     "title": "MSSPs: Your SOC Already Detects Fraud. Missed Opportunity Is Selling It As a Service."
+  },
+  "https://asec.ahnlab.com/en/97468/": {
+    "ts": "2026-12-31T07:49:57.755259+00:00",
+    "title": "Ransom & Dark Web Issues Week 5, December 2026"
+  },
+  "https://cybersecuritynews.com/10-leading-ai-devops-tools/": {
+    "ts": "2026-12-31T07:49:57.755279+00:00",
+    "title": "AI DevOps Tools Power Rankings: 10 Leaders for 2027"
+  },
+  "https://www.darktrace.com/blog/shadow-ai-detection-the-first-step-toward-securing-ai": {
+    "ts": "2026-12-31T07:49:57.755304+00:00",
+    "title": "Shadow AI Detection: The First Step Toward Securing AI"
+  },
+  "https://gbhackers.com/tarantula-stealer-malware/": {
+    "ts": "2026-12-31T07:49:57.879195+00:00",
+    "title": "New Tarantula Stealer Malware Steals Passwords, Browser Cookies and Telegram Sessions"
+  },
+  "https://www.group-ib.com/blog/xmrig-covert-linux-pam-abuse/": {
+    "ts": "2026-12-31T07:49:57.911146+00:00",
+    "title": "XMRig Covert Ops: The Cryptomining Campaign That Abuses Trusted Access and Deploys Forensic Smokescreens"
+  },
+  "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/": {
+    "ts": "2026-12-31T07:49:57.943926+00:00",
+    "title": "Chicane: Open-source deception proxy for AI attackers"
+  },
+  "https://thedfirreport.com/2026/05/11/flash-alert-etherrat-and-tuktuk-c2-end-in-the-gentleman-ransomware/": {
+    "ts": "2026-12-31T07:49:57.976736+00:00",
+    "title": "Flash Alert: EtherRat and TukTuk C2 End in The Gentleman Ransomware"
+  },
+  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html": {
+    "ts": "2026-12-31T07:49:58.008597+00:00",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries"
+  },
+  "https://cybersecuritynews.com/clearfake-amatera-stealer/": {
+    "ts": "2026-12-31T07:49:58.041224+00:00",
+    "title": "ClearFake Amatera Stealer Deploys Hidden Chrome Browser After Stealing Data"
+  },
+  "https://gbhackers.com/amatera-malware-attack/": {
+    "ts": "2026-12-31T07:49:58.074623+00:00",
+    "title": "Amatera Malware Steals Data in 57 Seconds and Deploys Four Additional Payloads"
+  },
+  "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/": {
+    "ts": "2026-12-31T07:49:58.074633+00:00",
+    "title": "The identity security blind spots attackers are counting on"
+  },
+  "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": {
+    "ts": "2026-12-31T07:49:58.074637+00:00",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts"
+  },
+  "https://cybersecuritynews.com/linux-bunkerbuster-flaw/": {
+    "ts": "2026-12-31T07:49:58.107111+00:00",
+    "title": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls"
+  },
+  "https://gbhackers.com/voided-forum-data-breach/": {
+    "ts": "2026-12-31T07:49:58.107120+00:00",
+    "title": "Voided Cybercrime Forum Breach Exposes 14,435 Accounts and 10,402 Private Messages"
+  },
+  "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/": {
+    "ts": "2026-12-31T07:49:58.107124+00:00",
+    "title": "Your AI agent just went rogue, and there\u2019s probably no incident plan"
+  },
+  "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": {
+    "ts": "2026-12-31T07:49:58.139559+00:00",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure"
+  },
+  "https://cybersecuritynews.com/zoho-data-breach/": {
+    "ts": "2026-12-31T07:49:58.139569+00:00",
+    "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts"
+  },
+  "https://gbhackers.com/nsa-warns-of-cryptographic-weaknesses-in-ecc/": {
+    "ts": "2026-12-31T07:49:58.139572+00:00",
+    "title": "NSA Warns of Cryptographic Weaknesses in ECC, DSA, and Diffie-Hellman Algorithms"
+  },
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html": {
+    "ts": "2026-12-31T07:49:58.139575+00:00",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code"
+  },
+  "https://gbhackers.com/zoho-confirms-customer-data-breach/": {
+    "ts": "2026-12-31T07:49:58.139578+00:00",
+    "title": "Zoho Confirms Customer Data Breach Following Social Engineering Attack"
+  },
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html": {
+    "ts": "2026-12-31T07:49:58.170645+00:00",
+    "title": "A Defensive Framework to Mitigate Agentic Attacks"
+  },
+  "https://gbhackers.com/artex-ai-agents-2/": {
+    "ts": "2026-12-31T07:49:58.203463+00:00",
+    "title": "Hackers Can Use ARTEX AI Agents to Resume Attacks Without Repeating Earlier Work"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": {
+    "ts": "2026-12-31T07:49:58.236000+00:00",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws"
+  },
+  "https://gbhackers.com/elastic-aws-intrusion/": {
+    "ts": "2026-12-31T07:49:58.267384+00:00",
+    "title": "Elastic Links AWS Intrusion to Servers Hosting CyberStrikeAI, ARTEX and PentAGI"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": {
+    "ts": "2026-12-31T07:49:58.298263+00:00",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
+  },
+  "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html": {
+    "ts": "2026-12-31T07:49:58.329594+00:00",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation"
+  },
+  "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html": {
+    "ts": "2026-12-31T07:49:58.361389+00:00",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution"
+  },
+  "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html": {
+    "ts": "2026-12-31T07:49:58.394350+00:00",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task"
+  },
+  "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html": {
+    "ts": "2026-12-31T07:49:58.425861+00:00",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens"
+  },
+  "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": {
+    "ts": "2026-12-31T07:49:58.456601+00:00",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server"
   }
 }
