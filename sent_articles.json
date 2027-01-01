@@ -1,124 +1,4 @@
 {
-  "https://cybersecuritynews.com/guardz-brings-palo-alto-networks-prisma-browser-protection-to-small-businesses/": {
-    "ts": "2026-11-02T20:05:50.914930+00:00",
-    "title": "Guardz Brings Palo Alto Networks Prisma Browser Protection to Small Businesses"
-  },
-  "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/": {
-    "ts": "2026-11-02T20:07:40.150811+00:00",
-    "title": "Fintech platform Sageworks taken offline after suspected cyberattack"
-  },
-  "https://research.checkpoint.com/2026/2nd-november-threat-intelligence-report/": {
-    "ts": "2026-11-02T20:07:40.395664+00:00",
-    "title": "2nd November \u2013 Threat Intelligence Report"
-  },
-  "https://www.crowdstrike.com/en-us/blog/five-lessons-from-agentworks-hackathon/": {
-    "ts": "2026-11-02T20:07:40.395683+00:00",
-    "title": "What Makes a Good Security Agent? 5 Lessons from the AgentWorks Hackathon"
-  },
-  "https://cybersecuritynews.com/mercado-bitcoin-suffers-cyberattack/": {
-    "ts": "2026-11-02T20:07:40.395688+00:00",
-    "title": "Mercado Bitcoin Suffers Cyberattack as Researchers Flag $40 Million in Suspicious Crypto Transfers"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/microsoft-ai-cyber-risk-report-miss": {
-    "ts": "2026-11-02T20:07:40.395691+00:00",
-    "title": "Microsoft's AI Risk Report Misses This Key Detail"
-  },
-  "https://www.darktrace.com/blog/why-kubernetes-security-needs-a-behavioral-approach": {
-    "ts": "2026-11-02T20:07:40.395694+00:00",
-    "title": "Kubernetes Security Monitoring & Threat Detection with Behavioral AI"
-  },
-  "https://gbhackers.com/guardz-brings-palo-alto-networks-prisma-browser-protection-to-small-businesses/": {
-    "ts": "2026-11-02T20:07:40.395697+00:00",
-    "title": "Guardz Brings Palo Alto Networks Prisma Browser Protection to Small Businesses"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/": {
-    "ts": "2026-11-02T20:07:40.624234+00:00",
-    "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources"
-  },
-  "https://www.group-ib.com/blog/chenlun-outsider-phaas-kit/": {
-    "ts": "2026-11-02T20:07:40.843621+00:00",
-    "title": "The Outsider Phishing Kit: A Resilient Threat in the Face of Law Enforcement Action"
-  },
-  "https://www.helpnetsecurity.com/2026/11/02/cisa-to-federal-agencies-remediate-exploited-ivanti-connect-secure-vulnerabilities-cve-2026-111357-cve-2026-118527/": {
-    "ts": "2026-11-02T20:07:41.063775+00:00",
-    "title": "CISA to federal agencies: Remediate exploited Ivanti Connect Secure vulnerabilities (CVE-2026-111357, CVE-2026-118527)"
-  },
-  "https://www.malwarebytes.com/blog/threat-intel/2026/11/5-stars-for-sale-inside-the-underground-fake-review-trade": {
-    "ts": "2026-11-02T20:07:41.283610+00:00",
-    "title": "5 stars for sale: Inside the underground fake review trade"
-  },
-  "https://www.rapid7.com/blog/post/etr-additional-ivanti-connect-secure-zero-days-exploited-in-the-wild-cve-2026-111357-cve-2026-118527": {
-    "ts": "2026-11-02T20:07:41.506179+00:00",
-    "title": "Additional Ivanti Connect Secure zero-days exploited in the wild (CVE-2026-111357, CVE-2026-118527)"
-  },
-  "https://www.recordedfuture.com/blog/tracking-advanced-persistent-threats": {
-    "ts": "2026-11-02T20:07:41.720355+00:00",
-    "title": "Tracking Advanced Persistent Threat Groups | Recorded Future"
-  },
-  "https://rewterz.com/threat-advisory/threat-actor-uses-artex-and-ai-tools-to-breach-financial-organizations-active-iocs": {
-    "ts": "2026-11-02T20:07:41.937297+00:00",
-    "title": "Threat Actor Uses ARTEX and AI Tools to Breach Financial Organizations \u2013 Active IOCs"
-  },
-  "https://securityaffairs.com/202281/malware/volta-the-infostealer-that-asks-an-ai-which-victims-are-worth-the-effort.html": {
-    "ts": "2026-11-02T20:07:42.158345+00:00",
-    "title": "VOLTA, the infostealer that asks an AI which victims are worth the effort"
-  },
-  "https://www.securityweek.com/cybersecurity-ma-roundup-37-deals-announced-in-october-2026/": {
-    "ts": "2026-11-02T20:07:42.158363+00:00",
-    "title": "Cybersecurity M&A Roundup: 37 Deals Announced in October 2026"
-  },
-  "https://socradar.io/blog/supermarket-freezer-attack-belgium-sweden-luxembourg/": {
-    "ts": "2026-11-02T20:07:42.376425+00:00",
-    "title": "Supermarket Freezer Attacks Reach Belgium, Sweden, Luxembourg"
-  },
-  "https://www.security.com/expert-perspectives/how-midsize-organizations-use-xdr-fight-sophisticated-threats": {
-    "ts": "2026-11-02T20:07:42.376445+00:00",
-    "title": "How Midsize Organizations Use XDR To Fight Sophisticated Threats"
-  },
-  "https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/": {
-    "ts": "2026-11-02T20:07:42.591259+00:00",
-    "title": "BengalSEO Part 1: Anatomy of the Operation"
-  },
-  "https://thehackernews.com/2026/11/weekly-recap-critical-cves-linux-ddos.html": {
-    "ts": "2026-11-02T20:07:42.814259+00:00",
-    "title": "\u26a1 Weekly Recap: Critical CVEs, Linux DDoS Botnet, Device-Code Phishing, Android Spyware and More"
-  },
-  "https://www.theregister.com/cyber-crime/2026/11/02/cops-bust-botnet-of-13m-infected-android-tv-boxes/5307045": {
-    "ts": "2026-11-02T20:07:43.030687+00:00",
-    "title": "Cops bust botnet of 1.3M infected Android TV boxes"
-  },
-  "https://www.volexity.com/blog/2025/04/22/phishing-for-codes-russian-threat-actors-target-microsoft-365-oauth-workflows/": {
-    "ts": "2026-11-02T20:07:43.246046+00:00",
-    "title": "Phishing for Codes: Russian Threat Actors Target Microsoft 365 OAuth Workflows"
-  },
-  "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-ai-racing-cybersecurity-controls/": {
-    "ts": "2026-11-02T20:07:43.464254+00:00",
-    "title": "Black Hat USA 2026: AI is racing ahead of cybersecurity controls"
-  },
-  "https://threats.wiz.io/all-incidents/sleepergem-rubygems-supply-chain-attack-targets-dormant-maintainer-accounts": {
-    "ts": "2026-11-02T20:07:43.686410+00:00",
-    "title": "SleeperGem: RubyGems Supply Chain Attack Targets Dormant Maintainer Accounts (Campaign)"
-  },
-  "https://www.zscaler.com/blogs/security-research/tracking-shai-hulud-inside-chaindrop-npm-worm": {
-    "ts": "2026-11-02T20:07:43.914403+00:00",
-    "title": "Tracking Shai-Hulud: Inside the ChainDrop NPM Worm"
-  },
-  "https://www.bleepingcomputer.com/news/security/google-disrupts-million-device-xcpe-android-malware-botnet-bans-tv-box-maker/": {
-    "ts": "2026-11-02T20:07:44.130681+00:00",
-    "title": "Google disrupts million-device XCPE Android malware botnet, bans TV box maker"
-  },
-  "https://www.darkreading.com/cyberattacks-data-breaches/paprat-cyberespionage-campaign-bitter-south-asia": {
-    "ts": "2026-11-02T20:07:44.575681+00:00",
-    "title": "PapRAT Cyber-Espionage Campaign Leaves a 'Bitter' Taste in South Asia"
-  },
-  "https://www.darktrace.com/blog/beyond-the-fridge-exposed-industrial-control-systems": {
-    "ts": "2026-11-02T20:07:44.575701+00:00",
-    "title": "Exposed Industrial Control Systems: The Hidden ICS Security Risk"
-  },
-  "https://gbhackers.com/unpatchable-hardware-flaws-in-older-iphones/": {
-    "ts": "2026-11-02T20:07:44.575705+00:00",
-    "title": "Unpatchable Hardware Flaws in Older iPhones Allow Attackers to Steal Crypto Wallet Recovery Phrases"
-  },
   "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/": {
     "ts": "2026-11-03T02:50:54.295943+00:00",
     "title": "Chinese hackers use ARTEX AI in automated attacks against 200 orgs"
@@ -19750,5 +19630,57 @@
   "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
     "ts": "2027-01-01T12:21:56.338197+00:00",
     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/": {
+    "ts": "2027-01-01T20:44:32.931491+00:00",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies"
+  },
+  "https://www.darktrace.com/blog/how-email-delivered-prompt-injection-attacks-can-target-enterprise-ai-and-why-it-matters": {
+    "ts": "2027-01-01T20:44:32.977438+00:00",
+    "title": "Email prompt injection attacks on enterprise AI explained: Risks & impact"
+  },
+  "https://gbhackers.com/stolen-foxit-credentials/": {
+    "ts": "2027-01-01T20:44:32.977449+00:00",
+    "title": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications"
+  },
+  "https://www.group-ib.com/blog/compromised-card-tokenization/": {
+    "ts": "2027-01-01T20:44:32.977454+00:00",
+    "title": "Inside the Matching Engine: How Distributed Tokenization Identifies Compromised Cards Without Exposing Them"
+  },
+  "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset": {
+    "ts": "2027-01-01T20:44:32.977458+00:00",
+    "title": "The 30-minute New Year security reset"
+  },
+  "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html": {
+    "ts": "2027-01-01T20:44:33.023735+00:00",
+    "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control"
+  },
+  "https://www.volexity.com/blog/2025/08/11/go-get-em-updates-to-volexity-golang-tooling/": {
+    "ts": "2027-01-01T20:44:33.069444+00:00",
+    "title": "Go Get \u2018Em: Updates to Volexity Golang Tooling"
+  },
+  "https://threats.wiz.io/all-incidents/cl0p-exploitation-of-ptc-windchill-and-flexplm-vulnerability": {
+    "ts": "2027-01-01T20:44:33.116087+00:00",
+    "title": "Cl0p Exploitation of PTC Windchill and FlexPLM Vulnerability (Campaign)"
+  },
+  "https://www.zscaler.com/blogs/security-research/captivecrunch-midnight-blizzard-weaponizes-hotel-wi-fi-captive-portals": {
+    "ts": "2027-01-01T20:44:33.161598+00:00",
+    "title": "CaptiveCrunch: Midnight Blizzard Weaponizes Hotel Wi-Fi Captive Portals to Steal Microsoft 365 Credentials"
+  },
+  "https://gbhackers.com/d0wnp0ur-exploit-kit/": {
+    "ts": "2027-01-01T20:44:33.208200+00:00",
+    "title": "d0wnp0ur Exploit Kit Targets iOS 27 Safari Vulnerabilities to Hijack iPhone Login Sessions"
+  },
+  "https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html": {
+    "ts": "2027-01-01T20:44:33.208215+00:00",
+    "title": "U.S. CISA adds Halo Service Solutions HaloPSA\u00a0flaw to its Known Exploited Vulnerabilities catalog"
+  },
+  "https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html": {
+    "ts": "2027-01-01T20:44:33.254353+00:00",
+    "title": "North Korea, Where Cybercrime Pays the State\u2019s Bills"
+  },
+  "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html": {
+    "ts": "2027-01-01T20:44:33.254366+00:00",
+    "title": "Anthropic Admits Sharing Claude Users\u2019 Chat Titles and Location Data With Fraud Detection Vendor"
   }
 }
