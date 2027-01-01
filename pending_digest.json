@@ -44,6 +44,41 @@
       "category": "malware_ios",
       "title": "Hackers Use Google Ads to Target iPhones With Malware That Steals Passwords and Crypto Wallets",
       "url": "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/"
+    },
+    {
+      "category": "new_technique",
+      "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "JadeProx: Tracing a China-nexus Operation Through an OPSEC Mistake",
+      "url": "https://www.group-ib.com/blog/jadeprox-china-nexus-triback-loader/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "From Business Emails to XLoader: An Order Lure That Led to In-Memory Injection",
+      "url": "https://www.morphisec.com/blog/from-business-emails-to-xloader-an-order-lure-that-led-to-in-memory-injection/"
+    },
+    {
+      "category": "threat_actor",
+      "title": "From a Single Click: How Lunar Spider Enabled a Near Two-Month Intrusion",
+      "url": "https://thedfirreport.com/2025/09/29/from-a-single-click-how-lunar-spider-enabled-a-near-two-month-intrusion/"
+    },
+    {
+      "category": "malware_linux",
+      "title": "VerdantBamboo: Just Another BRICKSTORM in the Firewall",
+      "url": "https://www.volexity.com/blog/2026/06/04/verdantbamboo-just-another-brickstorm-in-the-firewall/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "HOLLOWGRAPH: Turning Microsoft 365 Calendars into Covert Command-and-Control Channels",
+      "url": "https://www.group-ib.com/blog/hollowgraph-microsoft-365/"
+    },
+    {
+      "category": "malware_windows",
+      "title": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs",
+      "url": "https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/"
     }
   ],
   "last_sent_date": "2026-12-31"

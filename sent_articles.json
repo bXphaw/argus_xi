@@ -1,68 +1,4 @@
 {
-  "https://thedfirreport.com/2025/08/05/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-2/": {
-    "ts": "2026-11-02T01:22:10.712293+00:00",
-    "title": "Flash Alert: From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira"
-  },
-  "https://www.darktrace.com/blog/mythos-vs-ethos-defending-in-an-era-of-ai-accelerated-vulnerability-discovery": {
-    "ts": "2026-11-02T01:23:01.937168+00:00",
-    "title": "Anthropic\u2019s Mythos and what it means for security teams"
-  },
-  "https://www.group-ib.com/blog/clicklock-stealer-macos-malware/": {
-    "ts": "2026-11-02T01:23:02.181986+00:00",
-    "title": "ClickLock Stealer: Paste Once, Lose Everything"
-  },
-  "https://www.recordedfuture.com/research/tag-195-evolves-maas-ecosystem": {
-    "ts": "2026-11-02T01:23:02.414359+00:00",
-    "title": "TAG-195 Upgrades MaaS Ecosystem with Modular Tools"
-  },
-  "https://www.sentinelone.com/labs/labscon25-replay-gamaredon-x-turla-unveiling-a-2025-espionage-alliance-targeting-ukraine/": {
-    "ts": "2026-11-02T01:23:02.630227+00:00",
-    "title": "LABScon25 Replay | Gamaredon x Turla: Unveiling a 2025 Espionage Alliance Targeting Ukraine"
-  },
-  "https://www.volexity.com/blog/2025/12/04/dangerous-invitations-russian-threat-actor-spoofs-european-security-events-in-targeted-phishing-attacks/": {
-    "ts": "2026-11-02T01:23:02.855025+00:00",
-    "title": "Dangerous Invitations: Russian Threat Actor Spoofs European Security Events in Targeted Phishing Attacks"
-  },
-  "https://www.welivesecurity.com/en/business-security/qr-code-phishing-slip-past-corporate-security-measures/": {
-    "ts": "2026-11-02T01:23:03.070693+00:00",
-    "title": "How QR-code phishing can slip past corporate security measures"
-  },
-  "https://threats.wiz.io/all-incidents/keyv-and-cacheable-npm-package-hijacked-in-supply-chain-attack": {
-    "ts": "2026-11-02T01:23:03.284434+00:00",
-    "title": "keyv and cacheable npm Package Hijacked in Supply Chain Attack (Campaign)"
-  },
-  "https://www.zscaler.com/blogs/security-research/c2looper-new-backdoor-likely-tied-ransomware-github-c2": {
-    "ts": "2026-11-02T01:23:03.499925+00:00",
-    "title": "C2Looper: A New Backdoor Likely Tied To Ransomware With GitHub C2"
-  },
-  "https://www.darktrace.com/blog/state-of-ai-cybersecurity-2026-87-of-security-professionals-are-seeing-more-ai-driven-threats-but-few-feel-ready-to-stop-them": {
-    "ts": "2026-11-02T01:23:03.721042+00:00",
-    "title": "AI Cyber Threats 2026: 87% See Rising Risks"
-  },
-  "https://www.group-ib.com/blog/fake-concert-ticket-scam-celine-dion/": {
-    "ts": "2026-11-02T01:23:03.940129+00:00",
-    "title": "The Scam Will Go On: Beware of Fake Offers for Celine Dion Concert Tickets"
-  },
-  "https://www.recordedfuture.com/blog/modern-attack-vectors": {
-    "ts": "2026-11-02T01:23:03.940148+00:00",
-    "title": "Modern Attack Vectors | Recorded Future"
-  },
-  "https://thedfirreport.com/2025/07/14/kongtuke-filefix-leads-to-new-interlock-rat-variant/": {
-    "ts": "2026-11-02T01:23:04.160626+00:00",
-    "title": "KongTuke FileFix Leads to New Interlock RAT Variant"
-  },
-  "https://www.volexity.com/blog/2025/10/08/apt-meets-gpt-targeted-operations-with-untamed-llms/": {
-    "ts": "2026-11-02T01:23:04.383352+00:00",
-    "title": "APT Meets GPT: Targeted Operations with Untamed LLMs"
-  },
-  "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-vulnerability-discovery-decline-ai-era/": {
-    "ts": "2026-11-02T01:23:04.383372+00:00",
-    "title": "Black Hat USA 2026: Will vulnerability discovery eventually decline in the AI era?"
-  },
-  "https://threats.wiz.io/all-incidents/captivecrunch-midnight-blizzard-hospitality-network-aitm-campaign": {
-    "ts": "2026-11-02T01:23:04.599106+00:00",
-    "title": "CaptiveCrunch: Midnight Blizzard Hospitality Network AiTM Campaign (Campaign)"
-  },
   "https://gbhackers.com/malicious-claude-code-extensions-in-cursor-marketplace/": {
     "ts": "2026-11-02T09:04:43.017238+00:00",
     "title": "Malicious Claude Code Extensions in Cursor Marketplace Install Persistent SSH Backdoors on Windows and macOS"
@@ -19778,5 +19714,69 @@
   "https://gbhackers.com/whatsapp-can-track-users-relationships/": {
     "ts": "2026-12-31T22:33:47.253184+00:00",
     "title": "WhatsApp Can Track Users\u2019 Relationships Without Reading Their Encrypted Messages"
+  },
+  "https://cybersecuritynews.com/zapier-data-breach/": {
+    "ts": "2027-01-01T03:38:54.496703+00:00",
+    "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations"
+  },
+  "https://www.darktrace.com/blog/state-of-ai-cybersecurity-2026-77-of-security-stacks-include-ai-but-trust-is-lagging": {
+    "ts": "2027-01-01T03:38:54.496721+00:00",
+    "title": "77% of security stacks include AI, but trust is lagging"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/": {
+    "ts": "2027-01-01T03:38:54.716781+00:00",
+    "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks"
+  },
+  "https://www.group-ib.com/blog/jadeprox-china-nexus-triback-loader/": {
+    "ts": "2027-01-01T03:38:54.927583+00:00",
+    "title": "JadeProx: Tracing a China-nexus Operation Through an OPSEC Mistake"
+  },
+  "https://www.morphisec.com/blog/from-business-emails-to-xloader-an-order-lure-that-led-to-in-memory-injection/": {
+    "ts": "2027-01-01T03:38:55.142742+00:00",
+    "title": "From Business Emails to XLoader: An Order Lure That Led to In-Memory Injection"
+  },
+  "https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/": {
+    "ts": "2027-01-01T03:38:55.359680+00:00",
+    "title": "Cat\u2019s Got Your Files: Lynx Ransomware"
+  },
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
+    "ts": "2027-01-01T03:38:55.578046+00:00",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+  },
+  "https://www.volexity.com/blog/2026/07/17/proxying-to-compromise-sonicwall-secure-mobile-access-0-day-exploitation/": {
+    "ts": "2027-01-01T03:38:55.793852+00:00",
+    "title": "Proxying to Compromise: SonicWall Secure Mobile Access 0-day Exploitation"
+  },
+  "https://threats.wiz.io/all-incidents/payroll-pirates-phishing-campaign-targets-microsoft-365-financial-workflows": {
+    "ts": "2027-01-01T03:38:56.006612+00:00",
+    "title": "Payroll Pirates Phishing Campaign Targets Microsoft 365 Financial Workflows (Campaign)"
+  },
+  "https://www.darktrace.com/blog/chinese-apt-campaign-targets-entities-with-updated-fdmtp-backdoor": {
+    "ts": "2027-01-01T03:38:56.221873+00:00",
+    "title": "Chinese APT Campaign Targets Entities with Updated FDMTP Backdoor"
+  },
+  "https://www.group-ib.com/blog/threat-intelligence-connected-layer/": {
+    "ts": "2027-01-01T03:38:56.221890+00:00",
+    "title": "Risks, Vulnerabilities And Response: Threat Intelligence is Quietly Becoming The Connected Layer in Security"
+  },
+  "https://thedfirreport.com/2025/09/29/from-a-single-click-how-lunar-spider-enabled-a-near-two-month-intrusion/": {
+    "ts": "2027-01-01T03:38:56.442850+00:00",
+    "title": "From a Single Click: How Lunar Spider Enabled a Near Two-Month Intrusion"
+  },
+  "https://www.volexity.com/blog/2026/06/04/verdantbamboo-just-another-brickstorm-in-the-firewall/": {
+    "ts": "2027-01-01T03:38:56.660632+00:00",
+    "title": "VerdantBamboo: Just Another BRICKSTORM in the Firewall"
+  },
+  "https://www.darktrace.com/blog/why-behavioral-ai-is-the-answer-to-mythos": {
+    "ts": "2027-01-01T03:38:56.660674+00:00",
+    "title": "Why behavioral AI is the answer to Mythos"
+  },
+  "https://www.group-ib.com/blog/hollowgraph-microsoft-365/": {
+    "ts": "2027-01-01T03:38:56.875301+00:00",
+    "title": "HOLLOWGRAPH: Turning Microsoft 365 Calendars into Covert Command-and-Control Channels"
+  },
+  "https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/": {
+    "ts": "2027-01-01T03:38:57.094621+00:00",
+    "title": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs"
   }
 }
