@@ -1,124 +1,4 @@
 {
-  "https://gbhackers.com/malicious-claude-code-extensions-in-cursor-marketplace/": {
-    "ts": "2026-11-02T09:04:43.017238+00:00",
-    "title": "Malicious Claude Code Extensions in Cursor Marketplace Install Persistent SSH Backdoors on Windows and macOS"
-  },
-  "https://gbhackers.com/volta-infostealer/": {
-    "ts": "2026-11-02T09:04:49.927619+00:00",
-    "title": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Profile Victims and Rank Stolen Data"
-  },
-  "https://cybersecuritynews.com/ws-audiology-it-systems/": {
-    "ts": "2026-11-02T09:06:21.925950+00:00",
-    "title": "Hackers Breach WS Audiology IT Systems, Disrupting Widex and Signia Hearing Aid Services"
-  },
-  "https://www.darktrace.com/blog/how-email-delivered-prompt-injection-attacks-can-target-enterprise-ai-and-why-it-matters": {
-    "ts": "2026-11-02T09:06:22.190463+00:00",
-    "title": "Email prompt injection attacks on enterprise AI explained: Risks & impact"
-  },
-  "https://gbhackers.com/ai-bots-impersonation/": {
-    "ts": "2026-11-02T09:06:22.414460+00:00",
-    "title": "Hackers Impersonate ChatGPT, Claude, and Perplexity AI Bots to Hunt for Passwords and API Keys"
-  },
-  "https://www.group-ib.com/blog/compromised-card-tokenization/": {
-    "ts": "2026-11-02T09:06:22.414480+00:00",
-    "title": "Inside the Matching Engine: How Distributed Tokenization Identifies Compromised Cards Without Exposing Them"
-  },
-  "https://www.helpnetsecurity.com/2026/11/02/deepseek-dsh-superagent/": {
-    "ts": "2026-11-02T09:06:22.414485+00:00",
-    "title": "DeepSeek open-sources Super-Agent, a coding agent that watches team chats for work"
-  },
-  "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-october-26-november-1-2": {
-    "ts": "2026-11-02T09:06:22.643950+00:00",
-    "title": "A week in security (October 26 \u2013 November 1)"
-  },
-  "https://www.recordedfuture.com/blog/cyber-threat-hunting": {
-    "ts": "2026-11-02T09:06:22.866593+00:00",
-    "title": "Threat Hunting: A Guide | Recorded Future"
-  },
-  "https://securelist.com/tr/cyberstrikeai-attacks/121715/": {
-    "ts": "2026-11-02T09:06:23.098959+00:00",
-    "title": "CyberStrikeAI in the wild: the use of AI in real-world attacks on organizations"
-  },
-  "https://www.securityweek.com/fbi-flags-over-600-addresses-tied-to-north-koreas-binance-heist/": {
-    "ts": "2026-11-02T09:06:23.324074+00:00",
-    "title": "FBI Flags Over 600 Addresses Tied to North Korea\u2019s Binance Heist"
-  },
-  "https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html": {
-    "ts": "2026-11-02T09:06:23.549801+00:00",
-    "title": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value"
-  },
-  "https://www.volexity.com/blog/2025/08/11/go-get-em-updates-to-volexity-golang-tooling/": {
-    "ts": "2026-11-02T09:06:23.549817+00:00",
-    "title": "Go Get \u2018Em: Updates to Volexity Golang Tooling"
-  },
-  "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-hugging-face-hack-human-responsibility/": {
-    "ts": "2026-11-02T09:06:23.774183+00:00",
-    "title": "Black Hat USA 2026: What the Hugging Face hack tells us about human responsibility"
-  },
-  "https://threats.wiz.io/all-incidents/cl0p-exploitation-of-ptc-windchill-and-flexplm-vulnerability": {
-    "ts": "2026-11-02T09:06:23.998225+00:00",
-    "title": "Cl0p Exploitation of PTC Windchill and FlexPLM Vulnerability (Campaign)"
-  },
-  "https://www.zscaler.com/blogs/security-research/captivecrunch-midnight-blizzard-weaponizes-hotel-wi-fi-captive-portals": {
-    "ts": "2026-11-02T09:06:24.224657+00:00",
-    "title": "CaptiveCrunch: Midnight Blizzard Weaponizes Hotel Wi-Fi Captive Portals to Steal Microsoft 365 Credentials"
-  },
-  "https://cybersecuritynews.com/reddit-plans-mandatory-logins/": {
-    "ts": "2026-11-02T09:06:24.224675+00:00",
-    "title": "Reddit Plans Mandatory Logins to Block AI Bots From Scraping User Data"
-  },
-  "https://gbhackers.com/ws-audiology-systems/": {
-    "ts": "2026-11-02T09:06:24.224679+00:00",
-    "title": "Hackers Gain Unauthorized Access to WS Audiology CRM Environment and Operational IT Systems"
-  },
-  "https://www.helpnetsecurity.com/2026/11/02/vinay-thakker-kloudstax-ai-agent-access-control/": {
-    "ts": "2026-11-02T09:06:24.224682+00:00",
-    "title": "The first ten lines of a command policy for AI coding agents"
-  },
-  "https://www.securityweek.com/ivanti-patches-two-more-zero-days-exploited-in-connect-secure-attack-chain/": {
-    "ts": "2026-11-02T09:06:24.454211+00:00",
-    "title": "Ivanti Patches Two More Zero-Days Exploited in Connect Secure Attack Chain"
-  },
-  "https://cybersecuritynews.com/hackers-claims-stolen-data-from-parle-agro/": {
-    "ts": "2026-11-02T09:06:24.454229+00:00",
-    "title": "Hackers Claim to Have Stolen 30GB of Data From Frooti Maker Parle Agro"
-  },
-  "https://www.helpnetsecurity.com/2026/11/02/byoky-open-source-ai-api-key-wallet/": {
-    "ts": "2026-11-02T09:06:24.454234+00:00",
-    "title": "Byoky: Open-source wallet for AI API keys"
-  },
-  "https://cybersecuritynews.com/hackers-use-artex-ai-agents/": {
-    "ts": "2026-11-02T09:06:24.686511+00:00",
-    "title": "Hackers Use ARTEX AI Agents to Automate Active Directory Attacks, Kerberoasting, and Lateral Movement"
-  },
-  "https://gbhackers.com/artex-ai-agents/": {
-    "ts": "2026-11-02T09:06:24.911219+00:00",
-    "title": "Hackers Weaponize ARTEX AI Agents to Automate Network Intrusions and Steal Sensitive Data"
-  },
-  "https://www.helpnetsecurity.com/2026/11/02/product-showcase-trust-onion/": {
-    "ts": "2026-11-02T09:06:25.134500+00:00",
-    "title": "Product showcase: Trust Onion uses rotating codewords to verify callers"
-  },
-  "https://cybersecuritynews.com/critical-beyondtrust-vulnerability/": {
-    "ts": "2026-11-02T09:06:25.370550+00:00",
-    "title": "Critical BeyondTrust Vulnerability Faces Fresh Exploitation Probes as Hackers Prepare for Mass Scanning"
-  },
-  "https://gbhackers.com/hacktober-2026-major-cyberattacks/": {
-    "ts": "2026-11-02T09:06:25.594342+00:00",
-    "title": "Hacktober 2026: Major Cyberattacks Hit Binance, PHP, Node.js, LiteLLM, and Pentagon"
-  },
-  "https://www.helpnetsecurity.com/2026/11/02/aur0ra-ransomware-ai-agents/": {
-    "ts": "2026-11-02T09:06:25.816494+00:00",
-    "title": "Ransomware gang talked AI agents into doing much of its dirty work"
-  },
-  "https://cybersecuritynews.com/volta-malware-steals-gmail/": {
-    "ts": "2026-11-02T09:06:26.056270+00:00",
-    "title": "VOLTA Malware Steals Gmail and Discord Sessions, Then Uses AI to Build Detailed Victim Profiles"
-  },
-  "https://cybersecuritynews.com/tightvnc-pre-auth-rce-vulnerability/": {
-    "ts": "2026-11-02T09:06:26.287033+00:00",
-    "title": "TightVNC Pre-Auth RCE Vulnerability Lets Hackers Execute Code on Windows PCs, PoC Released"
-  },
   "https://cybersecuritynews.com/guardz-brings-palo-alto-networks-prisma-browser-protection-to-small-businesses/": {
     "ts": "2026-11-02T20:05:50.914930+00:00",
     "title": "Guardz Brings Palo Alto Networks Prisma Browser Protection to Small Businesses"
@@ -19778,5 +19658,97 @@
   "https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/": {
     "ts": "2027-01-01T03:38:57.094621+00:00",
     "title": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs"
+  },
+  "https://thedfirreport.com/2025/08/05/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-2/": {
+    "ts": "2027-01-01T12:20:26.543531+00:00",
+    "title": "Flash Alert: From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira"
+  },
+  "https://cybersecuritynews.com/claude-shared-private-chat-titles/": {
+    "ts": "2027-01-01T12:21:52.891986+00:00",
+    "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years"
+  },
+  "https://www.darktrace.com/blog/mythos-vs-ethos-defending-in-an-era-of-ai-accelerated-vulnerability-discovery": {
+    "ts": "2027-01-01T12:21:52.892004+00:00",
+    "title": "Anthropic\u2019s Mythos and what it means for security teams"
+  },
+  "https://gbhackers.com/zapier-data-breach/": {
+    "ts": "2027-01-01T12:21:52.892008+00:00",
+    "title": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials"
+  },
+  "https://www.group-ib.com/blog/clicklock-stealer-macos-malware/": {
+    "ts": "2027-01-01T12:21:53.160259+00:00",
+    "title": "ClickLock Stealer: Paste Once, Lose Everything"
+  },
+  "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html": {
+    "ts": "2027-01-01T12:21:53.160282+00:00",
+    "title": "Cyberattacks Disrupt Services of European Banks"
+  },
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html": {
+    "ts": "2027-01-01T12:21:53.390763+00:00",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count"
+  },
+  "https://www.volexity.com/blog/2025/12/04/dangerous-invitations-russian-threat-actor-spoofs-european-security-events-in-targeted-phishing-attacks/": {
+    "ts": "2027-01-01T12:21:53.614367+00:00",
+    "title": "Dangerous Invitations: Russian Threat Actor Spoofs European Security Events in Targeted Phishing Attacks"
+  },
+  "https://threats.wiz.io/all-incidents/keyv-and-cacheable-npm-package-hijacked-in-supply-chain-attack": {
+    "ts": "2027-01-01T12:21:53.838652+00:00",
+    "title": "keyv and cacheable npm Package Hijacked in Supply Chain Attack (Campaign)"
+  },
+  "https://www.zscaler.com/blogs/security-research/c2looper-new-backdoor-likely-tied-ransomware-github-c2": {
+    "ts": "2027-01-01T12:21:54.062815+00:00",
+    "title": "C2Looper: A New Backdoor Likely Tied To Ransomware With GitHub C2"
+  },
+  "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/": {
+    "ts": "2027-01-01T12:21:54.292630+00:00",
+    "title": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes"
+  },
+  "https://www.darktrace.com/blog/state-of-ai-cybersecurity-2026-87-of-security-professionals-are-seeing-more-ai-driven-threats-but-few-feel-ready-to-stop-them": {
+    "ts": "2027-01-01T12:21:54.292651+00:00",
+    "title": "AI Cyber Threats 2026: 87% See Rising Risks"
+  },
+  "https://www.group-ib.com/blog/fake-concert-ticket-scam-celine-dion/": {
+    "ts": "2027-01-01T12:21:54.292656+00:00",
+    "title": "The Scam Will Go On: Beware of Fake Offers for Celine Dion Concert Tickets"
+  },
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": {
+    "ts": "2027-01-01T12:21:54.522305+00:00",
+    "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
+  },
+  "https://www.volexity.com/blog/2025/10/08/apt-meets-gpt-targeted-operations-with-untamed-llms/": {
+    "ts": "2027-01-01T12:21:54.747160+00:00",
+    "title": "APT Meets GPT: Targeted Operations with Untamed LLMs"
+  },
+  "https://threats.wiz.io/all-incidents/captivecrunch-midnight-blizzard-hospitality-network-aitm-campaign": {
+    "ts": "2027-01-01T12:21:54.976413+00:00",
+    "title": "CaptiveCrunch: Midnight Blizzard Hospitality Network AiTM Campaign (Campaign)"
+  },
+  "https://cybersecuritynews.com/gemini-4-neon-2/": {
+    "ts": "2027-01-01T12:21:55.206151+00:00",
+    "title": "Google\u2019s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock"
+  },
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": {
+    "ts": "2027-01-01T12:21:55.430814+00:00",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
+  },
+  "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/": {
+    "ts": "2027-01-01T12:21:55.654226+00:00",
+    "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps"
+  },
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": {
+    "ts": "2027-01-01T12:21:55.878611+00:00",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+  },
+  "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/": {
+    "ts": "2027-01-01T12:21:56.115598+00:00",
+    "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies"
+  },
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
+    "ts": "2027-01-01T12:21:56.115619+00:00",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
+  },
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
+    "ts": "2027-01-01T12:21:56.338197+00:00",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
   }
 }
