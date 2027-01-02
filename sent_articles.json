@@ -19682,5 +19682,41 @@
   "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html": {
     "ts": "2027-01-01T20:44:33.254366+00:00",
     "title": "Anthropic Admits Sharing Claude Users\u2019 Chat Titles and Location Data With Fraud Detection Vendor"
+  },
+  "https://www.darktrace.com/blog/why-kubernetes-security-needs-a-behavioral-approach": {
+    "ts": "2027-01-02T01:53:09.564400+00:00",
+    "title": "Kubernetes Security Monitoring & Threat Detection with Behavioral AI"
+  },
+  "https://gbhackers.com/projectdiscovery-nuclei-attack/": {
+    "ts": "2027-01-02T01:53:09.815689+00:00",
+    "title": "Hackers Compromise ProjectDiscovery Nuclei Templates to Deploy Signed Credential Stealer Targeting Cloud Secrets"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/": {
+    "ts": "2027-01-02T01:53:10.078794+00:00",
+    "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources"
+  },
+  "https://www.group-ib.com/blog/chenlun-outsider-phaas-kit/": {
+    "ts": "2027-01-02T01:53:10.314978+00:00",
+    "title": "The Outsider Phishing Kit: A Resilient Threat in the Face of Law Enforcement Action"
+  },
+  "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html": {
+    "ts": "2027-01-02T01:53:10.315001+00:00",
+    "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack"
+  },
+  "https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/": {
+    "ts": "2027-01-02T01:53:10.555986+00:00",
+    "title": "BengalSEO Part 1: Anatomy of the Operation"
+  },
+  "https://threats.wiz.io/all-incidents/sleepergem-rubygems-supply-chain-attack-targets-dormant-maintainer-accounts": {
+    "ts": "2027-01-02T01:53:10.795762+00:00",
+    "title": "SleeperGem: RubyGems Supply Chain Attack Targets Dormant Maintainer Accounts (Campaign)"
+  },
+  "https://www.zscaler.com/blogs/security-research/tracking-shai-hulud-inside-chaindrop-npm-worm": {
+    "ts": "2027-01-02T01:53:11.036669+00:00",
+    "title": "Tracking Shai-Hulud: Inside the ChainDrop NPM Worm"
+  },
+  "https://www.darktrace.com/blog/beyond-the-fridge-exposed-industrial-control-systems": {
+    "ts": "2027-01-02T01:53:11.036693+00:00",
+    "title": "Exposed Industrial Control Systems: The Hidden ICS Security Risk"
   }
 }
